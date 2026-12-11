@@ -11,7 +11,8 @@ you read this (two already have corrections enacted, in force from 2027).
 
 ## What it found
 
-Every item below was read by hand, with its amendment history and transitional provisions, before it went in.
+Every item below was verified before it went in: Claude read the provision, its amendment history and the
+transitional provisions. None of it has been reviewed by a lawyer.
 Detailed write-ups are in Polish, in [`results/`](results/).
 
 | class | what | confirmed |
@@ -38,7 +39,8 @@ The full list with sources: [`results/REPORT.md`](results/REPORT.md) and the per
 
 ## How it works
 
-Deterministic Python detectors do the bulk work. Models point at places worth reading; they never decide.
+Deterministic Python detectors do the bulk work. The triage models point at places worth reading; a flag
+counts only after the provision has been read and checked.
 
 | who | role | cost |
 |---|---|---|
