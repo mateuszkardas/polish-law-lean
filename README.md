@@ -18,7 +18,7 @@ Detailed write-ups are in Polish, in [`results/`](results/).
 | class | what | confirmed |
 |---|---|---|
 | D3 | a statute refers to a provision that was repealed or never existed | 52 |
-| D6 | an internal defect visible only in the whole text: a reference to a unit with different content, two rules for one situation, a term defined one way and used another | 96 (57 minor) |
+| D6 | an internal defect visible only in the whole text: a reference to a unit with different content, two rules for one situation, a term defined one way and used another | 101 (61 minor) |
 | D8 | a statute relies on an EU act that is no longer in force | 30 |
 | D1 | a regulation lost its statutory basis, but the official database still lists it as in force | 22 |
 | D5 | the statute says a regulation "shall be issued"; none exists | 20 |
@@ -62,7 +62,7 @@ model the provision under review, without the definition section or the transiti
 
 - Wave 5: 1,133 statutes, 84 million characters, **1 h 44 min, $6.50**. With earlier waves, 1,169 of 1,177
   statutes in force (8 have no text in the official API).
-- 636 indications. Read 356 so far; confirmed ~14 % (a defect in the law, not a model error).
+- 636 indications. Read 366 so far; confirmed ~14 % (a defect in the law, not a model error).
 - Reading the whole corpus is cheap and fast; verification is the bottleneck.
 
 Decision models gain from long context as well. Classifying whether a delegation is still live, Snap with the
@@ -98,7 +98,7 @@ fetches it. API keys come from the environment or `.env`.
 ## Limits
 
 - Not legal advice, and not an official text of the law. Links lead to the official sources.
-- The corpus is statutes and regulations from Dziennik Ustaw. 280 lower-confidence Savant indications are
+- The corpus is statutes and regulations from Dziennik Ustaw. 270 lower-confidence Savant indications are
   still unread.
 - We do not claim these defects were unknown.
 

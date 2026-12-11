@@ -1086,6 +1086,25 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
 
 ### D6 #96. (drobne) Ustawa o bezpieczeństwie żywności i żywienia art. 41 ust. 3: uprawnienia klasyfikatorów grzybów i grzyboznawców „określają przepisy wydane na podstawie art. 44 pkt 4” (skup, przechowywanie, sprzedaż), a warunki uzyskiwania uprawnień to art. 44 pkt 6
 
+### D6 #97. Ustawa o odpadach art. 236 ust. 3: „Do czasu wydania przepisów, o których mowa w art. 68 ust. 1”, sprzedawca odpadów i pośrednik w obrocie odpadami niebędący posiadaczami nie prowadzą ewidencji odpadów niebezpiecznych; art. 68 jest uchylony, więc warunek końca zwolnienia nie może się spełnić, a art. 66 ust. 3 nakłada na te same podmioty obowiązek tej ewidencji
+
+- Wzory dokumentów ewidencji są dziś w załącznikach (art. 67 ust. 17–18, BDO). Czytany dosłownie przepis przejściowy
+  zwalnia sprzedawców i pośredników bezterminowo, co przekreśla art. 66 ust. 3. Którą nowelizacją uchylono art. 68,
+  nie ustaliliśmy (w ujednoliconym PDF nowelizacji DU/2018/1592 nie znaleźliśmy tego miejsca).
+
+### D6 #98. (drobne) Ustawa o międzynarodowym przemieszczaniu odpadów art. 13 ust. 3: kopie „zezwolenia, o którym mowa w ust. 1”, a ust. 1 ustala tylko właściwość GIOŚ; zezwolenie wstępne udziela się według ust. 2
+
+- Ustawa opiera się na rozporządzeniu 1013/2006, stosowanym do 21.05.2026 (zob. D8 #30).
+
+### D6 #99. (drobne) Ustawa o czasie pracy kierowców art. 8 ust. 4: „Zastosowanie rozkładu czasu pracy, wskazanego w ust. 1” nie może naruszać prawa do odpoczynku; ust. 1 definiuje dobę, a rozkład (indywidualny, z różnymi godzinami rozpoczynania pracy) wprowadza ust. 2
+
+### D6 #100. (drobne) Ustawa o wsparciu finansowym armatorów śródlądowych art. 10 ust. 4: „Negatywną opinię do wniosku o udzielenie kredytu preferencyjnego wydaje się”, gdy „nie jest zasadne przyznanie armatorowi umorzenia części kredytu”; cały art. 10 dotyczy opinii do wniosku o umorzenie (tak też ust. 1, 3 i 5)
+
+### D6 #101. (drobne) Ustawa o wytwarzaniu i obrocie bronią art. 21 ust. 3: koncesja zawiera pouczenie o obowiązku „powiadomienia organu koncesyjnego o podjęciu działalności … w terminie 6 miesięcy”, a art. 27 ust. 1 każe działalność podjąć w 6 miesięcy (pkt 1), a zawiadomić o jej podjęciu w 14 dni (pkt 2; sankcja w art. 24 ust. 3 pkt 3)
+
+- Ustawowo wymagane pouczenie łączy dwa obowiązki i podaje przedsiębiorcy zły termin zawiadomienia. Ta sama
+  ustawa co w D8 #28.
+
 ### Słabsze i odrzucone (fala 5, niższa pewność)
 
 - Odesłania do ustępów uchylonych, bez skutku albo dla spraw dawnych: ustawa o refundacji art. 53 ust. 7
@@ -1114,6 +1133,15 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
   ust. 8 (ust. 7 pkt 1 rzeczywiście wymienia ustawę o samorządzie gminnym), Komisja ds. pedofilii art. 19a ust. 3
   wobec art. 13 ust. 2a (przepis szczególny), czas pracy kierowców art. 11 ust. 2 wobec art. 31e (rozdział 4a
   szczególny).
+- Czwarta partia (wg Snap), słabsze: ustawa o substancjach hormonalnych (DU/2004/625) art. 64 ust. 2 pkt 1 („podawano
+  zgodnie z art. 65 lub 67”, a art. 67 jest zakazem; prawdopodobnie chodziło o inny wyjątek, skutek niejasny),
+  ustawa covidowa art. 31zc ust. 1 („kredytodawca, o którym mowa w art. 8d–8f”, artykuły wygasłe; przepis dla umów
+  z okresu pandemii). Odrzucone: ustawa o działalności kosmicznej art. 19 ust. 1 pkt 1 wobec ust. 3 (obowiązek
+  informacji i brak potrzeby zmiany zezwolenia nie wykluczają się).
+- Piąta partia (wg Snap), słabsze: ustawa o emeryturach czerwcowych (DU/2025/1169) art. 2 ust. 3 („emerytura, o której
+  mowa w art. 1 pkt 2 lub 3”, choć w pkt 3 zmarły emerytury nie miał; sens hipotetycznej emerytury wynika z „ustalona
+  w sposób określony w ust. 1 i 2”). Odrzucone: doręczenia elektroniczne art. 9 ust. 2 (pkt 1–7 obejmuje uchylony
+  pkt 7, a pkt 8–9 to podmioty, do których wyłączenie i tak nie pasuje).
 
 ## Podsumowanie D6 (36 ustaw, 2026-12-11)
 
