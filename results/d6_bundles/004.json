@@ -1,0 +1,37 @@
+{
+ "bundle": 4,
+ "elis": [
+  "DU/1982/147",
+  "DU/1982/210",
+  "DU/1982/214",
+  "DU/1982/217",
+  "DU/1982/230",
+  "DU/1983/163",
+  "DU/1983/173",
+  "DU/1983/177",
+  "DU/1983/207",
+  "DU/1984/24",
+  "DU/1984/26",
+  "DU/1984/97",
+  "DU/1984/190",
+  "DU/1984/191",
+  "DU/1984/192"
+ ],
+ "chars": 655645,
+ "secs": 2145,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 232774,
+  "completion_tokens": 34149,
+  "total_tokens": 266923,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 33773
+  }
+ },
+ "usd": 0.0403519,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1983/173\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 36a pkt 3\", \"art. 16 ust. 1\"],\n    \"quotes\": [\n      \"posiada dokumentację przydatną dla potrzeb określonych w art. 16 ust. 1\",\n      \"Art. 16. 1. (uchylony)\"\n    ],\n    \"why\": \"Art. 36a pkt 3 wskazuje jako kryterium utworzenia odrębnego archiwum zakładowego lub składnicy akt dokumentację przydatną dla potrzeb określonych w art. 16 ust. 1, a ten przepis jest w tym tekście oznaczony jako (uchylony). Odesłanie prowadzi więc do jednostki, która nie zawiera już żadnej normy.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/1982/210\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 257 § 1\", \"art. 33\"],\n    \"quotes\": [\n      \"z wyjątkiem art. 24 § 4 i 6–9, art. 32 i 33\",\n      \"Art. 33. (uchylony)\"\n    ],\n    \"why\": \"Art. 257 § 1 wyłącza stosowanie między innymi art. 33, który w tym tekście jest oznaczony jako (uchylony). Wyłączenie odesłania do jednostki nieistniejącej nie ma przedmiotu.\",\n    \"confidence\": 0.45\n  }\n]"
+}

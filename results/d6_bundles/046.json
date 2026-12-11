@@ -1,0 +1,37 @@
+{
+ "bundle": 46,
+ "elis": [
+  "DU/2008/628",
+  "DU/2008/634",
+  "DU/2008/730",
+  "DU/2008/745",
+  "DU/2008/865",
+  "DU/2008/894",
+  "DU/2008/976",
+  "DU/2008/1055",
+  "DU/2008/1109",
+  "DU/2008/1110",
+  "DU/2008/1222",
+  "DU/2008/1227",
+  "DU/2008/1390",
+  "DU/2008/1414",
+  "DU/2008/1421"
+ ],
+ "chars": 758448,
+ "secs": 470,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 268985,
+  "completion_tokens": 36587,
+  "total_tokens": 305572,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35651
+  }
+ },
+ "usd": 0.0451344,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2008/1227\",\"type\":\"liczby\",\"units\":[\"art. 72 ust. 1 pkt 29\"],\"quotes\":[\"29) decyzji o ustaleniu lokalizacji inwestycji w zakresie elektrowni szczytowo-pompowej wydawanej na podstawie ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących;\",\"29) decyzji o zezwoleniu na realizację inwestycji w zakresie budowy strzelnic realizowanych przez uczelnie wydawanej na podstawie ustawy z dnia 7 lipca 2023 r. o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelnie.\"],\"why\":\"W jednej liście dwa różne rodzaje decyzji mają ten sam numer 29, co czyni późniejsze odesłania do „art. 72 ust. 1 pkt 29” niejednoznacznymi.\",\"confidence\":0.98},{\"eli\":\"DU/2008/1227\",\"type\":\"odeslanie\",\"units\":[\"art. 103c ust. 11 pkt 2 lit. i\",\"art. 59a ust. 4 pkt 13\"],\"quotes\":[\"i) ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 13,\",\"13) (utracił moc)\"],\"why\":\"Art. 103c ust. 11 pkt 2 lit. i odsyła do art. 59a ust. 4 pkt 13, który w tym samym tekście został oznaczony jako „(utracił moc)”.\",\"confidence\":0.95},{\"eli\":\"DU/2008/894\",\"type\":\"pojecie\",\"units\":[\"art. 14 pkt 2\",\"art. 15 pkt 2\",\"tytuł ustawy\"],\"quotes\":[\"o szczególnych rozwiązaniach dla osób fizycznych uzyskujących niektóre przychody poza terytorium Rzeczypospolitej Polskiej\",\"o szczególnych rozwiązaniach dla podatników uzyskujących niektóre przychody poza terytorium Rzeczypospolitej Polskiej\"],\"why\":\"Ustawa w tytuleówi o „podatnikach”, a w art. 14 pkt 2 i art. 15 pkt 2 cytuje samą siebie jako ustawę o rozwiązaniach „dla osób fizycznych”. To niespójne oznaczenie tego samego aktu.\",\"confidence\":0.85},{\"eli\":\"DU/2008/1227\",\"type\":\"kolizja\",\"units\":[\"art. 78 ust. 1 pkt 1 lit. b\",\"art. 78 ust. 1 pkt 2\"],\"quotes\":[\"b) pozostałych przedsięwzięć mogących znacząco oddziaływać na środowisko w zakresie zadań określonych dla niego w ustawie z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej,\",\"2) państwowy powiatowy inspektor sanitarny lub państwowy graniczny inspektor sanitarny – w odniesieniu do pozostałych przedsięwzięć mogących znacząco oddziaływać na środowisko, w zakresie zadań określonych dla tych organów w ustawie z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej.\"],\"why\":\"Ta sama kategoria „pozostałych przedsięwzięć mogących znacząco oddziaływać na środowisko” jest wskazana jednocześnie jako właściwa dla wojewódzkiego inspektora sanitarnego i dla powiatowego lub granicznego inspektora sanitarnego, bez wyraźnej reguły kolizyjnej.\",\"confidence\":0.75}]"
+}

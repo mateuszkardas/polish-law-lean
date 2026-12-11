@@ -1,0 +1,31 @@
+{
+ "bundle": 77,
+ "elis": [
+  "DU/2018/771",
+  "DU/2018/894",
+  "DU/2018/932",
+  "DU/2018/1000",
+  "DU/2018/1089",
+  "DU/2018/1130",
+  "DU/2018/1137",
+  "DU/2018/1162",
+  "DU/2018/1293"
+ ],
+ "chars": 1000110,
+ "secs": 792,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 350824,
+  "completion_tokens": 65754,
+  "total_tokens": 416578,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 64539
+  }
+ },
+ "usd": 0.06795939999999999,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2018/1162\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 2 pkt 5\", \"art. 2 pkt 6\", \"art. 14 ust. 3 pkt 2\", \"art. 14 ust. 3 pkt 3\"],\n    \"quotes\": [\n      \"szczegółowo określone w przepisach wydanych na podstawie art. 14 ust. 3 pkt 3\",\n      \"szczegółowo określone w przepisach wydanych na podstawie art. 14 ust. 3 pkt 2\",\n      \"2) szczegółowe kryteria jakościowe,\",\n      \"3) szczegółowe kryteria ilościowe,\"\n    ],\n    \"why\": \"Definicja kryteriów jakościowych odsyła do art. 14 ust. 3 pkt 3, który dotyczy kryteriów ilościowych, a definicja kryteriów ilościowych do pkt 2, który dotyczy kryteriów jakościowych. Odesłania są zamienione miejscami.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/2018/894\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 56 pkt 1\", \"art. 53 ust. 2\"],\n    \"quotes\": [\n      \"nie zostały spełnione warunki określone w art. 53 ust. 1 lub 2\",\n      \"2. (uchylony)\"\n    ],\n    \"why\": \"Art. 56 pkt 1 nakazuje odmowę przekazania danych, gdy nie spełniono warunków z art. 53 ust. 1 lub 2, ale art. 53 ust. 2 jest w tym akcie uchylony. Odesłanie prowadzi zatem do nieistniejącej normy.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2018/1089\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 31b ust. 1\", \"art. 31a ust. 1\", \"art. 31a ust. 2\"],\n    \"quotes\": [\n      \"w terminie 14 dni od dnia złożenia wniosku, o którym mowa w art. 31a ust. 2\",\n      \"może wystąpić do właściwego miejscowo wojewody z wnioskiem o wydanie rozporządzenia o udostępnieniu nieruchomości na cele badań przyrodniczych\",\n      \"Wniosek o wydanie rozporządzenia, o którym mowa w ust. 1, zawiera określenie:\"\n    ],\n    \"why\": \"Wniosek o wydanie rozporządzenia uregulowano w art. 31a ust. 1, natomiast ust. 2 określa tylko wymaganą treść tego wniosku. Odesłanie w art. 31b ust. 1 do „wniosku, o którym mowa w art. 31a ust. 2” wskazuje jednostkę o innej treści.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/2018/1089\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 99 ust. 1\", \"art. 100\", \"art. 132 ust. 1\"],\n    \"quotes\": [\n      \"nadleśniczy oraz Prezes Krajowego Zasobu Nieruchomości opracowują wykazy nieruchomości Skarbu Państwa\",\n      \"Dyrektor Generalny Państwowego Gospodarstwa Leśnego Lasy Państwowe, Prezes Krajowego Zasobu Nieruchomości oraz podmioty, o których mowa w art. 99 ust. 2, przekazują Spółce Celowej wykazy nieruchomości, o których mowa w art. 99 ust. 1\"\n    ],\n    \"why\": \"Art. 99 ust. 1 wskazuje nadleśniczego jako podmiot opracowujący wykaz, a art. 100 i art. 132 ust. 1 wskazują w tym samym zakresie Dyrektora Generalnego Lasów Państwowych. To różne organy, a ustawa nie zawiera reguły, który z nich ma działać.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/2018/1089\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 61 ust. 6\", \"art. 4\"],\n    \"quotes\": [\n      \"ekspertyza rynku nieruchomości, o której mowa w art. 4\",\n      \"W celu nadzoru nad przygotowaniem i realizacją Programu ustanawia się Pełnomocnika.\"\n    ],\n    \"why\": \"W tym akcie art. 4 ustanawia Pełnomocnika, a nie ekspertyzę rynku nieruchomości. Odesłanie jest nieoznaczone nazwą aktu i wewnątrz ustawy prowadzi do przepisu o oczywiście innej treści.\",\n    \"confidence\": 0.55\n  }\n]"
+}

@@ -1,0 +1,30 @@
+{
+ "bundle": 74,
+ "elis": [
+  "DU/2017/2203",
+  "DU/2017/2217",
+  "DU/2017/2303",
+  "DU/2017/2361",
+  "DU/2017/2371",
+  "DU/2017/2383",
+  "DU/2017/2486",
+  "DU/2018/5"
+ ],
+ "chars": 926162,
+ "secs": 890,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 324765,
+  "completion_tokens": 53786,
+  "total_tokens": 378551,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 52081
+  }
+ },
+ "usd": 0.0593695,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2017/2203\",\"type\":\"odeslanie\",\"units\":[\"art. 109 ust. 1\",\"art. 109 ust. 2\",\"art. 109 ust. 3\",\"art. 110 ust. 3\"],\"quotes\":[\"Kwota roczna, o której mowa w art. 53 ust. 4, wynosi:\",\"W latach 2018–2022 przepisu art. 53 ust. 5 nie stosuje się.\"],\"why\":\"W tekście nie ma art. 53 – po art. 52 następuje „Rozdział 6 (uchylony)”, a potem art. 54. Odesłania do art. 53 ust. 4 i 5 (także w art. 109 ust. 3 i art. 110 ust. 3) wskazują więc jednostkę spoza tekstu.\",\"confidence\":0.85},{\"eli\":\"DU/2018/5\",\"type\":\"odeslanie\",\"units\":[\"art. 127 § 1\"],\"quotes\":[\"w zakresie wskazania ławników orzekających w postępowaniach określonych w art. 27 § 1 pkt 1 wykonuje sędzia, o którym mowa w art. 130\"],\"why\":\"Art. 27 jest w tym tekście w całości uchylony („Art. 27. (uchylony)”), więc odesłanie do jego § 1 pkt 1 nie ma odpowiednika.\",\"confidence\":0.85},{\"eli\":\"DU/2017/2203\",\"type\":\"odeslanie\",\"units\":[\"art. 146 pkt 2\"],\"quotes\":[\"zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 53 ust. 11\"],\"why\":\"Art. 53 należy do uchylonego rozdziału 6 i nie występuje w tekście. Przewiduje się zmianę dotychczasowego rozporządzenia na podstawie nieistniejącego przepisu.\",\"confidence\":0.8},{\"eli\":\"DU/2017/2203\",\"type\":\"odeslanie\",\"units\":[\"art. 95 ust. 2\"],\"quotes\":[\"Przepisy art. 31 ust. 1 pkt 2 i art. 33 ust. 1 pkt 2 stosuje się po raz pierwszy do dotacji udzielanych na rok 2019.\"],\"why\":\"Art. 31 ust. 1 w tym tekście nie ma wyliczenia punktów – jest jednym ustępem bez pkt 2. Odesłanie wskazuje nieistniejącą jednostkę redakcyjną.\",\"confidence\":0.75},{\"eli\":\"DU/2017/2203\",\"type\":\"odeslanie\",\"units\":[\"art. 96 ust. 1\"],\"quotes\":[\"o którym mowa odpowiednio w art. 31 ust. 1 pkt 1 i art. 33 ust. 1 pkt 1\"],\"why\":\"Art. 31 ust. 1 nie zawiera pkt 1, więc warunek, o którym mowa w odesłaniu, nie ma odpowiednika w tym przepisie.\",\"confidence\":0.75},{\"eli\":\"DU/2018/5\",\"type\":\"kolizja\",\"units\":[\"art. 29 § 3\",\"art. 29 § 5\"],\"quotes\":[\"Niedopuszczalne jest ustalanie lub ocena przez Sąd Najwyższy lub inny organ władzy zgodności z prawem powołania sędziego lub wynikającego z tego powołania uprawnienia do wykonywania zadań z zakresu wymiaru sprawiedliwości.\",\"Dopuszczalne jest badanie spełnienia przez sędziego Sądu Najwyższego lub sędziego delegowanego do pełnienia czynności sędziowskich w Sądzie Najwyższym wymogów niezawisłości i bezstronności z uwzględnieniem okoliczności towarzyszących jego powołaniu i jego postępowania po powołaniu\"],\"why\":\"§ 3 zakazuje oceny legalności powołania sędziego, a § 5 pozwala badać niezawisłość i bezstronność z uwzględnieniem okoliczności powołania. Brak reguły kolizyjnej wskazującej, w jakim zakresie okoliczności powołania mogą być jednak brane pod uwagę.\",\"confidence\":0.55},{\"eli\":\"DU/2018/5\",\"type\":\"liczby\",\"units\":[\"art. 21 § 1\",\"art. 21 § 1a\"],\"quotes\":[\"sędziowie wybrani przez zgromadzenia sędziów izby Sądu Najwyższego na okres 3 lat\",\"pełnią funkcję od dnia wyboru do dnia upływu kadencji sędziów orzekających w Izbie Odpowiedzialności Zawodowej w trakcie której zostali wybrani\"],\"why\":\"Dla członków Kolegium wybranych przez zgromadzenie sędziów IOZ okres pełnienia funkcji jest równy kadencji sędziów IOZ, która zgodnie z art. 22b § 1 wynosi 5 lat, a nie 3 lata. § 1a nie zawiera wyraźnego wyjątku od § 1.\",\"confidence\":0.55},{\"eli\":\"DU/2018/5\",\"type\":\"kolizja\",\"units\":[\"art. 75 § 1a\",\"art. 75 § 6\"],\"quotes\":[\"Za przewinienie dyscyplinarne określone w art. 72 § 1 pkt 2–4, wymierza się karę, o której mowa w § 1 pkt 5, a w przypadku mniejszej wagi – karę, o której mowa w § 1 pkt 3, 3a lub 4.\",\"W przypadku przewinienia dyscyplinarnego lub wykroczenia mniejszej wagi sąd dyscyplinarny może odstąpić od wymierzenia kary.\"],\"why\":\"Dla przewinienia mniejszej wagi § 1a nakazuje wymierzyć jedną z wskazanych kar, a § 6 pozwala w ogóle odstąpić od wymierzenia kary. Brak reguły pierwszeństwa między tymi przepisami.\",\"confidence\":0.5},{\"eli\":\"DU/2017/2371\",\"type\":\"liczby\",\"units\":[\"art. 38d ust. 1\"],\"quotes\":[\"do wysokości 10 985 732 tys. zł\",\"i art. 50 ust. 3 ustawy zmienianej w art. 38b\"],\"why\":\"Suma kwot wskazanych w ust. 1 dla art. 29b–29d, Funduszu Reprywatyzacji, Funduszu Emerytur Pomostowych, Funduszu Rezerwy Demograficznej, NFZ i dotacji z art. 11 ust. 2 ustawy zmienianej w art. 38a wynosi 9 885 732 tys. zł, a nie 10 985 732 tys. zł; różnica 1 100 000 tys. zł odpowiada limitowi FDS na 2018 r. z art. 51 ustawy zmienianej w art. 38b, do którego ust. 1 jednak nie odsyła (wskazuje art. 50 ust. 3).\",\"confidence\":0.5}]"
+}

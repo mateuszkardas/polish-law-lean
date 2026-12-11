@@ -1,0 +1,30 @@
+{
+ "bundle": 53,
+ "elis": [
+  "DU/2011/235",
+  "DU/2011/322",
+  "DU/2011/408",
+  "DU/2011/432",
+  "DU/2011/451",
+  "DU/2011/529",
+  "DU/2011/622",
+  "DU/2011/654"
+ ],
+ "chars": 893045,
+ "secs": 313,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 322175,
+  "completion_tokens": 27915,
+  "total_tokens": 350090,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 27290
+  }
+ },
+ "usd": 0.046175,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2011/654\",\"type\":\"odeslanie\",\"units\":[\"art. 88 ust. 3a\",\"art. 37\"],\"quotes\":[\"Pracownikom podmiotu leczniczego, o którym mowa w art. 37 ust. 4a, przysługuje oprócz składników wynagrodzenia, o których mowa w ust. 1, dodatek w wysokości od 10 % do 50 % miesięcznego wynagrodzenia zasadniczego.\"],\"why\":\"Art. 88 ust. 3a odsyła do art. 37 ust. 4a, ale art. 37 ma ust. 1–7 (w tym ust. 4, 5, 5a, 6 i 7), a nie ma ust. 4a. Odsyłana jednostka nie istnieje w tym tekście.\",\"confidence\":0.98},{\"eli\":\"DU/2011/654\",\"type\":\"liczby\",\"units\":[\"art. 94 ust. 1\",\"art. 94 ust. 2\",\"art. 93 ust. 4\"],\"quotes\":[\"z zastrzeżeniem art. 93 ust. 3 i 4\",\"Okres rozliczeniowy, o którym mowa w ust. 1, nie może być dłuższy niż miesiąc. W szczególnie uzasadnionych przypadkach okres rozliczeniowy może być przedłużony, niewięcej jednak niż do 4 miesięcy.\",\"Okres rozliczeniowy, o którym mowa w ust. 1–3, nie może przekraczać 3 miesięcy.\"],\"why\":\"Art. 94 ust. 1 wprost utrzymuje limit z art. 93 ust. 4, czyli 3 miesiące, a art. 94 ust. 2 pozwala przedłużyć ten sam okres rozliczeniowy do 4 miesięcy. Brak reguły kolizyjnej rozstrzygającej, który limit stosować.\",\"confidence\":0.93},{\"eli\":\"DU/2011/654\",\"type\":\"liczby\",\"units\":[\"art. 59 ust. 4\",\"art. 59a ust. 1\"],\"quotes\":[\"w terminie 7 miesięcy od dnia upływu terminu na sporządzenie sprawozdania finansowego\",\"w terminie 4 miesięcy i 15 dni od dnia sporządzenia sprawozdania finansowego\"],\"why\":\"Obie jednostki dotyczą tego samego programu naprawczego. Przy ustawowym terminie sporządzenia sprawozdania finansowego termin przekazania programu może wypaść wcześniej niż termin jego sporządzenia, co czyni drugi termin niemożliwym do dotrzymania.\",\"confidence\":0.88}]"
+}

@@ -1,0 +1,26 @@
+{
+ "bundle": 55,
+ "elis": [
+  "DU/2011/887",
+  "DU/2011/903",
+  "DU/2011/981",
+  "DU/2011/1029"
+ ],
+ "chars": 997063,
+ "secs": 589,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 344983,
+  "completion_tokens": 68150,
+  "total_tokens": 413133,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 66466
+  }
+ },
+ "usd": 0.0685733,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/2011/887\", \"type\": \"odeslanie\", \"units\": [\"art. 99 ust. 1\", \"art. 97 ust. 2\"], \"quotes\": [\"Dyrektor placówki opiekuńczo-wychowawczej, z wyłączeniem sytuacji, o której mowa w art. 97 ust. 2, może pełnić równocześnie funkcję wychowawcy.\", \"Art. 97. 1. Placówką opiekuńczo-wychowawczą kieruje dyrektor.\", \"2. (uchylony)\"], \"why\": \"Art. 99 ust. 1 wyłącza stosowanie do sytuacji opisanej w art. 97 ust. 2, tymczasem art. 97 ust. 2 jest w tym tekście uchylony (przypis: uchylony przez art. 43 pkt 8 ustawy z 25 czerwca 2015 r.), więc odesłanie nie ma przedmiotu.\", \"confidence\": 0.85},\n{\"eli\": \"DU/2011/981\", \"type\": \"odeslanie\", \"units\": [\"art. 210 ust. 3 pkt 1–4\", \"art. 53 ust. 1\"], \"quotes\": [\"mogą wykonywać czynności mierniczego górniczego, o których mowa w art. 53 ust. 1 pkt 5 lit. a\", \"mogą wykonywać czynności geologa górniczego, o których mowa w art. 53 ust. 1 pkt 6 lit. a\", \"4) mierniczego górniczego,\", \"5) geologa górniczego,\", \"6) geofizyka górniczego,\"], \"why\": \"Art. 53 ust. 1 nie ma w ogóle podziału na litery, a jego punktacja jest inna: pkt 5 to geolog górniczy, a pkt 6 – geofizyk górniczy. Odesłania z art. 210 ust. 3 pkt 1–4 wskazują więc jednostki nieistniejące (lit. a/b) i o treści innej niż ta, o której mowa (mierniczy, geolog).\", \"confidence\": 0.85},\n{\"eli\": \"DU/2011/887\", \"type\": \"odeslanie\", \"units\": [\"art. 248\", \"art. 86 ust. 1\"], \"quotes\": [\"Waloryzacja wynagrodzeń i świadczeń, o której mowa w art. 86 ust. 1, po raz pierwszy jest dokonywana w roku kalendarzowym następującym po roku, w którym niniejsza ustawa weszła w życie.\", \"Art. 86. 1. (uchylony)\"], \"why\": \"Art. 248 odsyła do waloryzacji z art. 86 ust. 1, który w tekście jednolitym jest oznaczony jako uchylony; pozostała w art. 86 regulacja waloryzacji kwot to ust. 2.\", \"confidence\": 0.7},\n{\"eli\": \"DU/2011/981\", \"type\": \"odeslanie\", \"units\": [\"art. 224\", \"art. 14 ust. 4\", \"art. 35 ust. 4\"], \"quotes\": [\"zachowują moc do czasu wejścia w życie aktów wykonawczych wydanych na podstawie art. 14 ust. 4, art. 26 ust. 5, art. 35 ust. 4\", \"Art. 14. (uchylony)\", \"4. (uchylony)\"], \"why\": \"Art. 224 wskazuje jako podstawę przyszłych aktów wykonawczych niniejszej ustawy art. 14 ust. 4 oraz art. 35 ust. 4, a obie te jednostki są w tekście oznaczone jako uchylone.\", \"confidence\": 0.55},\n{\"eli\": \"DU/2011/903\", \"type\": \"kolizja\", \"units\": [\"art. 7 ust. 1\", \"art. 7 ust. 2\", \"art. 7 ust. 3\"], \"quotes\": [\"Telewizja Polska S.A. rozpowszechnia w multipleksie I programy telewizyjne\", \"przy wykorzystaniu częstotliwości ustalonych w planie zagospodarowania częstotliwości dla multipleksu III\", \"z wykorzystaniem częstotliwości ustalonych w planie zagospodarowania częstotliwości dla multipleksu I, które wykorzystywane będą w tym multipleksie po terminie, o którym mowa w ust. 2\"], \"why\": \"Ust. 1 i 3 wiążą Telewizję Polską z multipleksem I (i jego częstotliwościami), a ust. 2 nakazuje rozpowszechnianie w multipleksie I przy wykorzystaniu częstotliwości przewidzianych dla multipleksu III – bez reguły kolizyjnej.\", \"confidence\": 0.45},\n{\"eli\": \"DU/2011/981\", \"type\": \"kolizja\", \"units\": [\"art. 175 ust. 2 pkt 1 lit. a\", \"art. 117 pkt 3\"], \"quotes\": [\"prowadzenia ewidencji osób przebywających w zakładzie górniczym oraz – w przypadku zakładów górniczych wydobywających węgiel kamienny – czasu przebywania w podziemnych wyrobiskach górniczych\", \"prowadzić ewidencję osób przebywających w zakładzie górniczym, przez wskazanie imienia i nazwiska oraz stanowiska służbowego\"], \"why\": \"Art. 175 ust. 2 pkt 1 lit. a pozwala ukarać kierownika ruchu za brak ewidencji czasu przebywania w podziemnych wyrobiskach, choć art. 117 pkt 3 wymaga jedynie ewidencji osób (imię, nazwisko, stanowisko), a ustawodawca nie wskazał innej podstawy tego obowiązku.\", \"confidence\": 0.45},\n{\"eli\": \"DU/2011/887\", \"type\": \"odeslanie\", \"units\": [\"art. 191 ust. 14\", \"art. 92 ust. 10\", \"art. 195 ust. 1\"], \"quotes\": [\"kwoty, o których mowa w art. 92 ust. 10, dzieli się, uwzględniając wysokość poniesionych wydatków\", \"Uzyskane kwoty zalicza się w pierwszej kolejności na poczet należności najdawniej wymagalnych.\", \"uzyskaną opłatę, o której mowa w art. 193 ust. 1, dzieli się proporcjonalnie do poniesionych wydatków\"], \"why\": \"Art. 191 ust. 14 reguluje podział kwot między gminę i powiat, ale odsyła do art. 92 ust. 10, który dotyczy kolejności zaliczania wpłat, a nie podziału; analogiczny podział reguluje art. 195 ust. 1.\", \"confidence\": 0.35}]"
+}

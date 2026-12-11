@@ -1,0 +1,30 @@
+{
+ "bundle": 57,
+ "elis": [
+  "DU/2011/1241",
+  "DU/2011/1243",
+  "DU/2011/1336",
+  "DU/2011/1367",
+  "DU/2011/1368",
+  "DU/2011/1370",
+  "DU/2011/1371",
+  "DU/2011/1378"
+ ],
+ "chars": 750145,
+ "secs": 833,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 265039,
+  "completion_tokens": 106597,
+  "total_tokens": 371636,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 104842
+  }
+ },
+ "usd": 0.0798024,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2011/1367\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 129\", \"art. 29\"],\n    \"quotes\": [\n      \"Umowa z producentem blankietów, o których mowa w art. 29, zawarta przed dniem wejścia w życie niniejszej ustawy zachowuje ważność przez okres, na który została zawarta.\",\n      \"Art. 29. (uchylony)\"\n    ],\n    \"why\": \"Przepis przejściowy odsyła do art. 29, który w tym tekście jest już uchylony, więc nie istnieje norma o blankietach, do której odsyła. Odesłanie jest wewnętrznie puste i nie da się ustalić, jaka umowa jest objęta ochroną.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2011/1370\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 12 pkt 1\", \"art. 17 ust. 1 pkt 3\", \"art. 24\", \"art. 25\"],\n    \"quotes\": [\n      \"prawo i termin odstąpienia od umowy zgodnie z przepisami art. 24 i art. 25;\",\n      \"prawo i termin odstąpienia przez konsumenta od umowy zgodnie z przepisami art. 24 i art. 25;\"\n    ],\n    \"why\": \"Oba przepisy każą szukać prawa i terminu odstąpienia w art. 24 i art. 25, tymczasem art. 24 reguluje tylko obowiązek zawiadomienia przedsiębiorcy o zbyciu praw na rzecz innych konsumentów, a nie odstąpienie. Prawo odstąpienia reguluje art. 25 (wraz z art. 26 i art. 28), więc odesłanie do art. 24 prowadzi do jednostki o oczywiście innej treści.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/2011/1368\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 127 ust. 2 pkt 3\", \"art. 87 ust. 1\"],\n    \"quotes\": [\n      \"armator, kapitan lub przedstawiciel kapitana statku zmierzającego do portu polskiego albo portu państwa członkowskiego Unii Europejskiej, w przypadku statku o polskiej przynależności, który nie przekazuje kapitanowi portu informacji dotyczących identyfikacji statku, portu przeznaczenia, przewidywanego czasu przybycia do portu przeznaczenia i przewidywanego czasu wyjścia z portu oraz liczby wszystkich osób na statku;\",\n      \"jest obowiązany przekazać właściwemu dyrektorowi urzędu morskiego informację dotyczącą identyfikacji statku, portu przeznaczenia, przewidywanego czasu przybycia do portu i przewidywanego czasu wyjścia z portu oraz liczby wszystkich osób na pokładzie\"\n    ],\n    \"why\": \"Obowiązek z art. 87 ust. 1 dotyczy przekazania informacji właściwemu dyrektorowi urzędu morskiego, a opis naruszenia w art. 127 ust. 2 pkt 3 dotyczy ich nieprzekazania kapitanowi portu. Kapitan portu jest odrębnym podmiotem (art. 87 ust. 4 i 5, art. 109), a zgłoszenie mu określonych statków ma własny typ naruszenia w art. 127 ust. 2 pkt 4.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2011/1368\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 36 ust. 2\", \"art. 36 ust. 4\"],\n    \"quotes\": [\n      \"liczba nieprzeprowadzonych inspekcji statków o priorytecie I nie może być większa niż 30 % liczby takich statków zawijających do polskich portów\",\n      \"liczba statków, których nie poddano inspekcji, nie może być większa niż: 1) 5 % liczby statków o priorytecie I i profilu wysokiego ryzyka; 2) 10 % liczby statków o priorytecie I i profilu innym niż wysokiego ryzyka.\"\n    ],\n    \"why\": \"Ust. 2 dopuszcza pozostawienie bez inspekcji do 30 % statków o priorytecie I, a ust. 4 dla tej samej sytuacji braku możliwości skontrolowania wszystkich ogranicza brak inspekcji do 5 % lub 10 %. Oba limity dotyczą tego samego obowiązku, a ustawa nie zawiera reguły, który z nich ma pierwszeństwo.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2011/1368\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 20 ust. 1c\", \"art. 20 ust. 1d\"],\n    \"quotes\": [\n      \"inspekcję doraźną, o której mowa w ust. 1 pkt 5 lit. d i f, przeprowadza upoważniona uznana organizacja\",\n      \"organ inspekcyjny może odstąpić od przeprowadzenia inspekcji doraźnych, o których mowa w ust. 1 pkt 5 lit. d i e\"\n    ],\n    \"why\": \"Ust. 1c przypisuje wykonanie inspekcji z ust. 1 pkt 5 lit. d uznanej organizacji, a ust. 1d przyznaje prawo odstąpienia od tej samej inspekcji organowi inspekcyjnemu. Tekst nie wskazuje, czy organ może zrezygnować z czynności, którą ma wykonać inny podmiot, ani nie zawiera reguły kolizyjnej.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/2011/1368\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 5 pkt 10a\", \"załącznik, część I, pkt 19.6\"],\n    \"quotes\": [\n      \"długości statku – należy przez to rozumieć 96 % całkowitej długości kadłuba mierzonej w płaszczyźnie wodnicy równoległej do płaszczyzny podstawowej na wysokości równej 85 % wysokości bocznej lub długość mierzoną od przedniej krawędzi dziobnicy do osi trzonu sterowego w płaszczyźnie tej wodnicy, jeżeli długość ta jest większa\",\n      \"Ilekroć opłaty przewidziane taryfą są uzależnione od długości, należy przez to rozumieć długość całkowitą statku.\"\n    ],\n    \"why\": \"Ustawa definiuje „długość statku” jako 96 % długości kadłuba (albo długość do osi trzonu sterowego, jeśli większa), a załącznik taryfowy nakazuje przy opłatach rozumieć przez długość „długość całkowitą statku”. Ten sam termin ma więc w jednym akcie dwa różne znaczenia, bez odesłania do definicji ustawowej.\",\n    \"confidence\": 0.3\n  }\n]"
+}

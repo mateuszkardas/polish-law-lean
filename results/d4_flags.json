@@ -1,0 +1,1429 @@
+{
+ "snapshot": "2026-12-11",
+ "acts": 21884,
+ "flags": [
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1945/54",
+   "title": "Dekret z dnia 8 marca 1945 r. o częściowej zmianie prawa o ustroju sądów powszechnych.",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1945-02-28",
+   "announcementDate": "1945-03-08",
+   "days": 8
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1959/61",
+   "title": "Ustawa z dnia 31 stycznia 1959 r. o zmianie dekretu o zobowiązaniach podatkowych.",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1959-01-01",
+   "announcementDate": "1959-01-31",
+   "days": 30
+  },
+  {
+   "check": "C5_repealer_not_in_force",
+   "eli": "DU/1921/267",
+   "title": "Ustawa z dnia 17 marca 1921 r. - Konstytucja Rzeczypospolitej Polskiej.",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "repealer": "DU/1935/227",
+   "repealer_status": "bez statusu"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1993/5",
+   "title": "Rozporządzenie Ministra Zdrowia i Opieki Społecznej z dnia 14 grudnia 1992 r. w sprawie trybu postępowania w sprawach stwierdzania prawa wykonywania zawodu apte",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "1992-01-21",
+   "announcementDate": "1992-12-14",
+   "days": 328
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2001/974",
+   "title": "Ustawa z dnia 20 lipca 2001 r. o świadczeniu dla cywilnych ofiar wojny.",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2005-01-01",
+   "repealDate": "2004-12-31"
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2001/23",
+   "title": "Ustawa z dnia 29 listopada 2000 r. o zmianie ustawy o ochronie osób i mienia.",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2004-05-01",
+   "repealDate": "2004-04-30"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2014/21",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych z dnia 30 grudnia 2013 r. zmieniające rozporządzenie w sprawie dokumentów, które uniemożliwiają ustalenie danych iden",
+   "status": "akt objęty tekstem jednolitym",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2013-01-08",
+   "announcementDate": "2013-12-30",
+   "days": 356
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2024/1618",
+   "title": "Rozporządzenie Ministra Przemysłu oraz Ministra Klimatu i Środowiska z dnia 4 listopada 2024 r. w sprawie wymagań jakościowych dla paliw stałych",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2024-02-08",
+   "announcementDate": "2024-11-04",
+   "days": 270
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2016/2015",
+   "title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 grudnia 2016 r. zmieniające rozporządzenie w sprawie określenia obszarów objętych nakazami, zakazami l",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2014-12-14",
+   "announcementDate": "2016-12-14",
+   "days": 731
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2016/1162",
+   "title": "Rozporządzenie Ministra Cyfryzacji z dnia 26 lipca 2016 r. w sprawie zakresu danych udostępnianych w postaci elektronicznej z centralnej ewidencji pojazdów",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2018-06-04",
+   "repealDate": "2017-11-13"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2016/6",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 grudnia 2015 r. w sprawie szczegółowych zasad gospodarki finansowej Funduszu Wsparcia Państ",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2015-01-05",
+   "announcementDate": "2015-12-23",
+   "days": 352
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2016/1148",
+   "title": "Rozporządzenie Ministra Cyfryzacji z dnia 20 lipca 2016 r. w sprawie wzoru wniosku o udostępnienie danych z centralnej ewidencji pojazdów",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2018-06-04",
+   "repealDate": "2017-11-13"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2016/624",
+   "title": "Rozporządzenie Ministra Środowiska z dnia 11 kwietnia 2016 r. w sprawie klasyfikacji mikroorganizmów i organizmów wykorzystywanych podczas zamkniętego użycia GM",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2016-02-20",
+   "announcementDate": "2016-04-11",
+   "days": 51
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2016/413",
+   "title": "Rozporządzenie Ministra Cyfryzacji z dnia 23 marca 2016 r. w sprawie zakresu danych udostępnianych podmiotom obowiązanym do przekazywania danych do centralnej e",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2018-06-04",
+   "repealDate": "2017-11-13"
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2016/430",
+   "title": "Rozporządzenie Ministra Cyfryzacji z dnia 30 marca 2016 r. w sprawie katalogu danych gromadzonych w centralnej ewidencji pojazdów",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2018-06-04",
+   "repealDate": "2017-11-13"
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2016/433",
+   "title": "Rozporządzenie Ministra Cyfryzacji z dnia 30 marca 2016 r. w sprawie wymagań technicznych i jakościowych w zakresie standardów przesyłanych danych do centralnej",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2018-06-04",
+   "repealDate": "2017-11-13"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2016/1646",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 5 października 2016 r. w sprawie dokonania przeniesień niektórych planowanych dochodów i wydatków budżetu państwa o",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2016-01-01",
+   "announcementDate": "2016-10-05",
+   "days": 278
+  },
+  {
+   "check": "C3_repealed_no_date",
+   "eli": "DU/1927/74",
+   "title": "Rozporządzenie Prezydenta Rzeczypospolitej z dnia 1 lutego 1927 r. o zniesieniu służebności w województwie kieleckiem, lubelskiem, łódzkiem, warszawskiem i w za",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "repealers": []
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2003/1775",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 września 2003 r. w sprawie przypadków, w których funkcjonariusze straży ochrony kolei mogą ",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2003-08-11",
+   "announcementDate": "2003-09-26",
+   "days": 46
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1997/83",
+   "title": "Ustawa z dnia 24 stycznia 1997 r. o zmianie ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego.",
+   "status": "akt objęty tekstem jednolitym",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "1997-01-01",
+   "announcementDate": "1997-01-24",
+   "days": 23
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2019/1908",
+   "title": "Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 30 września 2019 r. w sprawie powierzenia prowadzenia rejestru jachtów i innych jednost",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2019-08-01",
+   "announcementDate": "2019-09-30",
+   "days": 60
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2007/1648",
+   "title": "Rozporządzenie Ministra Środowiska z dnia 15 listopada 2007 r. zmieniające rozporządzenie w sprawie określenia okresów polowań na zwierzęta łowne",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2007-12-12",
+   "repealDate": "2007-12-10"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2007/284",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 lutego 2007 r. zmieniające rozporządzenie w sprawie przeprowadzenia postępowania dyscyplina",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2006-03-28",
+   "announcementDate": "2007-02-26",
+   "days": 335
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2017/1991",
+   "title": "Rozporządzenie Ministra Środowiska z dnia 23 października 2017 r. zmieniające rozporządzenie w sprawie określenia okresów polowań na zwierzęta łowne",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2017-11-09",
+   "repealDate": "2017-10-26"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2017/195",
+   "title": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 17 stycznia 2017 r. w sprawie testu umiejętności w toku postępowania w sprawie uznania kwalifikacji do wykonyw",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2017-01-15",
+   "announcementDate": "2017-01-17",
+   "days": 2
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1991/75",
+   "title": "Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego.",
+   "status": "akt posiada tekst jednolity",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "1991-01-01",
+   "announcementDate": "1991-01-24",
+   "days": 23
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1991/481",
+   "title": "Rozporządzenie Ministra Finansów z dnia 21 listopada 1991 r. w sprawie obowiązku składania przez jednoosobowe spółki Skarbu Państwa deklaracji o wysokości należ",
+   "status": "nieobowiązujący - uchylona podstawa prawna",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1991-02-02",
+   "announcementDate": "1991-11-21",
+   "days": 292
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1991/18",
+   "title": "Ustawa z dnia 5 stycznia 1991 r. Prawo budżetowe.",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1991-01-01",
+   "announcementDate": "1991-01-05",
+   "days": 4
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2025/965",
+   "title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 lipca 2025 r. zmieniające rozporządzenie w sprawie szczegółowych wymagań w zakresie jakości handlowej s",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2025-06-14",
+   "announcementDate": "2025-07-09",
+   "days": 25
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2025/1522",
+   "title": "Rozporządzenie Ministra Infrastruktury z dnia 28 października 2025 r. zmieniające rozporządzenie w sprawie warunków eksploatacji lotnisk",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2025-02-06",
+   "announcementDate": "2025-10-28",
+   "days": 264
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2021/1102",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 czerwca 2021 r. w sprawie zmiany rozporządzenia zmieniającego rozporządzenie w sprawie legi",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2021-06-01",
+   "announcementDate": "2021-06-17",
+   "days": 16
+  },
+  {
+   "check": "C1_in_force_past_repeal",
+   "eli": "DU/1996/113",
+   "title": "Ustawa z dnia 18 stycznia 1996 r. o kulturze fizycznej.",
+   "status": "uchylony",
+   "inForce": "IN_FORCE",
+   "repealDate": "2010-10-16"
+  },
+  {
+   "check": "C2_status_vs_inforce",
+   "eli": "DU/1996/113",
+   "title": "Ustawa z dnia 18 stycznia 1996 r. o kulturze fizycznej.",
+   "status": "uchylony",
+   "inForce": "IN_FORCE",
+   "repealDate": "2010-10-16"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2008/55",
+   "title": "Rozporządzenie Rady Ministrów z dnia 15 stycznia 2008 r. zmieniające rozporządzenie w sprawie szczegółowych warunków i trybu udzielania pomocy finansowej na dos",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2007-01-21",
+   "announcementDate": "2008-01-15",
+   "days": 359
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1928/406",
+   "title": "Rozporządzenie Ministra Rolnictwa z dnia 18 lutego 1928 r. w porozumieniu z Ministrem Skarbu o włączeniu influency koni do chorób, podlegających obowiązkowi zgł",
+   "status": "nieobowiązujący - uchylona podstawa prawna",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1928-01-01",
+   "announcementDate": "1928-02-18",
+   "days": 48
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1928/408",
+   "title": "Rozporządzenie Ministra Rolnictwa z dnia 22 marca 1928 r. wydane w porozumieniu z Ministrem Komunikacji o zaopatrywaniu zwierząt w świadectwa miejsca pochodzeni",
+   "status": "nieobowiązujący - uchylona podstawa prawna",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1928-01-01",
+   "announcementDate": "1928-03-22",
+   "days": 81
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1928/167",
+   "title": "Rozporządzenie Ministra Rolnictwa z dnia 9 stycznia 1928 r. wydane w porozumieniu z Ministrami: Spraw Wewnętrznych, Skarbu i Komunikacji w sprawie wykonania roz",
+   "status": "nieobowiązujący - uchylona podstawa prawna",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1928-01-01",
+   "announcementDate": "1928-01-09",
+   "days": 8
+  },
+  {
+   "check": "C3_repealed_no_date",
+   "eli": "DU/2000/1038",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 3 listopada 2000 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Edukacji Narodowe",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "repealers": []
+  },
+  {
+   "check": "C3_repealed_no_date",
+   "eli": "DU/2000/92",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 4 lutego 2000 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Edukacji Narodowej.",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "repealers": []
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2000/69",
+   "title": "Ustawa z dnia 6 stycznia 2000 r. o Rzeczniku Praw Dziecka.",
+   "status": "akt posiada tekst jednolity",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2000-01-01",
+   "announcementDate": "2000-01-06",
+   "days": 5
+  },
+  {
+   "check": "C3_repealed_no_date",
+   "eli": "DU/1983/318",
+   "title": "Ustawa z dnia 21 grudnia 1983 r. o zmianie niektórych ustaw wprowadzających reformę gospodarczą.",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "repealers": []
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1973/276",
+   "title": "Ustawa z dnia 22 listopada 1973 r. o zmianie ustawy o radach narodowych.",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1973-02-09",
+   "announcementDate": "1973-11-22",
+   "days": 286
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1992/32",
+   "title": "Rozporządzenie Ministra Finansów z dnia 29 stycznia 1992 r. zmieniające rozporządzenie w sprawie stawek podatku obrotowego od osób fizycznych oraz nie będących ",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1991-02-01",
+   "announcementDate": "1992-01-29",
+   "days": 362
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/1992/391",
+   "title": "Rozporządzenie Ministra Ochrony Środowiska, Zasobów Naturalnych i Leśnictwa z dnia 30 września 1992 r. w sprawie szczegółowych warunków gospodarki zasobami złóż",
+   "status": "nieobowiązujący - uchylona podstawa prawna",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1992-10-31",
+   "repealDate": "1992-09-02"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1957/158",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 13 lipca 1957 r. w sprawie organizacji komisji dyscyplinarnych przy urzędach górniczych i postępowania dyscyplinarn",
+   "status": "nieobowiązujący - uchylona podstawa prawna",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1957-07-12",
+   "announcementDate": "1957-07-13",
+   "days": 1
+  },
+  {
+   "check": "C1_in_force_past_repeal",
+   "eli": "DU/1994/369",
+   "title": "Ustawa z dnia 24 czerwca 1994 r. o restrukturyzacji banków spółdzielczych i Banku Gospodarki Żywnościowej oraz o zmianie niektórych ustaw.",
+   "status": "uchylony",
+   "inForce": "IN_FORCE",
+   "repealDate": "2001-01-28"
+  },
+  {
+   "check": "C2_status_vs_inforce",
+   "eli": "DU/1994/369",
+   "title": "Ustawa z dnia 24 czerwca 1994 r. o restrukturyzacji banków spółdzielczych i Banku Gospodarki Żywnościowej oraz o zmianie niektórych ustaw.",
+   "status": "uchylony",
+   "inForce": "IN_FORCE",
+   "repealDate": "2001-01-28"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1989/256",
+   "title": "Rozporządzenie Rady Ministrów z dnia 29 lipca 1989 r. zmieniające rozporządzenie w sprawie wysokości i zasad ustalania norm wynagrodzeń stanowiących koszty uzys",
+   "status": "nieobowiązujący - uchylona podstawa prawna",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1989-07-01",
+   "announcementDate": "1989-07-29",
+   "days": 28
+  },
+  {
+   "check": "C1_in_force_past_repeal",
+   "eli": "DU/1989/21",
+   "title": "Ustawa z dnia 31 stycznia 1989 r. Prawo bankowe.",
+   "status": "uchylony",
+   "inForce": "IN_FORCE",
+   "repealDate": "1998-01-01"
+  },
+  {
+   "check": "C2_status_vs_inforce",
+   "eli": "DU/1989/21",
+   "title": "Ustawa z dnia 31 stycznia 1989 r. Prawo bankowe.",
+   "status": "uchylony",
+   "inForce": "IN_FORCE",
+   "repealDate": "1998-01-01"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/1989/350",
+   "title": "Ustawa z dnia 30 października 1989 r. o zmianie ustawy budżetowej na rok 1989 i ustawy - Prawo bankowe oraz o uregulowaniu innych spraw związanych z gospodarką ",
+   "status": "wygaśnięcie aktu",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "1989-10-01",
+   "announcementDate": "1989-10-30",
+   "days": 29
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2022/76",
+   "title": "Rozporządzenie Ministra Obrony Narodowej z dnia 2 grudnia 2021 r. zmieniające rozporządzenie w sprawie wojskowych dokumentów osobistych żołnierzy zawodowych",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2022-05-01",
+   "repealDate": "2022-04-23"
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2013/126",
+   "title": "Rozporządzenie Ministra Sprawiedliwości z dnia 16 stycznia 2013 r. w sprawie określenia wzoru zaświadczenia stosowanego w razie wystąpienia do państwa członkows",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2012-02-22",
+   "announcementDate": "2013-01-16",
+   "days": 329
+  },
+  {
+   "check": "C3_repealed_no_date",
+   "eli": "DU/2013/368",
+   "title": "Rozporządzenie Ministra Zdrowia z dnia 1 marca 2013 r. w sprawie leczenia substytucyjnego",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "repealers": []
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2719",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra do spraw Równości",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2712",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra do spraw Unii Europejskiej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2707",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Obrony Narodowej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2716",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Nauki",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2710",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Finansów",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2705",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra do spraw Społeczeństwa Obywatelskiego",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2709",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra do spraw Polityki Senioralnej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2721",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju i Technologii",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2715",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Rodziny, Pracy i Polityki Społecznej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2720",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Cyfryzacji",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2727",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 19 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Przemysłu",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-19",
+   "days": 6
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2711",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Funduszy i Polityki Regionalnej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2717",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Edukacji",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2023/2725",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "entryIntoForce": "2023-12-13",
+   "announcementDate": "2023-12-18",
+   "days": 5
+  },
+  {
+   "check": "C7_repeal_before_force",
+   "eli": "DU/2015/1433",
+   "title": "Ustawa z dnia 5 sierpnia 2015 r. o kształtowaniu ustroju rolnego",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2016-05-01",
+   "repealDate": "2016-04-30"
+  },
+  {
+   "check": "C3_repealed_no_date",
+   "eli": "DU/1999/1117",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 30 listopada 1999 r. w sprawie szczegółowego zakresu działania Ministra Edukacji Narodowej.",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "repealers": []
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2006/623",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 maja 2006 r. zmieniające rozporządzenie w sprawie wysokości i warunków przyznawania funkcjo",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2006-04-01",
+   "announcementDate": "2006-05-17",
+   "days": 46
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2006/627",
+   "title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 18 maja 2006 r. zmieniające rozporządzenie w sprawie kwalifikacji osób ubiegających się o stanowisko dyre",
+   "status": "uznany za uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2005-05-31",
+   "announcementDate": "2006-05-18",
+   "days": 352
+  },
+  {
+   "check": "C6_force_before_publish",
+   "eli": "DU/2006/475",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 6 kwietnia 2006 r. zmieniające rozporządzenie w sprawie warunków w zakresie wykształcenia, kwa",
+   "status": "uchylony",
+   "inForce": "NOT_IN_FORCE",
+   "entryIntoForce": "2004-04-21",
+   "announcementDate": "2006-04-06",
+   "days": 715
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1983/62",
+   "title": "Rozporządzenie Rady Ministrów z dnia 14 lutego 1983 r. w sprawie szczegółowego zakresu działania Ministra Budownictwa i Przemysłu Materiałów Budowlanych.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1985/262",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1985-11-12"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1983/280",
+   "title": "Rozporządzenie Rady Ministrów z dnia 17 października 1983 r. w sprawie szczegółowego zakresu działania Ministra Administracji i Gospodarki Przestrzennej.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1985/262",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1985-11-12"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/385",
+   "title": "Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 19 kwietnia 2000 r. w sprawie zarządzenia wyborów uzupełniających do Sejmu Rzeczypospolitej Polskiej.",
+   "status": "akt jednorazowy",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2001/499",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2001-05-31"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/1064",
+   "title": "Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 16 listopada 2000 r. w sprawie zarządzenia wyborów uzupełniających do Senatu Rzeczypospolitej Polskie",
+   "status": "akt jednorazowy",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2001/499",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2001-05-31"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1997/422",
+   "title": "Zarządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 25 czerwca 1997 r. w sprawie zarządzenia wyborów do Sejmu i Senatu Rzeczypospolitej Polskiej.",
+   "status": "akt jednorazowy",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2001/499",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2001-05-31"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2011/1485",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Społecznej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2014/1260",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2014-09-22"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2011/1478",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2014/1252",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2014-09-22"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2011/1488",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2014/1262",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2014-09-22"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2011/1671",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 27 grudnia 2011 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2014/1267",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2014-09-22"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2011/1493",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 listopada 2011 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2014/1267",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2014-09-22"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2017/2323",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 13 grudnia 2017 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2018/96",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2018-01-12"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2002/304",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 29 marca 2002 r. w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Społecznej.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2003/5",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2003-01-08"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/760",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 20 czerwca 2007 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki S",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1598",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/243",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 1 marca 2007 r. w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Społecznej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1598",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/1041",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 13 sierpnia 2007 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki ",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1598",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/910",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 lipca 2006 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki Morskiej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/242",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-03-02"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/914",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 lipca 2006 r. w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Społecznej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/243",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-03-02"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/246",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 1 marca 2007 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1606",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/922",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 lipca 2006 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1606",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/954",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 25 lipca 2007 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Gospodarki",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1593",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/909",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 lipca 2006 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1593",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/761",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 20 czerwca 2007 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Rozwoju Regionalne",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1600",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/1042",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 13 sierpnia 2007 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Rozwoju Regionaln",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1600",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/916",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 lipca 2006 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju Regionalnego",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2007/1600",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2007-11-20"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2016/1788",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 28 października 2016 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra - Członka Rad",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2313",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2015/2093",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 9 grudnia 2015 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra - Członka Rady Mini",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2313",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2015/1927",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 19 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra - Członka Rady Ministrów Henryka Kowalczyka",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2313",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2015/2095",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 9 grudnia 2015 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2323",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2015/1904",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2323",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2015/1921",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra - Członka Rady Ministrów Mariusza Kamińskie",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2332",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2015/2091",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 9 grudnia 2015 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Gospodarki Morskiej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2324",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2015/1909",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 17 listopada 2015 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki Morskiej i Żeglugi Śródlądowej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2017/2324",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2017-12-13"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2002/868",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 1 lipca 2002 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2004/1126",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2004-05-04"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2004/1126",
+   "title": "Rozporządzenie Rady Ministrów z dnia 4 maja 2004 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2004/1434",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2004-06-14"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2001/801",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 20 lipca 2001 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Gospodarki.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/98",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 4 lutego 2000 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Spo",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/591",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 20 czerwca 2000 r. w sprawie szczegółowego zakresu działania Ministra Transportu i Gospodarki Morskiej.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/588",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 20 czerwca 2000 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/536",
+   "title": "Rozporządzenie Rady Ministrów z dnia 6 czerwca 2000 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Środowiska.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/104",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 4 lutego 2000 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Środowiska.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/100",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 4 lutego 2000 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1999/1283",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 30 grudnia 1999 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Środowiska.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1999/1121",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 30 listopada 1999 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1999/1035",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 10 listopada 1999 r. w sprawie szczegółowego zakresu działania Ministra Środowiska.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1999/1033",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 10 listopada 1999 r. w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Społecznej.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1996/492",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1997-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1985/326",
+   "title": "Rozporządzenie Rady Ministrów z dnia 27 grudnia 1985 r. w sprawie szczegółowego zakresu działania Ministra Budownictwa, Gospodarki Przestrzennej i Komunalnej.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1987/173",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1987-10-24"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1985/331",
+   "title": "Rozporządzenie Rady Ministrów z dnia 27 grudnia 1985 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra Przemysłu Chemicznego i Le",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1987/180",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1987-10-24"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1982/129",
+   "title": "Rozporządzenie Rady Ministrów z dnia 19 maja 1982 r. w sprawie szczegółowego zakresu działania Ministra Przemysłu Chemicznego i Lekkiego.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1987/180",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1987-10-24"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2004/1438",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 11 czerwca 2004 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2005/1899",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2005-11-02"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2000/589",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 20 czerwca 2000 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju Regionalnego i Budownictwa.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2005/1893",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2005-11-02"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2004/1434",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 11 czerwca 2004 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2005/1894",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2005-11-02"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/1606",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 16 listopada 2007 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2011/1493",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2011-11-18"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/1593",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 16 listopada 2007 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2011/1478",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2011-11-18"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/1600",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 16 listopada 2007 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju Regionalnego",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2011/1487",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2011-11-18"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2007/1598",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 16 listopada 2007 r. w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Społecznej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2011/1485",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2011-11-18"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/1985/330",
+   "title": "Rozporządzenie Rady Ministrów z dnia 27 grudnia 1985 r. w sprawie szczegółowego zakresu działania Ministra Ochrony Środowiska i Zasobów Naturalnych.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/1989/433",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "1990-01-01"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2001/624",
+   "title": "Rozporządzenie Ministra Edukacji Narodowej z dnia 21 maja 2001 r. w sprawie ramowych statutów publicznego przedszkola oraz publicznych szkół.",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2013/1265",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2013-11-14"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2020/698",
+   "title": "Rozporządzenie Ministra Cyfryzacji z dnia 18 kwietnia 2020 r. w sprawie wzorów dokumentów wydawanych z zakresu rejestracji stanu cywilnego",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2023/1023",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2024-02-15"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2021/1831",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 września 2021 r. zmieniające rozporządzenie w sprawie warstwy elektronicznej dowodu osobist",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2023/1234",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2023-07-14"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2019/400",
+   "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 lutego 2019 r. w sprawie warstwy elektronicznej dowodu osobistego",
+   "status": "akt posiada tekst jednolity",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2023/1234",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2023-07-14"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2014/1262",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2015/1902",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2015-11-18"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2014/1252",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2015/1909",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2015-11-18"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2014/1267",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 22 września 2014 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2015/1904",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2015-11-18"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/541",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 5 maja 2006 r. w sprawie szczegółowego zakresu działania Ministra Transportu",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/923",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2005/1899",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 31 października 2005 r. w sprawie szczegółowego zakresu działania Ministra Środowiska",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/922",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2005/1894",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 31 października 2005 r. w sprawie szczegółowego zakresu działania Ministra Skarbu Państwa",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/917",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/539",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 5 maja 2006 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki Morskiej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/910",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2005/1891",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 31 października 2005 r. w sprawie szczegółowego zakresu działania Ministra Pracy i Polityki Społecznej",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/914",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2005/1888",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 31 października 2005 r. w sprawie szczegółowego zakresu działania Ministra Gospodarki",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/909",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/450",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 13 kwietnia 2006 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu działania Ministra-członka Rady Mini",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/998",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-08-08"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2005/1904",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 2 listopada 2005 r. w sprawie szczegółowego zakresu działania Ministra-członka Rady Ministrów Zbigniewa Wassermana",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/998",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-08-08"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2005/1893",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 31 października 2005 r. w sprawie szczegółowego zakresu działania Ministra Rozwoju Regionalnego",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/916",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  },
+  {
+   "check": "C4_repealer_says_gone",
+   "eli": "DU/2006/537",
+   "title": "Rozporządzenie Prezesa Rady Ministrów z dnia 5 maja 2006 r. w sprawie szczegółowego zakresu działania Ministra Budownictwa",
+   "status": "obowiązujący",
+   "inForce": "IN_FORCE",
+   "repealer": "DU/2006/906",
+   "via": "Akty uznane za uchylone",
+   "repealer_force": "2006-07-19"
+  }
+ ]
+}

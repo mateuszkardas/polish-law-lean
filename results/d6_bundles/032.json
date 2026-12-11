@@ -1,0 +1,28 @@
+{
+ "bundle": 32,
+ "elis": [
+  "DU/2003/721",
+  "DU/2003/789",
+  "DU/2003/844",
+  "DU/2003/873",
+  "DU/2003/874",
+  "DU/2003/1143"
+ ],
+ "chars": 831496,
+ "secs": 393,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 286520,
+  "completion_tokens": 35722,
+  "total_tokens": 322242,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 34797
+  }
+ },
+ "usd": 0.046513,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2003/789\",\"type\":\"pojecie\",\"units\":[\"art. 25cba ust. 4\",\"art. 25cba ust. 5\"],\"quotes\":[\"jednostka wyznaczona stwierdza, że wyrób przestał spełniać wymagania określone we właściwych krajowych specyfikacjach technicznych\",\"cofa wydany certyfikat weryfikacji podsystemu – jeżeli wyrób w całości nie spełnia wymagań\"],\"why\":\"Przepisy dotyczą certyfikatu weryfikacji podsystemu i wymagań stawianych podsystemowi, ale zamiast pojęcia „podsystem” używają „wyrób”, które w ustawie odnosi się do produktu (składnika interoperacyjności). Ten sam przedmiot oceny jest nazwany dwoma różnymi pojęciami.\",\"confidence\":0.45},{\"eli\":\"DU/2003/789\",\"type\":\"liczby\",\"units\":[\"art. 9q ust. 6\",\"art. 9y ust. 3e\"],\"quotes\":[\"Termin ten nie może być krótszy niż 30 dni od dnia, kiedy decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna.\",\"niezwłocznie, lecz niepóźniej niż w terminie 28 dni od dnia\"],\"why\":\"Decyzja o lokalizacji nie może wyznaczyć terminu wydania nieruchomości krótszego niż 30 dni od uprawomocnienia, a jednocześnie podwyższenie odszkodowania o 5 % zależy od wydania nieruchomości w ciągu 28 dni. Obie liczby odnoszą się do tego samego obowiązku wydania nieruchomości, bez wyraźnego wyjątku.\",\"confidence\":0.35},{\"eli\":\"DU/2003/721\",\"type\":\"liczby\",\"units\":[\"art. 11a ust. 3\",\"art. 11h ust. 1\",\"art. 33c ust. 5\"],\"quotes\":[\"Decyzję o zezwoleniu na realizację inwestycji drogowej wydaje się w terminie 90 dni od dnia złożenia wniosku, o którym mowa w ust. 1.\",\"W przypadku inwestycji drogowo-obronnej termin, o którym mowa w art. 11h ust. 1, wynosi 60 dni od dnia złożenia wniosku o wydanie decyzji o zezwoleniu na realizację inwestycji drogowej dotyczącej inwestycji drogowo-obronnej.\"],\"why\":\"Termin wydania tej samej decyzji (i powiązany z nim termin kary za zwłokę) określono na 90 dni, a dla inwestycji drogowo-obronnej na 60 dni, przy czym art. 33c ust. 5 nie zawiera zastrzeżenia modyfikującego art. 11a ust. 3. Powstaje wątpliwość, który termin obowiązuje dla inwestycji drogowo-obronnej.\",\"confidence\":0.3},{\"eli\":\"DU/2003/789\",\"type\":\"odeslanie\",\"units\":[\"art. 22 ust. 6a\",\"art. 22 ust. 5\",\"art. 22 ust. 2c\"],\"quotes\":[\"jeżeli jej posiadacz uzyskał orzeczenie lekarskie, o którym mowa w ust. 5\",\"Licencja maszynisty jest wydawana, w drodze decyzji, na okres 10 lat\"],\"why\":\"Odesłanie wskazuje ust. 5, który reguluje okres ważności licencji maszynisty, podczas gdy orzeczenie lekarskie warunkujące ważność licencji uregulowano w ust. 2c. Odesłanie prowadzi więc do jednostki o innym przedmiocie niż czynność, którą należy potwierdzić.\",\"confidence\":0.25}]"
+}

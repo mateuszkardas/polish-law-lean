@@ -1,0 +1,31 @@
+{
+ "bundle": 70,
+ "elis": [
+  "DU/2016/1948",
+  "DU/2016/1984",
+  "DU/2016/2072",
+  "DU/2016/2073",
+  "DU/2016/2074",
+  "DU/2016/2140",
+  "DU/2016/2176",
+  "DU/2016/2244",
+  "DU/2016/2259"
+ ],
+ "chars": 815568,
+ "secs": 598,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 296515,
+  "completion_tokens": 53648,
+  "total_tokens": 350163,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 52744
+  }
+ },
+ "usd": 0.0564755,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2016/1948\",\"type\":\"odeslanie\",\"units\":[\"art. 260 pkt 1\",\"art. 259\"],\"quotes\":[\"art. 201 ust. 1 i art. 259 ust. 1, które wchodzą w życie z dniem ogłoszenia\",\"Art. 259. (uchylony)\"],\"why\":\"Przepis końcowy wskazuje jako wchodzący w życie z dniem ogłoszenia art. 259 ust. 1, a art. 259 jest w tym tekście oznaczony jako „(uchylony)”, więc odesłanie dotyczy jednostki, która nie istnieje.\",\"confidence\":0.6},\n{\"eli\":\"DU/2016/2072\",\"type\":\"pojecie\",\"units\":[\"art. 26 ust. 7\",\"art. 28 ust. 2\",\"art. 30 ust. 2\",\"art. 25 ust. 1\"],\"quotes\":[\"Prezes Trybunału, po zasięgnięciu opinii Dyrektora Służby Prawnej Trybunału, określi, w drodze zarządzenia:\",\"Biurem Służby Prawnej Trybunału kieruje Dyrektor Biura Służby Prawnej Trybunału\"],\"why\":\"Ustawa ustanawia wyłącznie stanowisko „Dyrektora Biura Służby Prawnej Trybunału” (art. 25 ust. 1), a art. 26 ust. 7, art. 28 ust. 2 i art. 30 ust. 2 każą zasięgać opinii „Dyrektora Służby Prawnej Trybunału” – nazwy organu, którego ustawa nie tworzy.\",\"confidence\":0.4},\n{\"eli\":\"DU/2016/2016/2072\",\"type\":\"kolizja\",\"units\":[\"art. 79 ust. 3\",\"art. 79 ust. 4\"],\"quotes\":[\"Trybunał uchyla postanowienie tymczasowe, jeżeli ustaną przyczyny, dla których zostało ono wydane, jednak nie później niż w dniu wydania ostatecznego orzeczenia w sprawie skargi konstytucyjnej.\",\"postanowienie tymczasowe traci moc po upływie 3 miesięcy od dnia wejścia w życie tego orzeczenia.\"],\"why\":\"Ust. 3 nakazuje uchylenie postanowienia tymczasowego najpóźniej w dniu wydania ostatecznego orzeczenia, a ust. 4 utrzymuje je w mocy przez 3 miesiące po wejściu w życie orzeczenia stwierdzającego niekonstytucyjność – dla tej samej sytuacji ustawa przewiduje dwa różne skutki bez reguły kolizyjnej.\",\"confidence\":0.3},\n{\"eli\":\"DU/2016/2259\",\"type\":\"odeslanie\",\"units\":[\"art. 25 ust. 3 pkt 2 lit. b\",\"art. 19 ust. 1 pkt 1\"],\"quotes\":[\"spełnianie jednego z wymogów, o których mowa w art. 19 ust. 1 pkt 1 lit. a–j\",\"k) złożyła egzamin dla kandydatów na członków organów nadzorczych przed komisją egzaminacyjną wyznaczoną przez ministra właściwego do spraw aktywów państwowych\"],\"why\":\"Wniosek o opinię Rady ma dokumentować spełnianie wymogów z art. 19 ust. 1 pkt 1 lit. a–j, podczas gdy ten przepis wymienia również lit. k), tj. egzamin przed komisją ministra właściwego do spraw aktywów państwowych – odesłanie pomija jedną z ustawowych przesłanek.\",\"confidence\":0.3}]"
+}

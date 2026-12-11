@@ -1,0 +1,29 @@
+{
+ "bundle": 54,
+ "elis": [
+  "DU/2011/657",
+  "DU/2011/696",
+  "DU/2011/714",
+  "DU/2011/715",
+  "DU/2011/789",
+  "DU/2011/814",
+  "DU/2011/849"
+ ],
+ "chars": 932413,
+ "secs": 881,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 326885,
+  "completion_tokens": 88672,
+  "total_tokens": 415557,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 87323
+  }
+ },
+ "usd": 0.0770245,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2011/696\",\"type\":\"odeslanie\",\"units\":[\"art. 53 ust. 7\",\"art. 53 ust. 2a\"],\"quotes\":[\"Kara pieniężna, o której mowa w ust. 1, 2 i 2a, ulega przedawnieniu z upływem 5 lat\",\"2a. (uchylony)\"],\"why\":\"Art. 53 ust. 7 określa przedawnienie kary pieniężnej, o której mowa m.in. w ust. 2a, ale art. 53 ust. 2a jest w tym tekście oznaczony jako „(uchylony)” – nie istnieje już kara, do której przepis ten mógłby nawiązywać.\",\"confidence\":0.9},\n{\"eli\":\"DU/2011/715\",\"type\":\"odeslanie\",\"units\":[\"art. 59d ust. 1b\",\"art. 59d ust. 1a\",\"art. 59d ust. 2\"],\"quotes\":[\"W zawiadomieniu, o którym mowa w ust. 2, podmiot, o którym mowa w ust. 1, wskazuje właściwe organy nadzorcze\",\"O zamiarze podjęcia na terytorium Rzeczypospolitej Polskiej działalności w zakresie udzielania kredytu konsumenckiego podmiot, o którym mowa w ust. 1, zawiadamia Komisję Nadzoru Finansowego\",\"Minimalny kapitał zakładowy podmiotu, o którym mowa w ust. 1, oblicza się według kursu średniego\"],\"why\":\"Art. 59d ust. 1b nakazuje wskazanie organów nadzorczych w „zawiadomieniu, o którym mowa w ust. 2”, tymczasem obowiązek zawiadomienia KNF reguluje ust. 1a, a ust. 2 dotyczy wyłącznie sposobu obliczania minimalnego kapitału zakładowego. Odesłanie wskazuje więc jednostkę o oczywiście innej treści.\",\"confidence\":0.8},\n{\"eli\":\"DU/2011/789\",\"type\":\"odeslanie\",\"units\":[\"art. 35a ust. 5\",\"art. 35a ust. 2\",\"art. 35a ust. 4\"],\"quotes\":[\"Karę uiszcza się w terminie 14 dni od dnia doręczenia postanowienia, o którym mowa w ust. 2.\",\"Do skarg na decyzje, o których mowa w art. 80 ust. 1, art. 93 ust. 2 lub art. 108 ust. 11 ustawy\",\"organ wyższego stopnia wymierza właściwemu organowi, w drodze postanowienia, na które przysługuje zażalenie, karę w wysokości 1000 zł za każdy dzień zwłoki\"],\"why\":\"Art. 35a ust. 5 wiąże termin uiszczenia kary z doręczeniem „postanowienia, o którym mowa w ust. 2”, ale w art. 35a postanowienie wymierzające karę wydaje się na podstawie ust. 4; ust. 2 dotyczy wyłącznie rozpatrywania skarg na decyzje geologiczne. Odesłanie prowadzi do niewłaściwej jednostki.\",\"confidence\":0.8},\n{\"eli\":\"DU/2011/657\",\"type\":\"odeslanie\",\"units\":[\"art. 53 ust. 2\",\"art. 19 ust. 3\",\"art. 19 ust. 4\"],\"quotes\":[\"analizę potrzeb utworzenia rejestru medycznego, o której mowa w art. 19 ust. 3 i 4\",\"3. (uchylony)\",\"4. (uchylony)\"],\"why\":\"Art. 53 ust. 2 zobowiązuje jednostkę do przedstawienia ministrowi analizy potrzeb utworzenia rejestru medycznego, o której mowa w art. 19 ust. 3 i 4, lecz oba te ustępy są w niniejszym tekście oznaczone jako „(uchylony)”. Odesłanie nie ma więc odpowiednika w obowiązującym tekście.\",\"confidence\":0.65},\n{\"eli\":\"DU/2011/657\",\"type\":\"odeslanie\",\"units\":[\"art. 53 ust. 4\",\"art. 19 ust. 9\"],\"quotes\":[\"informacje określone w art. 19 ust. 9\",\"9. (uchylony)\"],\"why\":\"Art. 53 ust. 4 nakazuje przekazanie każdej osobie, której dane są przetwarzane w rejestrze, informacji określonych w art. 19 ust. 9, a ten przepis jest w tekście oznaczony jako „(uchylony)”. Obowiązek informacyjny nie ma więc wskazanej podstawy.\",\"confidence\":0.65},\n{\"eli\":\"DU/2011/696\",\"type\":\"odeslanie\",\"units\":[\"art. 68 ust. 3\",\"art. 68 ust. 1\"],\"quotes\":[\"w przypadku, o którym mowa w ust. 1 pkt 1\",\"Minister właściwy do spraw zdrowia ustali pierwszy wykaz, o którym mowa w art. 37 ust. 1 na dzień 1 stycznia 2012 r.\"],\"why\":\"Art. 68 ust. 3 przypisuje kategorię dostępności refundacyjnej „w przypadku, o którym mowa w ust. 1 pkt 1” (i analogicznie pkt 2–4), podczas gdy art. 68 ust. 1 składa się tylko z jednego zdania i nie zawiera żadnych punktów. Odesłanie dotyczy nieistniejących jednostek.\",\"confidence\":0.5}]"
+}

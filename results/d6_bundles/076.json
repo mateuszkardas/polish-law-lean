@@ -1,0 +1,29 @@
+{
+ "bundle": 76,
+ "elis": [
+  "DU/2018/647",
+  "DU/2018/648",
+  "DU/2018/649",
+  "DU/2018/723",
+  "DU/2018/729",
+  "DU/2018/730",
+  "DU/2018/770"
+ ],
+ "chars": 832518,
+ "secs": 456,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 296481,
+  "completion_tokens": 44146,
+  "total_tokens": 340627,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 43138
+  }
+ },
+ "usd": 0.051721100000000006,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2018/723\",\"type\":\"odeslanie\",\"units\":[\"art. 190\",\"art. 85\"],\"quotes\":[\"Dotychczasowe przepisy wykonawcze wydane na podstawie art. 15a ust. 6 ustawy uchylanej w art. 197 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 85 ust. 4\",\"Art. 85. (uchylony)\"],\"why\":\"Art. 190 przewiduje obowiązywanie dotychczasowych przepisów wykonawczych do dnia wejścia w życie nowych przepisów wydanych na podstawie art. 85 ust. 4, ale art. 85 został w tym akcie uchylony. Wskazana podstawa wydania nowych przepisów wykonawczych nie istnieje.\",\"confidence\":0.95},{\"eli\":\"DU/2018/770\",\"type\":\"liczby\",\"units\":[\"art. 48 ust. 5\",\"art. 28 ust. 1\",\"art. 25 ust. 1\"],\"quotes\":[\"Opłata obniżona nie może być niższa niż jedna trzecia opłaty należnej na podstawie ustawy, nie niższa jednak niż 200 złotych.\",\"opłata minimalna od tak zaspokojonego świadczenia wynosi 150 złotych\",\"Opłaty stosunkowe w sprawie nie mogą być niższe niż 150 złotych\"],\"why\":\"Art. 48 ust. 5 pozwala obniżyć opłatę, ale wyznacza dolny limit 200 zł, podczas gdy ustawa przewiduje opłaty minimalne w wysokości 150 zł (art. 28 ust. 1, art. 25 ust. 1). W takim przypadku obniżenie opłaty 150 zł jest niemożliwe, bo wynik musiałby być wyższy od opłaty należnej.\",\"confidence\":0.9},{\"eli\":\"DU/2018/647\",\"type\":\"kolizja\",\"units\":[\"art. 43 ust. 1\",\"art. 43 ust. 1a\"],\"quotes\":[\"CEIDG udostępnia zawarte w niej dane i informacje, o których mowa w art. 5 ust. 1 i 2, z wyjątkiem numeru PESEL, daty urodzenia oraz danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 7, w przypadku gdy, podając je, osoba uprawniona sprzeciwiła się ich udostępnianiu w CEIDG.\",\"CEIDG udostępnia dane kontaktowe, o których mowa w art. 5 ust. 1 pkt 6b i 7, jeżeli wnioskodawca wyraził zgodę na udostępnienie tych danych w CEIDG.\"],\"why\":\"Dla danych kontaktowych z art. 5 ust. 1 pkt 7 ust. 1 przewiduje udostępnienie, chyba że osoba uprawniona się sprzeciwi, a ust. 1a uzależnia ich udostępnienie od zgody wnioskodawcy. Bez zgody, ale i bez sprzeciwu oba przepisy prowadzą do różnych skutków.\",\"confidence\":0.8},{\"eli\":\"DU/2018/647\",\"type\":\"pojecie\",\"units\":[\"art. 5 ust. 4\",\"art. 5 ust. 2 pkt 3\",\"art. 5 ust. 2 pkt 7\",\"art. 5 ust. 2 pkt 8\",\"art. 5 ust. 2 pkt 11\"],\"quotes\":[\"Dane przedstawiciela ustawowego, o którym mowa w ust. 2 pkt 7, 8 i 11, obejmują:\",\"dane przedstawiciela ustawowego wskazanego do reprezentowania małoletniego\"],\"why\":\"Art. 5 ust. 2 pkt 3 posługuje się pojęciem przedstawiciela ustawowego małoletniego, a ust. 4 obejmuje tym pojęciem kuratora lub opiekuna, syndyka oraz nadzorcę lub zarządcę z pkt 7, 8 i 11, czyli podmioty o innej roli. Ten sam termin zostaje użyty w dwóch różnych znaczeniach.\",\"confidence\":0.7}]"
+}

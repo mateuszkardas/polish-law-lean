@@ -1,0 +1,29 @@
+{
+ "bundle": 18,
+ "elis": [
+  "DU/1997/736",
+  "DU/1997/738",
+  "DU/1997/740",
+  "DU/1997/741",
+  "DU/1997/753",
+  "DU/1997/769",
+  "DU/1997/770"
+ ],
+ "chars": 760130,
+ "secs": 786,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 272496,
+  "completion_tokens": 95225,
+  "total_tokens": 367721,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 93357
+  }
+ },
+ "usd": 0.0748621,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1997/770\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 1a ust. 1\", \"art. 1a ust. 2\", \"art. 1a ust. 3\"],\n    \"quotes\": [\n      \"1. (uchylony).\",\n      \"w terminie 6 miesięcy od dnia wejścia w życie ustawy, o której mowa w ust. 1, zgłosić wykonywanie tej działalności do ewidencji działalności gospodarczej\",\n      \"w terminie 3 miesięcy od dnia wejścia w życie ustawy, o której mowa w ust. 1, dostosować formę wykonywanej działalności do wymogów tej ustawy\"\n    ],\n    \"why\": \"Art. 1a ust. 1 jest w tekście oznaczony jako „(uchylony)”, a ust. 2 i 3 odsyłają do „ustawy, o której mowa w ust. 1”. Odesłanie nie ma więc jednostki, do której mogłoby prowadzić; z kontekstu chodzi zapewne o ustawę wskazaną w art. 1.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/1997/741\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 67 ust. 4\", \"art. 68 ust. 1 pkt 11\"],\n    \"quotes\": [\n      \"Przepisów ust. 2–3a nie stosuje się przy zbyciu nieruchomości na rzecz podmiotów, o których mowa w art. 61 ust. 1.\",\n      \"Właściwy organ może udzielić bonifikaty od ceny ustalonej zgodnie z art. 67 ust. 3\",\n      \"11) podmiotom, o których mowa w art. 61 ust. 1;\"\n    ],\n    \"why\": \"Bonifikata z art. 68 ust. 1 pkt 11 jest liczona od ceny ustalonej według art. 67 ust. 3, ale art. 67 ust. 4 wyraźnie wyłącza stosowanie ust. 2–3a wobec tych samych podmiotów. Brak jest zatem ceny, od której bonifikata miałaby być ustalona.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/1997/753\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 39a § 1 pkt 2\", \"art. 39a § 2a\"],\n    \"quotes\": [\n      \"w drugiej instancji – Sąd Najwyższy w składzie dwóch sędziów orzekających w Izbie Odpowiedzialności Zawodowej i jednego ławnika Sądu Najwyższego\",\n      \"a w drugiej instancji – Sąd Najwyższy w składzie trzech sędziów orzekających w Izbie Odpowiedzialności Zawodowej\"\n    ],\n    \"why\": \"Oba przepisy określają skład Sądu Najwyższego w drugiej instancji w sprawach dyscyplinarnych, ale przewidują różne składy: dwóch sędziów i ławnika albo trzech sędziów. § 2a nie zawiera wyraźnego zastrzeżenia wobec § 1 pkt 2.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/1997/741\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 198i ust. 2\", \"art. 198h ust. 1\", \"art. 198h ust. 2\"],\n    \"quotes\": [\n      \"W razie niepodjęcia uchwał w terminie, o którym mowa w ust. 1, przepis art. 198h ust. 1 stosuje się odpowiednio.\",\n      \"W odniesieniu do nieruchomości stanowiących własność jednostek samorządu terytorialnego cenę nieruchomości ustala się w wysokości nieniższej niż dwudziestokrotność kwoty stanowiącej iloczyn dotychczasowej stawki procentowej opłaty rocznej z tytułu użytkowania wieczystego oraz wartości nieruchomości gruntowej określonej na dzień zawarcia umowy sprzedaży, jednak niewyższej niż wartość nieruchomości gruntowa określona na dzień zawarcia umowy sprzedaży.\"\n    ],\n    \"why\": \"Art. 198h ust. 1 dotyczy nieruchomości Skarbu Państwa i nie zawiera górnego limitu ceny, natomiast ust. 2 dla jednostek samorządu terytorialnego ogranicza cenę do wartości nieruchomości. Odesłanie z art. 198i ust. 2 nakazuje „odpowiednio” stosować ust. 1 także do nieruchomości samorządowych, co może doprowadzić do ceny sprzecznej z ust. 2.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/1997/741\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 4 pkt 6\", \"art. 4 pkt 6a\", \"art. 4 pkt 8\"],\n    \"quotes\": [\n      \"wycenie nieruchomości – należy przez to rozumieć postępowanie, w wyniku którego dokonuje się określenia wartości nieruchomości\",\n      \"określaniu wartości nieruchomości – należy przez to rozumieć określanie wartości nieruchomości jako przedmiotu prawa własności i innych praw do nieruchomości\",\n      \"szacowaniu nieruchomości – należy przez to rozumieć czynności związane z określaniem wartości nieruchomości\"\n    ],\n    \"why\": \"Trzy odrębne definicje opisują w istocie tę samą czynność: „wycena” to postępowanie prowadzące do „określenia wartości”, a „szacowanie” to czynności związane z „określaniem wartości”. Brak kryterium odróżniającego powoduje, że pojęcia są używane wymiennie, np. w art. 150 ust. 1 i art. 156 ust. 1.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/1997/740\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 2 pkt 3\", \"art. 5 ust. 3\"],\n    \"quotes\": [\n      \"obszar podlegający obowiązkowej ochronie – obszar określony przez ministrów, kierowników urzędów centralnych i wojewodów, wydzielony i odpowiednio oznakowany\",\n      \"Szczegółowe wykazy obszarów, obiektów i urządzeń, o których mowa w ust. 2, sporządzają i na bieżąco aktualizują: Prezes Narodowego Banku Polskiego, Krajowa Rada Radiofonii i Telewizji, ministrowie, kierownicy urzędów centralnych i wojewodowie\",\n      \"oraz Komisja Nadzoru Finansowego w stosunku do podmiotów podlegających nadzorowi Komisji Nadzoru Finansowego\"\n    ],\n    \"why\": \"Definicja w art. 2 pkt 3 wiąże określanie obszarów podlegających obowiązkowej ochronie tylko z ministrami, kierownikami urzędów centralnych i wojewodami, podczas gdy art. 5 ust. 3 przyznaje tę rolę także Prezesowi NBP, KRRiT i Komisji Nadzoru Finansowego. Ten sam obszar może więc być określony przez organy spoza definicji.\",\n    \"confidence\": 0.3\n  }\n]"
+}

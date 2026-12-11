@@ -1,0 +1,33 @@
+{
+ "bundle": 88,
+ "elis": [
+  "DU/2022/1095",
+  "DU/2022/1250",
+  "DU/2022/1358",
+  "DU/2022/1370",
+  "DU/2022/1459",
+  "DU/2022/1477",
+  "DU/2022/1488",
+  "DU/2022/1692",
+  "DU/2022/1700",
+  "DU/2022/1715",
+  "DU/2022/1812"
+ ],
+ "chars": 858135,
+ "secs": 624,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 301338,
+  "completion_tokens": 56399,
+  "total_tokens": 357737,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 55439
+  }
+ },
+ "usd": 0.058333300000000005,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2022/1692\",\"type\":\"kolizja\",\"units\":[\"art. 2 ust. 16\",\"art. 2 ust. 3d\",\"art. 2 ust. 15f\"],\"quotes\":[\"Przyznanie przez wójta, burmistrza albo prezydenta miasta dodatku węglowego nie wymaga wydania decyzji.\",\"przyznaje dodatek węglowy w drodze decyzji\",\"organ ten przyznaje dodatek w drodze decyzji administracyjnej z urzędu\"],\"why\":\"Art. 2 ust. 16 stanowi, że samo przyznanie dodatku nie wymaga decyzji, podczas gdy art. 2 ust. 3d i 15f nakazują przyznanie w drodze decyzji administracyjnej w wskazanych tam przypadkach; ustawa nie zawiera reguły pierwszeństwa.\",\"confidence\":0.92},{\"eli\":\"DU/2022/1459\",\"type\":\"odeslanie\",\"units\":[\"art. 79\",\"art. 61\"],\"quotes\":[\"z wyjątkiem art. 36–42, art. 61 i art. 65–68, które wchodzą w życie z dniem 1 marca 2023 r.\",\"Art. 61. (uchylony)\"],\"why\":\"Art. 79 wyznacza odrębną datę wejścia w życie dla art. 61, ale art. 61 jest w tekście oznaczony jako „(uchylony)”; odesłanie nie wskazuje więc istniejącej normy.\",\"confidence\":0.92},{\"eli\":\"DU/2022/1488\",\"type\":\"odeslanie\",\"units\":[\"art. 93 pkt 1\",\"art. 79\"],\"quotes\":[\"art. 53, art. 60, art. 67, art. 72 i art. 77–79, które wchodzą w życie z dniem 31 lipca 2022 r.\",\"Art. 79. (uchylony)\"],\"why\":\"Przepis końcowy wskazuje art. 79 wśród przepisów wchodzących w życie 31 lipca 2022 r., choć art. 79 jest w tym tekście „(uchylony)”; termin wejścia w życie dotyczy jednostki, która nie zawiera normy.\",\"confidence\":0.9},{\"eli\":\"DU/2022/1477\",\"type\":\"odeslanie\",\"units\":[\"Załącznik nr 1\",\"Załącznik nr 2\",\"art. 5\"],\"quotes\":[\"W związku z art. 5 ust. 1 pkt 1 ustawy z dnia 23 czerwca 2022 r.\",\"W związku z art. 5 ust. 2 pkt 3 ustawy z dnia 23 czerwca 2022 r.\",\"Art. 5. (uchylony)\"],\"why\":\"Oba wzory oświadczeń odsyłają do art. 5 ust. 1 pkt 1 lub ust. 2 pkt 3, ale art. 5 jest w tekście oznaczony „(uchylony)”; wzory nie mają więc istniejącej podstawy w tym akcie.\",\"confidence\":0.82},{\"eli\":\"DU/2022/1700\",\"type\":\"odeslanie\",\"units\":[\"art. 186 ust. 3\",\"art. 233\"],\"quotes\":[\"z zastrzeżeniem art. 15 ust. 4 i 5 oraz art. 233\",\"Sąd rodzinny, kierując do wykonania orzeczenie o umieszczeniu nieletniego w zakładzie poprawczym, może określić rodzaj zakładu poprawczego, w którym ma być wykonywany ten środek.\"],\"why\":\"Art. 186 ust. 3 dotyczy kierowania nieletniego do okręgowego ośrodka wychowawczego (art. 7 pkt 11), a odsyła do art. 233, który reguluje wyłącznie określenie rodzaju zakładu poprawczego; odesłanie prowadzi do jednostki o innej treści.\",\"confidence\":0.78}]"
+}

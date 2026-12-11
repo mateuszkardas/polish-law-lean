@@ -1,0 +1,34 @@
+{
+ "bundle": 62,
+ "elis": [
+  "DU/2014/1741",
+  "DU/2014/1822",
+  "DU/2014/1863",
+  "DU/2015/21",
+  "DU/2015/222",
+  "DU/2015/238",
+  "DU/2015/266",
+  "DU/2015/337",
+  "DU/2015/349",
+  "DU/2015/378",
+  "DU/2015/397",
+  "DU/2015/693"
+ ],
+ "chars": 947261,
+ "secs": 806,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 328915,
+  "completion_tokens": 86436,
+  "total_tokens": 415351,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 85097
+  }
+ },
+ "usd": 0.0761095,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2014/1863\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 15 ust. 4\", \"art. 15 ust. 1 pkt 3\"],\n    \"quotes\": [\n      \"3) (uchylony)\",\n      \"Zmiana danych, o których mowa w ust. 1 pkt 3, może być przekazana wójtowi za pomocą usług udostępnianych w ramach karty elektronicznej.\"\n    ],\n    \"why\": \"Art. 15 ust. 4 odsyła do danych z art. 15 ust. 1 pkt 3, ale ten punkt został uchylony. Odesłanie nie ma więc istniejącego desygnatu w tekście ustawy.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/2014/1863\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 36 ust. 1\"],\n    \"quotes\": [\n      \"Maksymalny limit wydatków z budżetu państwa na lata 2017–2028 na realizację ustawy przez gminy, wojewodów, ministra właściwego do spraw rodziny i ministra właściwego do spraw transportu wynosi 1 541,55 mln zł, z tego:\"\n    ],\n    \"why\": \"Suma pozycji rocznych wymienionych w art. 36 ust. 1 za lata 2017–2028 wynosi 1 542,55 mln zł, a nie podane w tym przepisie 1 541,55 mln zł. Różnica wynosi 1,00 mln zł.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2015/222\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 126 ust. 1\", \"art. 126 ust. 3\"],\n    \"quotes\": [\n      \"karze pieniężnej w wysokości pięciokrotności wartości produktów rybołówstwa pozyskanych w wyniku popełnienia poważnego naruszenia\",\n      \"wysokość kar pieniężnych za poważne naruszenia przepisów WPR nie mniejszą niż ośmiokrotność wartości produktów rybołówstwa pozyskanych w wyniku popełnienia poważnego naruszenia i nieprzekraczającą dwudziestokrotności tej wartości\"\n    ],\n    \"why\": \"Art. 126 ust. 1 ustala karę za poważne naruszenie na pięciokrotność wartości produktów, a art. 126 ust. 3 nakazuje ministrowi określić w rozporządzeniu kary za te same naruszenia w przedziale od ośmiu do dwudziestu razy. Zakresy nie pokrywają się i nie ma reguły kolizyjnej.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2015/222\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 54 ust. 5\"],\n    \"quotes\": [\n      \"uwzględnia się w specjalnych zezwoleniach połowowych armatorów zrzeszonych w tej organizacji\"\n    ],\n    \"why\": \"„Ta organizacja” nie została wcześniej wskazana w art. 54 ani w jego bezpośrednim otoczeniu. Przepis odsyła więc do podmiotu, którego nie da się zidentyfikować z samego tekstu.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2014/1741\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 104 ust. 2\", \"art. 104 ust. 7\"],\n    \"quotes\": [\n      \"bez żadnej ingerencji w pisownię imion i nazwisk osób wskazanych w zagranicznym dokumencie stanu cywilnego\",\n      \"kierownik urzędu stanu cywilnego dostosowuje, na wniosek osoby, której akt dotyczy, w formie czynności materialno-technicznej, pisownię danych zawartych w zagranicznym dokumencie do reguł pisowni polskiej\"\n    ],\n    \"why\": \"Art. 104 ust. 2 nakazuje literalną transkrypcję bez ingerencji w pisownię, a ust. 7 pozwala na dostosowanie pisowni do reguł polskich. Ten sam dokument ma być przeniesiony w dwóch różnych postaciach, bez wyraźnej reguły pierwszeństwa.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/2015/222\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 24 ust. 1 pkt 1\", \"art. 24 ust. 2\"],\n    \"quotes\": [\n      \"60 % wpisanej do rejestru indywidualnej zdolności połowowej statku rybackiego – w przypadku statku rybackiego o długości całkowitej do 15 m\",\n      \"dodatkowa zdolność połowowa jest przyznawana do wysokości 70 % wpisanej do rejestru indywidualnej zdolności połowowej statku rybackiego\"\n    ],\n    \"why\": \"Statek o długości do 12 m, przy użyciu którego nie można prowadzić połowów narzędziami ciągnionymi, spełnia jednocześnie przesłankę ust. 1 pkt 1 (do 15 m) i ust. 2. Dla tego samego statku ustawa wskazuje dwa różne maksymalne progi: 60 % i 70 %, bez wyraźnego zastrzeżenia.\",\n    \"confidence\": 0.6\n  }\n]"
+}

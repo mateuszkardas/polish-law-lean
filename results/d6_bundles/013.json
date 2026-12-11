@@ -1,0 +1,34 @@
+{
+ "bundle": 13,
+ "elis": [
+  "DU/1994/535",
+  "DU/1994/537",
+  "DU/1994/567",
+  "DU/1994/591",
+  "DU/1994/593",
+  "DU/1994/600",
+  "DU/1994/627",
+  "DU/1995/59",
+  "DU/1995/60",
+  "DU/1995/78",
+  "DU/1995/121",
+  "DU/1995/243"
+ ],
+ "chars": 979313,
+ "secs": 596,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 341831,
+  "completion_tokens": 61788,
+  "total_tokens": 403619,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 60528
+  }
+ },
+ "usd": 0.0650771,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1994/567\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 2 ust. 1\"],\n    \"quotes\": [\"z zastrzeżeniem przepisu ust. 2\", \"2. (uchylony).\"],\n    \"why\": \"Art. 2 ust. 1 uzależnia niestosowanie ustawy do wskazanych przedsiębiorstw państwowych od przepisu art. 2 ust. 2, ale ten przepis został uchylony. Zastrzeżenie odsyła więc do jednostki, która w tym tekście nie zawiera żadnej normy.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/1994/535\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 18 ust. 6\", \"art. 18 ust. 7\"],\n    \"quotes\": [\"pkt 1 i 2 – w sytuacji, o której mowa w ust. 5, polega na przytrzymaniu, przymusowym podaniu leków lub unieruchomieniu\", \"W sytuacji, o której mowa w ust. 5, zastosowanie przymusu bezpośredniego polega na przytrzymaniu lub unieruchomieniu\"],\n    \"why\": \"W art. 18 ust. 6 występują dwa punkty oznaczone jako „3)” (drugi z nich jest faktycznie czwartą pozycją). Ten drugi punkt „3)” dopuszcza w sytuacji z ust. 5 także przymusowe podanie leków, podczas gdy art. 18 ust. 7 dla tej samej sytuacji ogranicza środki do przytrzymania lub unieruchomienia; brak reguły kolizyjnej rozstrzygającej tę sprzeczność.\",\n    \"confidence\": 0.75\n  },\n  {\n    \"eli\": \"DU/1994/600\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 16 ust. 4\", \"art. 19 ust. 2\"],\n    \"quotes\": [\"Cofnięcie i zmiana zezwolenia następuje na warunkach określonych w art. 19 ust. 2–4\", \"2. (uchylony).\"],\n    \"why\": \"Przepis odsyła do warunków z art. 19 ust. 2–4, ale art. 19 ust. 2 jest uchylony, a normy zawierają tylko ust. 3 i 4. Odesłanie w części dotyczy jednostki nieistniejącej.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/1994/627\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 39n ust. 2 pkt 1\", \"art. 39f ust. 5\"],\n    \"quotes\": [\"przeznaczenie środków Funduszu zgodnie z art. 39f ust. 1–3 i 5\", \"5. (uchylony).\"],\n    \"why\": \"Zakres planu finansowego Funduszu ma obejmować przeznaczenie środków zgodnie z art. 39f ust. 1–3 i 5, tymczasem art. 39f ust. 5 jest uchylony, więc odesłanie prowadzi do jednostki bez treści normatywnej.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/1995/243\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 37 pkt 23\", \"art. 10 ust. 6\"],\n    \"quotes\": [\"nie zdaje odpadów ze statków do portowych urządzeń do odbioru odpadów ze statków zgodnie z art. 10 ust. 6\", \"wzór formularza, o którym mowa w ust. 2\"],\n    \"why\": \"Art. 37 pkt 23 sankcjonuje niezgodne z art. 10 ust. 6 niezdanie odpadów, ale art. 10 ust. 6 dotyczy wyłącznie upoważnienia ministra do określenia wzoru formularza. Obowiązek zdania odpadów zawiera art. 10 ust. 7, a więc odesłanie wskazuje jednostkę o innej treści.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/1995/243\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 36a pkt 11\", \"art. 10 ust. 7\", \"art. 10 ust. 2\"],\n    \"quotes\": [\"nie informuje portu lub przystani morskiej o odpadach ze statków znajdujących się na statku zgodnie z art. 10 ust. 7\", \"powiadamia podmiot zarządzający portem lub przystanią morską o zamiarze zdania odpadów ze statków\"],\n    \"why\": \"Przepis karzący za nieinformowanie portu odsyła do art. 10 ust. 7, który reguluje wyłącznie obowiązek zdania odpadów. Obowiązek informacyjny (powiadomienia portu) mieści się w art. 10 ust. 2, więc wskazana jednostka ma oczywiście inną treść niż opisana w odesłaniu.\",\n    \"confidence\": 0.45\n  }\n]"
+}

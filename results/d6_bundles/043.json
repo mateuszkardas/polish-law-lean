@@ -1,0 +1,35 @@
+{
+ "bundle": 43,
+ "elis": [
+  "DU/2006/1700",
+  "DU/2006/1824",
+  "DU/2006/1829",
+  "DU/2006/1844",
+  "DU/2007/135",
+  "DU/2007/136",
+  "DU/2007/213",
+  "DU/2007/331",
+  "DU/2007/343",
+  "DU/2007/427",
+  "DU/2007/493",
+  "DU/2007/556",
+  "DU/2007/589"
+ ],
+ "chars": 997285,
+ "secs": 305,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 349860,
+  "completion_tokens": 41756,
+  "total_tokens": 391616,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 40029
+  }
+ },
+ "usd": 0.055864,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2007/136\",\"type\":\"odeslanie\",\"units\":[\"art. 9 ust. 3\",\"art. 4 ust. 2 pkt 8a\"],\"quotes\":[\"Spółka może powierzyć wykonawcy, o którym mowa w ust. 1, pobieranie opłat, o których mowa w art. 4 ust. 2 pkt 7–8a.\",\"8a) (uchylony)\"],\"why\":\"Art. 9 ust. 3 odsyła do art. 4 ust. 2 pkt 8a, który w tym tekście jest uchylony. Zakres odesłania obejmuje więc jednostkę, która nie zawiera już normy o opłatach.\",\"confidence\":0.95},{\"eli\":\"DU/2007/343\",\"type\":\"odeslanie\",\"units\":[\"art. 21b ust. 7\",\"art. 21b ust. 3\",\"art. 21b ust. 6\"],\"quotes\":[\"W przypadku, o którym mowa w ust. 3, poprzedni producent lub handlowiec przekazuje producentowi gazu płynnego (LPG), przetwarzającemu go przez procesy mieszania oświadczenie o obliczeniu i zapłacie opłaty zapasowej\",\"Producent paliw, z wyłączeniem gazu płynnego (LPG), przetwarzający je poprzez procesy mieszania\",\"Producent gazu płynnego (LPG), przetwarzający go poprzez procesy mieszania, który nabył od poprzedniego producenta lub handlowca gaz płynny (LPG)\"],\"why\":\"Art. 21b ust. 7 dotyczy gazu płynnego (LPG), ale odsyła do ust. 3, który reguluje paliwa z wyłączeniem LPG. Właściwą jednostką jest ust. 6, dotyczący producenta LPG przetwarzającego LPG przez mieszanie.\",\"confidence\":0.9},{\"eli\":\"DU/2006/1844\",\"type\":\"liczby\",\"units\":[\"art. 13 ust. 1 pkt 6\",\"art. 13 ust. 1 pkt 7\"],\"quotes\":[\"60 % kosztów przedsięwzięcia – w przypadku, o którym mowa w art. 5 ust. 1 pkt 2 lit. b, pod warunkiem że do zakończenia umowy, o której mowa w art. 22b ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, pozostało mniej niż 4 lata;\",\"40 % kosztów przedsięwzięcia – w przypadku, o którym mowa w art. 5 ust. 1 pkt 2 lit. b, pod warunkiem że do zakończenia umowy, o której mowa w art. 22b ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, pozostało mniej niż 3 lata.\"],\"why\":\"Gdy do zakończenia umowy pozostało mniej niż 3 lata, spełnione są jednocześnie przesłanki pkt 6 (mniej niż 4 lata) i pkt 7 (mniej niż 3 lata), przewidujące różne limity: 60 % i 40 %. Brak reguły kolizyjnej rozstrzygającej, który limit stosować.\",\"confidence\":0.85},{\"eli\":\"DU/2007/331\",\"type\":\"odeslanie\",\"units\":[\"art. 136\",\"art. 33\",\"art. 63\",\"art. 109\"],\"quotes\":[\"przepisów wykonawczych wydanych na podstawie art. 17, art. 33 ust. 3, art. 63 ust. 5, art. 94 ust. 6, art. 109 ust. 5 niniejszej ustawy\",\"Art. 33. W skład Urzędu wchodzą Centrala w Warszawie, delegatury Urzędu oraz laboratoria nadzorowane przez Prezesa Urzędu.\",\"Art. 63. (uchylony)\",\"Art. 109. (uchylony)\"],\"why\":\"Art. 136 odsyła do art. 33 ust. 3, art. 63 ust. 5 i art. 109 ust. 5, ale art. 33 nie ma ustępów, a art. 63 i art. 109 są uchylone. Odesłania nie mają odpowiednika w tym tekście.\",\"confidence\":0.85},{\"eli\":\"DU/2007/589\",\"type\":\"odeslanie\",\"units\":[\"art. 107 ust. 1\",\"art. 109 ust. 1\",\"art. 103\"],\"quotes\":[\"pracownicy urzędów wojewódzkich wykonujący kontrolę legalności zatrudnienia na podstawie ustawy wymienionej w art. 103\",\"w sprawach o wykroczenia, o których mowa w art. 119–123 ustawy wymienionej w art. 103\",\"Art. 94–103. (pominięte)\"],\"why\":\"Oba przepisy odsyłają do „ustawy wymienionej w art. 103”, ale art. 103 w tym tekście jest oznaczony jako pominięty, więc adresat odesłania nie jest widoczny z tekstu aktu. Przypis redakcyjny identyfikuje tę ustawę, ale nie jest normą.\",\"confidence\":0.85},{\"eli\":\"DU/2007/331\",\"type\":\"pojecie\",\"units\":[\"art. 105a ust. 2 pkt 2\",\"art. 4 pkt 5g\"],\"quotes\":[\"pracownika organu wnioskującego w rozumieniu art. 3 pkt 9 rozporządzenia nr 2017/2394\",\"organie wnioskującym – rozumie się przez to organ ochrony konkurencji innego państwa członkowskiego Unii Europejskiej występujący do Prezesa Urzędu z wnioskiem\"],\"why\":\"Ten sam termin „organ wnioskujący” ma w art. 4 pkt 5g definicję dotyczącą organu ochrony konkurencji przy art. 101/102 TFUE, a w art. 105a ust. 2 pkt 2 odsyła do innego znaczenia z rozporządzenia 2017/2394. Brak wyraźnego zastrzeżenia o odmiennym znaczeniu wprowadza niespójność pojęciową.\",\"confidence\":0.8},{\"eli\":\"DU/2007/589\",\"type\":\"kolizja\",\"units\":[\"art. 14b ust. 8\",\"art. 12\"],\"quotes\":[\"Wydanie interpretacji indywidualnej następuje w drodze decyzji, od której służy odwołanie na zasadach określonych w ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego\",\"stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego\"],\"why\":\"Art. 14b ust. 8 przewiduje odwołanie od decyzji administracyjnej według KPC, a art. 12 każe w postępowaniu przed PIP stosować KPA. To kolizja trybów bez wyraźnej reguły pierwszeństwa.\",\"confidence\":0.65}]"
+}

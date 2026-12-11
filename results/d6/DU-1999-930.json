@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1999/930",
+ "effort": "high",
+ "chars": 225972,
+ "secs": 1050,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 82475,
+  "completion_tokens": 59115,
+  "total_tokens": 141590,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 57962
+  }
+ },
+ "usd": 0.037805,
+ "reasoning_chars": 184150,
+ "content": "[{\"type\":\"odeslanie\",\"units\":[\"art. 51 § 4\",\"art. 47 § 3\",\"art. 47 § 4\"],\"quotes\":[\"Środka zabezpieczającego określonego w art. 47 § 3 nie można wykonać\",\"Do środka karnego ściągnięcia równowartości pieniężnej przepadku przedmiotów stosuje się odpowiednio art. 31 § 4 i art. 32\",\"Przepadek przedmiotów określony w § 2 pkt 2 można orzec tytułem środka zabezpieczającego\"],\"why\":\"Art. 51 § 4 odsyła do „środka zabezpieczającego” w art. 47 § 3, ale art. 47 § 3 reguluje środek karny (ściągnięcie równowartości), a środkiem zabezpieczającym jest przepadek z art. 47 § 4. Odesłanie wskazuje więc jednostkę o innej treści.\",\"confidence\":0.98},{\"type\":\"liczby\",\"units\":[\"art. 53 § 3\",\"art. 53 § 6\",\"art. 53 § 14\",\"art. 54 § 2\",\"art. 54 § 3\"],\"quotes\":[\"nie przekracza pięciokrotnej wysokości minimalnego wynagrodzenia w czasie jego popełnienia\",\"wysokość kwoty określonej w § 3 zdanie pierwsze\",\"nie przekracza dwustukrotnej wysokości minimalnego wynagrodzenia\",\"Jeżeli kwota podatku narażonego na uszczuplenie jest małej wartości\",\"Jeżeli kwota podatku narażonego na uszczuplenie nie przekracza ustawowego progu\"],\"why\":\"Ustawowy próg to 5-krotność minimalnego wynagrodzenia, a mała wartość to 200-krotność, więc kwota do 5-krotności spełnia obie przesłanki. Wtedy art. 54 § 2 przewiduje karę grzywny do 720 stawek, a § 3 karę grzywny za wykroczenie; brak reguły kolizyjnej. Ten sam układ powtarza się m.in. w art. 56 § 2–3, art. 63 § 6–7, art. 73a § 2–3 i art. 86 § 3–4.\",\"confidence\":0.85},{\"type\":\"liczby\",\"units\":[\"art. 39 § 1\",\"art. 40 § 3\"],\"quotes\":[\"nie przekraczając jednak 1080 stawek dziennych grzywny, 2 lat ograniczenia wolności albo 15 lat pozbawienia wolności\",\"Kara łączna ograniczenia wolności nie może przekraczać 18 miesięcy\"],\"why\":\"Oba przepisy określają górną granicę kary łącznej ograniczenia wolności: art. 39 § 1 – 2 lata, art. 40 § 3 – 18 miesięcy. Art. 40 § 3 nie zawiera zastrzeżenia, że dotyczy tylko szczególnego wypadku, więc liczby są sprzeczne.\",\"confidence\":0.75},{\"type\":\"kolizja\",\"units\":[\"art. 56f § 1\",\"art. 56f § 3\"],\"quotes\":[\"nie składa właściwemu organowi podatkowemu informacji\",\"podlega karze grzywny do 720 stawek dziennych\",\"nie składa w terminie właściwemu organowi podatkowemu informacji\",\"podlega karze grzywny do 180 stawek dziennych\"],\"why\":\"Brak złożenia informacji w ogóle spełnia też opis „nie składa w terminie”; te same okoliczności realizują § 1 i § 3, które przewidują różne maksima. Brak reguły pierwszeństwa.\",\"confidence\":0.7},{\"type\":\"kolizja\",\"units\":[\"art. 125 § 4\",\"art. 125 § 6\"],\"quotes\":[\"Podmiot pociągnięty do odpowiedzialności posiłkowej nie może być przesłuchany w charakterze świadka, także w wypadku, gdy jest interwenientem lub podmiotem obowiązanym do zwrotu korzyści majątkowej, o którym mowa w art. 24 § 5\",\"sąd przesłuchuje w charakterze świadka podmiot, który uzyskał korzyść majątkową z przestępstwa\"],\"why\":\"Jeżeli podmiot pociągnięty do odpowiedzialności posiłkowej jest jednocześnie podmiotem, który uzyskał korzyść majątkową, § 4 zakazuje przesłuchania go jako świadka, a § 6 nakazuje. Przepisy nie zawierają wyłączenia ani reguły kolizyjnej.\",\"confidence\":0.65}]"
+}

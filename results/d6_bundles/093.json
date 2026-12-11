@@ -1,0 +1,36 @@
+{
+ "bundle": 93,
+ "elis": [
+  "DU/2023/1722",
+  "DU/2023/1737",
+  "DU/2023/1784",
+  "DU/2023/1831",
+  "DU/2023/1843",
+  "DU/2023/1906",
+  "DU/2023/1963",
+  "DU/2023/1972",
+  "DU/2023/2768",
+  "DU/2024/123",
+  "DU/2024/731",
+  "DU/2024/858",
+  "DU/2024/859",
+  "DU/2024/928"
+ ],
+ "chars": 970134,
+ "secs": 1211,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 342346,
+  "completion_tokens": 116767,
+  "total_tokens": 459113,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 115059
+  }
+ },
+ "usd": 0.09261810000000001,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/2023/1906\", \"type\": \"liczby\", \"units\": [\"art. 10 ust. 1\", \"art. 10 ust. 2\"], \"quotes\": [\"ze skutkiem doręczenia na dzień następujący po dniu obwieszczenia we właściwym urzędzie wojewódzkim\", \"Zawiadomienie, o którym mowa w ust. 1 zdanie pierwsze, uważa się za dokonane po upływie 14 dni od dnia, w którym nastąpiło obwieszczenie we właściwym urzędzie wojewódzkim.\"], \"why\": \"Ten sam akt obwieszczenia raz wywołuje skutek doręczenia już następnego dnia, a raz dopiero po 14 dniach. Od drugiego z tych terminów art. 10 ust. 3 liczy bieg terminu odwołania, a ustawa nie zawiera reguły kolizyjnej.\", \"confidence\": 0.55}, {\"eli\": \"DU/2024/859\", \"type\": \"odeslanie\", \"units\": [\"art. 38a ust. 8 pkt 2\"], \"quotes\": [\"Przedsiębiorca, o którym mowa w art. 37 ust. 1 lub art. 38 ust. 1\", \"jeśli ze złożonej informacji o pomocy wynika, że przedsiębiorca, o którym mowa w ust. 1, nie spełnia warunków otrzymania pomocy publicznej lub pomocy de minimis\"], \"why\": \"W art. 38a ust. 1 określono treść informacji o pomocy, a nie przedsiębiorcę. Odesłanie „przedsiębiorca, o którym mowa w ust. 1” wskazuje więc niewłaściwą jednostkę, skoro we wprowadzeniu do wyliczenia mowa o przedsiębiorcy z art. 37 ust. 1 lub art. 38 ust. 1.\", \"confidence\": 0.55}, {\"eli\": \"DU/2023/1972\", \"type\": \"odeslanie\", \"units\": [\"art. 108 pkt 1\", \"art. 105\"], \"quotes\": [\"art. 90, art. 93, art. 104 i art. 105, które wchodzą w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 22 czerwca 2023 r.\", \"Art. 105. (uchylony)\"], \"why\": \"Przepis końcowy wyznacza termin wejścia w życie dla art. 105, który w tym samym tekście jest oznaczony jako „(uchylony)” i nie zawiera żadnej normy.\", \"confidence\": 0.55}, {\"eli\": \"DU/2023/1963\", \"type\": \"kolizja\", \"units\": [\"art. 13 pkt 14\", \"art. 13 pkt 32\"], \"quotes\": [\"Wpływy z tytułu administracyjnych kar pieniężnych stanowią dochód Wód Polskich\", \"które w 10% stanowią przychód Wód Polskich, a w 90% – przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej\"], \"why\": \"Nowy art. 255 pkt 1a Prawa wodnego zalicza wpływy z administracyjnych kar pieniężnych nakładanych przez Wody Polskie do ich przychodów, a równocześnie dodawany art. 472aa ust. 4 dzieli te same wpływy między Wody Polskie (10%) i NFOŚiGW (90%). Brak przepisu rozstrzygającego tę kolizję.\", \"confidence\": 0.45}, {\"eli\": \"DU/2023/1906\", \"type\": \"pojecie\", \"units\": [\"art. 10 ust. 3\"], \"quotes\": [\"pouczenie o rozpoczęciu biegu terminu do wniesienia odwołania od decyzji o ustaleniu lokalizacji inwestycji\"], \"why\": \"Ustawa posługuje się pojęciem „decyzji o zezwoleniu na realizację inwestycji” (art. 3 ust. 1, art. 5 ust. 1); „decyzja o ustaleniu lokalizacji inwestycji” nie jest w niej zdefiniowana ani użyta. Art. 34 odnosi pojęcie „decyzji o ustaleniu lokalizacji inwestycji celu publicznego” jedynie do przepisów ustawy o gospodarce nieruchomościami.\", \"confidence\": 0.45}, {\"eli\": \"DU/2024/858\", \"type\": \"pojecie\", \"units\": [\"art. 30 ust. 1 pkt 1 lit. a\", \"art. 30 ust. 1 pkt 1 lit. b\"], \"quotes\": [\"czy osoba ubiegająca się o świadczenie „aktywnie w domu”, członek rodziny tej osoby lub rodzic dziecka wykonuje pracę najemną\", \"czy osoba ubiegająca się o świadczenie „aktywni rodzice w pracy” lub członek rodziny tej osoby wykonują pracę najemną\"], \"why\": \"Art. 30 dotyczy wniosku o świadczenie „aktywnie w domu”. W lit. a tej samej jednostki użyto prawidłowej nazwy, a w lit. b nazwę innego świadczenia („aktywni rodzice w pracy”), co czyni opis wymaganych danych niespójnym.\", \"confidence\": 0.45}, {\"eli\": \"DU/2023/2768\", \"type\": \"odeslanie\", \"units\": [\"art. 1\", \"art. 5 pkt 1\"], \"quotes\": [\"które zachowało ważność na podstawie art. 23 ustawy z dnia 9 marca 2023 r. o zmianie ustawy o ochronie konkurencji i konsumentów oraz niektórych innych ustaw (Dz. U. poz. 852 i 1429) w brzmieniu dotychczasowym\", \"uchyla się art. 23\"], \"why\": \"Art. 1 opiera przedłużenie ważności orzeczeń na art. 23 ustawy z 9 marca 2023 r., a art. 5 pkt 1 równocześnie ten artykuł uchyla. Obie normy wchodzą w życie tego samego dnia (30 grudnia 2023 r.).\", \"confidence\": 0.4}, {\"eli\": \"DU/2023/1722\", \"type\": \"liczby\", \"units\": [\"art. 4 ust. 3\", \"art. 4 ust. 4\"], \"quotes\": [\"najpóźniej do dnia 31 grudnia 2035 r.\", \"w terminie 6 miesięcy od dnia wystąpienia z wnioskiem przez właścicieli nieruchomości\"], \"why\": \"Wniosek właścicieli złożony w drugiej połowie 2035 r. uruchamia 6-miesięczny termin, który upływa po 31 grudnia 2035 r., mimo że ust. 3 wskazuje ten dzień jako najpóźniejszy termin złożenia wniosku przez wójta. Brak zastrzeżenia, że ust. 3 ogranicza termin z ust. 4.\", \"confidence\": 0.35}]"
+}

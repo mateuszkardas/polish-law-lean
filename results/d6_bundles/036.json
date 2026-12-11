@@ -1,0 +1,23 @@
+{
+ "bundle": 36,
+ "elis": [
+  "DU/2004/1546"
+ ],
+ "chars": 1161473,
+ "secs": 407,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 401185,
+  "completion_tokens": 41522,
+  "total_tokens": 442707,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 40597
+  }
+ },
+ "usd": 0.0608795,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/2004/1546\", \"type\": \"pojecie\", \"units\": [\"art. 29 ust. 7a\", \"art. 15a ust. 5\"], \"quotes\": [\"składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań\", \"„Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”\", \"składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń\"], \"why\": \"Ten sam rodzaj dokumentu (oświadczenie) jest w art. 29 ust. 7a objęty rygorem odpowiedzialności karnej za fałszywe zeznania, a wymagana klauzula mówi o fałszywym oświadczeniu; art. 15a ust. 5 dla identycznego oświadczenia wskazuje fałszywe oświadczenia. Rygor i klauzula wzajemnie się nie odpowiadają.\", \"confidence\": 0.5}, {\"eli\": \"DU/2004/1546\", \"type\": \"pojecie\", \"units\": [\"art. 276d ust. 10\"], \"quotes\": [\"bez ponoszenia opłat manipulacyjnych\", \"bez ponoszenia opłat inwestycyjnych również w pierwszym dniu wykupu po upływie tego terminu\"], \"why\": \"W jednym przepisie dla tej samej czynności (wykup certyfikatów) użyto dwa razy innego określenia opłat: „manipulacyjne” i „inwestycyjne”, przy czym to drugie pojęcie nie występuje w definicjach ustawy ani w innych przepisach, które posługują się terminem „opłaty manipulacyjne”.\", \"confidence\": 0.45}, {\"eli\": \"DU/2004/1546\", \"type\": \"liczby\", \"units\": [\"art. 236 ust. 1a pkt 1\", \"art. 236 ust. 1b\"], \"quotes\": [\"towarzystwu – wysokość opłaty, o której mowa w ust. 1, nie może być większa niż równowartość w złotych 2000 euro\", \"Wniosek o udzielenie zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.\"], \"why\": \"Zezwolenie na zarządzanie alternatywnymi funduszami inwestycyjnymi kosztuje maksymalnie 2000 euro, gdy wnioskodawcą jest towarzystwo, a 4500 euro, gdy wnioskodawcą jest zarządzający ASI – choć towarzystwo wykonujące taką działalność jest zarządzającym ASI w rozumieniu art. 2 pkt 3a i art. 70a.\", \"confidence\": 0.4}, {\"eli\": \"DU/2004/1546\", \"type\": \"kolizja\", \"units\": [\"art. 13 ust. 1\", \"art. 145 ust. 7\"], \"quotes\": [\"co najmniej 50 % wartości jego aktywów stanowią lokaty\", \"Waluta obca jednego państwa lub euro nie może stanowić więcej niż 20 % wartości aktywów funduszu.\"], \"why\": \"Art. 13 ust. 1 pozwala funduszowi inwestycyjnemu (w tym zamkniętemu) wyceniać aktywa w walucie obcej, gdy co najmniej 50 % aktywów stanowią lokaty w tej walucie, natomiast art. 145 ust. 7 dla funduszu zamkniętego ogranicza udział jednej waluty obcej do 20 % aktywów; nie wskazano reguły kolizyjnej między tymi normami.\", \"confidence\": 0.35}]"
+}

@@ -1,0 +1,21 @@
+{
+ "eli": "DU/2019/2019",
+ "effort": "high",
+ "chars": 677807,
+ "secs": 1070,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 229651,
+  "completion_tokens": 67141,
+  "total_tokens": 296792,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 66818
+  }
+ },
+ "usd": 0.056535600000000005,
+ "reasoning_chars": 285830,
+ "content": "[{\"type\":\"odeslanie\",\"units\":[\"art. 619 ust. 2 pkt 6\",\"art. 619 ust. 1\"],\"quotes\":[\"w ust. 1 pkt 1 lub pkt 1–5\"],\"why\":\"Art. 619 ust. 1 zawiera tylko pkt 1 i 2; jednostki pkt 1–5 występują w ust. 2. Odesłanie do „ust. 1 ... pkt 1–5” wskazuje więc nieistniejące jednostki.\",\"confidence\":0.95},{\"type\":\"liczby\",\"units\":[\"art. 111 pkt 1\",\"art. 111 pkt 2 lit. a\"],\"quotes\":[\"art. 108 ust. 1 pkt 1 lit. a–g i pkt 2, na okres 5 lat\",\"art. 108 ust. 1 pkt 1 lit. h i pkt 2\",\"na okres 3 lat\"],\"why\":\"Ta sama podstawa z art. 108 ust. 1 pkt 2 jest objęta okresem 5 lat w pkt 1 oraz okresem 3 lat w pkt 2 lit. a, gdy skazanie dotyczy przestępstwa z lit. h. Tekst nie zawiera reguły pierwszeństwa ani wyjątku rozstrzygającego tę kolizję.\",\"confidence\":0.75}]"
+}

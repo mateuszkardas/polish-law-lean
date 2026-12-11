@@ -1,0 +1,27 @@
+{
+ "bundle": 63,
+ "elis": [
+  "DU/2015/881",
+  "DU/2015/978",
+  "DU/2015/1087",
+  "DU/2015/1130",
+  "DU/2015/1223"
+ ],
+ "chars": 955253,
+ "secs": 812,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 334061,
+  "completion_tokens": 89852,
+  "total_tokens": 423913,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 88585
+  }
+ },
+ "usd": 0.0783321,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/2015/1087\", \"type\": \"odeslanie\", \"units\": [\"art. 98 ust. 2 pkt 4\", \"art. 52 ust. 3\", \"art. 52 ust. 4\"], \"quotes\": [\"plan działań zmierzających do zapewnienia ich dostosowania do wymagań określonych w przepisach wydanych na podstawie art. 52 ust. 3\", \"Ośrodek medycznie wspomaganej prokreacji oraz bank komórek rozrodczych i zarodków przeprowadzają okresowy audyt systemu zapewnienia jakości\", \"Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wymagania, jakie powinien spełniać system zapewnienia jakości\"], \"why\": \"Art. 52 ust. 3 nie zawiera delegacji do wydania rozporządzenia (dotyczy okresowego audytu); wymagania w drodze rozporządzenia określa art. 52 ust. 4, do którego poprawnie odsyłają art. 48 ust. 4 pkt 3 i art. 49 ust. 4 pkt 3. Odesłanie w art. 98 ust. 2 pkt 4 do art. 52 ust. 3 jest więc wewnętrznie niespójne.\", \"confidence\": 0.72}, {\"eli\": \"DU/2015/881\", \"type\": \"odeslanie\", \"units\": [\"art. 48 pkt 8\", \"art. 2 ust. 4 pkt 2\", \"art. 45 ust. 3 pkt 1\"], \"quotes\": [\"niespełnienie wymogów kontroli, o których mowa w rozporządzeniu (WE) nr 1516/2007, w odniesieniu do stacjonarnych systemów ochrony przeciwpożarowej\", \"w odniesieniu do stacjonarnych urządzeń chłodniczych i klimatyzacyjnych oraz pomp ciepła zawierających niektóre fluorowane gazy cieplarniane\", \"rozporządzenia (WE) nr 1497/2007\"], \"why\": \"Ustawa sama przypisuje rozporządzenie (WE) nr 1497/2007 do stacjonarnych systemów ochrony przeciwpożarowej (art. 2 ust. 4 pkt 2, art. 45 ust. 3 pkt 1), a rozporządzenie (WE) nr 1516/2007 do urządzeń chłodniczych, klimatyzacyjnych i pomp ciepła. Art. 48 pkt 8 karze zaś niespełnienie wymogów rozporządzenia 1516/2007 właśnie w odniesieniu do systemów ochrony przeciwpożarowej, co jest sprzeczne z własną kwalifikacją ustawy (art. 48 pkt 7 wyłącza te systemy spod tego rozporządzenia).\", \"confidence\": 0.5}, {\"eli\": \"DU/2015/978\", \"type\": \"odeslanie\", \"units\": [\"art. 456 pkt 1\", \"art. 5\"], \"quotes\": [\"art. 5, który wchodzi w życie z dniem 26 czerwca 2018 r.\", \"Art. 5. (uchylony).\"], \"why\": \"Przepis końcowy wyznacza odrębny termin wejścia w życie dla art. 5, który w tym tekście został uchylony i nie obowiązuje.\", \"confidence\": 0.42}, {\"eli\": \"DU/2015/1223\", \"type\": \"odeslanie\", \"units\": [\"art. 135 ust. 6\", \"art. 135 ust. 10\", \"art. 73\", \"art. 65\"], \"quotes\": [\"Przepisy art. 73 ust. 1–8 stosuje się odpowiednio.\", \"Przepisy art. 65 ust. 5 i 6 stosuje się odpowiednio.\"], \"why\": \"Art. 65 i art. 73 należały do Rozdziału 11, który został uchylony (w tekście po art. 70b następuje „Rozdział 11 (uchylony)” i bezpośrednio art. 74). Odesłania dotyczą więc jednostek, które w tym tekście nie istnieją.\", \"confidence\": 0.36}, {\"eli\": \"DU/2015/1130\", \"type\": \"odeslanie\", \"units\": [\"art. 26 ust. 2\", \"art. 7 ust. 2\"], \"quotes\": [\"Do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 2 utrzymuje się specjalną akredytację\", \"Agencja płatnicza, organy administracji publicznej oraz państwowe i samorządowe jednostki organizacyjne na żądanie ministra właściwego do spraw rozwoju wsi udzielają informacji i wyjaśnień\"], \"why\": \"Art. 26 ust. 2 odwołuje się do przepisów wykonawczych wydanych na podstawie art. 7 ust. 2, ale art. 7 ust. 2 tej ustawy nie jest delegacją do wydania rozporządzenia (dotyczy udzielania informacji przez agencję płatniczą), wobec czego odesłanie nie może być spełnione w oparciu o wskazaną jednostkę.\", \"confidence\": 0.3}]"
+}

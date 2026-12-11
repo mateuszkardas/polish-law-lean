@@ -1,0 +1,37 @@
+{
+ "bundle": 14,
+ "elis": [
+  "DU/1995/433",
+  "DU/1995/439",
+  "DU/1995/479",
+  "DU/1995/480",
+  "DU/1995/481",
+  "DU/1995/482",
+  "DU/1995/654",
+  "DU/1995/702",
+  "DU/1995/713",
+  "DU/1995/792",
+  "DU/1996/3",
+  "DU/1996/32",
+  "DU/1996/42",
+  "DU/1996/55",
+  "DU/1996/56"
+ ],
+ "chars": 828852,
+ "secs": 812,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 291782,
+  "completion_tokens": 88611,
+  "total_tokens": 380393,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 87636
+  }
+ },
+ "usd": 0.0734837,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/1995/439\", \"type\": \"odeslanie\", \"units\": [\"art. 48a ust. 2\", \"art. 47 ust. 1\"], \"quotes\": [\"systemów, o których mowa w art. 47 ust. 1 pkt 1–2a\", \"Art. 47. 1. (uchylony)\"], \"why\": \"Art. 48a ust. 2 odsyła do „art. 47 ust. 1 pkt 1–2a”, ale art. 47 ust. 1 jest uchylony i nie ma w nim punktów; systemy rejestru TERYT (w tym identyfikatory nazw ulic) wymienia art. 47 ust. 2. Odesłanie nie pozwala więc ustalić, o które systemy chodzi.\", \"confidence\": 0.8}, {\"eli\": \"DU/1995/481\", \"type\": \"odeslanie\", \"units\": [\"art. 31 ust. 5 pkt 1\", \"art. 37\"], \"quotes\": [\"do jej majątku znajdującego się w kraju stosuje się odpowiednio przepis art. 37\", \"Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia\"], \"why\": \"W art. 31 ust. 5 pkt 1 chodzi o przeznaczenie majątku likwidowanej fundacji, a odesłanie wskazuje art. 37, który w tym akcie jest przepisem o wejściu w życie ustawy. Reguła o przejściu majątku zniesionej kościelnej osoby prawnej na Kościół znajduje się w art. 32, więc odesłanie prowadzi do jednostki o oczywiście innej treści.\", \"confidence\": 0.8}, {\"eli\": \"DU/1995/702\", \"type\": \"odeslanie\", \"units\": [\"art. 20\", \"art. 8\"], \"quotes\": [\"Przepis art. 8 ust. 2 stosuje się odpowiednio.\", \"Art. 8. (uchylony)\"], \"why\": \"Art. 20 nakazuje odpowiednie stosowanie art. 8 ust. 2, ale art. 8 niniejszej ustawy jest w całości uchylony i nie wskazano innego aktu, którego art. 8 miałby być stosowany. Odesłanie nie ma zatem treści normatywnej.\", \"confidence\": 0.7}, {\"eli\": \"DU/1995/654\", \"type\": \"odeslanie\", \"units\": [\"art. 42 ust. 1\", \"art. 24 ust. 3\"], \"quotes\": [\"Do zmiany statutu lub umowy stosuje się art. 24 ust. 3 ustawy.\", \"3. (uchylony)\"], \"why\": \"Art. 42 ust. 1 nakazuje stosować do zmiany statutu lub umowy spółki art. 24 ust. 3, a ten przepis jest uchylony. Odesłanie do uchylonej jednostki nie daje żadnej reguły postępowania.\", \"confidence\": 0.55}, {\"eli\": \"DU/1995/479\", \"type\": \"odeslanie\", \"units\": [\"art. 38 ust. 2\", \"art. 35\"], \"quotes\": [\"podlega postępowaniu, o którym mowa w art. 35\", \"Nieruchomości lub ich części pozostające w dniu wejścia w życie ustawy we władaniu kościelnych osób prawnych stają się z mocy prawa ich własnością\"], \"why\": \"Art. 38 ust. 2 poddaje majątek przekazany gminie postępowaniu z art. 35, lecz art. 35 obejmuje wyłącznie nieruchomości pozostające w dniu wejścia w życie ustawy we władaniu kościelnych osób prawnych – nieruchomość oddana gminie nie spełnia tego warunku. Do majątku niebędącego we władaniu Kościoła przewidziane są raczej postępowania regulacyjne (art. 36a lub 37).\", \"confidence\": 0.45}]"
+}

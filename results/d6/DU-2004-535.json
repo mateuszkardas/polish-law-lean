@@ -1,0 +1,21 @@
+{
+ "eli": "DU/2004/535",
+ "effort": "high",
+ "chars": 962887,
+ "secs": 584,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 342764,
+  "completion_tokens": 50003,
+  "total_tokens": 392767,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 49061
+  }
+ },
+ "usd": 0.0592779,
+ "reasoning_chars": 193562,
+ "content": "[{\"type\":\"odeslanie\",\"units\":[\"art. 146k ust. 2\",\"art. 106h ust. 2\"],\"quotes\":[\"Do wartości tej nie wlicza się wartości sprzedaży dokumentowanej fakturami, o których mowa w art. 106h ust. 2.\",\"2. (uchylony)\"],\"why\":\"Art. 146k ust. 2 odsyła do art. 106h ust. 2, który w tym tekście jest uchylony, więc odesłanie nie ma normatywnego przedmiotu.\",\"confidence\":0.95},{\"type\":\"odeslanie\",\"units\":[\"art. 15a ust. 13\",\"art. 15a ust. 7\"],\"quotes\":[\"Do nowej umowy przepis [ust. 7] <ust. 10> stosuje się odpowiednio.\",\"7. Podmiot może być członkiem tylko jednej grupy VAT.\"],\"why\":\"Obecne brzmienie ust. 13 odsyła do ust. 7, który reguluje członkostwo w jednej grupie VAT, a nie wymogi nowej umowy; nowe brzmienie wskazuje ust. 10.\",\"confidence\":0.9},{\"type\":\"odeslanie\",\"units\":[\"art. 106b ust. 3 pkt 2\",\"art. 117\"],\"quotes\":[\"[art. 117 pkt 1] <art. 117 ust. 1 pkt 1>\",\"<1.> Rolnik ryczałtowy\"],\"why\":\"Art. 117 nie ma już bezpośrednio pkt 1 – po dodaniu ust. 1 właściwe oznaczenie to art. 117 ust. 1 pkt 1; odesłanie do „art. 117 pkt 1” nie trafia w istniejącą jednostkę.\",\"confidence\":0.8},{\"type\":\"odeslanie\",\"units\":[\"art. 154 ust. 1\",\"art. 86 ust. 7\"],\"quotes\":[\"Przepisu art. 86 ust. 7 nie stosuje się do samochodów\",\"7. (uchylony)\"],\"why\":\"Art. 154 ust. 1 wyłącza stosowanie art. 86 ust. 7, który jest uchylony, więc przepis odsyła do nieistniejącej normy.\",\"confidence\":0.8},{\"type\":\"odeslanie\",\"units\":[\"art. 152 ust. 1\",\"art. 15 ust. 7–10\"],\"quotes\":[\"mają obowiązek ustanowienia przedstawiciela podatkowego, o którym mowa w art. 15 ust. 7–10\",\"7. (uchylony)\"],\"why\":\"Art. 152 ust. 1 wskazuje art. 15 ust. 7–10 jako podstawę przedstawiciela podatkowego, a te jednostki są w tekście uchylone.\",\"confidence\":0.8},{\"type\":\"odeslanie\",\"units\":[\"art. 153 ust. 1\",\"art. 29\"],\"quotes\":[\"Do podstawy opodatkowania, o której mowa w art. 29 ust. 6 i 7\",\"Art. 29. (uchylony)\"],\"why\":\"Art. 153 ust. 1 odsyła do art. 29 ust. 6 i 7, podczas gdy cały art. 29 jest uchylony.\",\"confidence\":0.8},{\"type\":\"odeslanie\",\"units\":[\"art. 159\",\"art. 23 ust. 6\",\"art. 24 ust. 5\"],\"quotes\":[\"terminy, o których mowa w art. 23 ust. 6, art. 24 ust. 5 i art. 114 ust. 1\",\"Art. 23. (uchylony)\",\"Art. 24. (uchylony)\"],\"why\":\"Przepis skraca terminy z art. 23 ust. 6 i art. 24 ust. 5, ale oba artykuły są uchylone; odesłanie zachowuje sens tylko co do art. 114 ust. 1.\",\"confidence\":0.75}]"
+}

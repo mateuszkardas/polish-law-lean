@@ -1,0 +1,33 @@
+{
+ "bundle": 19,
+ "elis": [
+  "DU/1997/776",
+  "DU/1997/777",
+  "DU/1997/779",
+  "DU/1997/884",
+  "DU/1997/934",
+  "DU/1997/938",
+  "DU/1997/940",
+  "DU/1997/943",
+  "DU/1997/1080",
+  "DU/1998/203",
+  "DU/1998/576"
+ ],
+ "chars": 977244,
+ "secs": 508,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 341657,
+  "completion_tokens": 62424,
+  "total_tokens": 404081,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 60761
+  }
+ },
+ "usd": 0.06537770000000001,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1997/776\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 26e ust. 7\", \"art. 26e ust. 6\", \"art. 26e ust. 5\"],\n    \"quotes\": [\n      \"Pracodawca nie zwraca środków, o których mowa w ust. 5, jeżeli zatrudni w terminie 3 miesięcy od dnia rozwiązania stosunku pracy z osobą niepełnosprawną inną osobę niepełnosprawną\",\n      \"Jeżeli okres zatrudnienia osoby niepełnosprawnej będzie krótszy niż 36 miesięcy, pracodawca jest obowiązany zwrócić Funduszowi za pośrednictwem starosty środki\"\n    ],\n    \"why\": \"Obowiązek zwrotu środków Funduszowi reguluje ust. 6, natomiast ust. 5 dotyczy wyłącznie opinii Państwowej Inspekcji Pracy o stanowisku pracy. Analogiczny art. 26 ust. 8 odsyła prawidłowo do ust. 7, co potwierdza omyłkę w art. 26e ust. 7.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/1997/940\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 30 ust. 1 pkt 2\", \"art. 22 ust. 2\", \"art. 22 ust. 5\"],\n    \"quotes\": [\n      \"przyjęta przez bank hipoteczny bankowo-hipoteczna wartość nieruchomości ustalona została zgodnie z regulaminem, o którym mowa w art. 22 ust. 2\",\n      \"Szczegółowe zasady ustalania bankowo-hipotecznej wartości nieruchomości określa regulamin wydawany przez bank hipoteczny.\"\n    ],\n    \"why\": \"Art. 22 ust. 2 dotyczy ustalania wartości na podstawie ekspertyzy, a wskazany regulamin jest wydawany na podstawie art. 22 ust. 5 (tak prawidłowo odsyłają art. 12a ust. 3 pkt 2a i art. 34 ust. 3). Odesłanie w art. 30 ust. 1 pkt 2 wskazuje więc jednostkę o innej treści.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/1997/934\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 39 ust. 2\", \"art. 209\"],\n    \"quotes\": [\n      \"stosuje się odpowiednio przepisy art. 43 i 44, art. 59 ust. 1, art. 148 pkt 3, art. 150 pkt 1 lit. b, art. 158 ust. 1 pkt 5 lit. a, art. 204 ust. 1 pkt 2 oraz art. 206 i 209\",\n      \"Art. 209. (uchylony)\"\n    ],\n    \"why\": \"Odesłanie obejmuje art. 209, który w tym tekście jest oznaczony jako uchylony, nie zawiera więc już norm dotyczących rady nadzorczej, do których odsyła art. 39 ust. 2.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/1997/934\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 197a ust. 3\", \"art. 197a ust. 1\"],\n    \"quotes\": [\n      \"W przypadku naruszenia zakazu określonego w ust. 1\",\n      \"1. (utracił moc)\"\n    ],\n    \"why\": \"Ust. 3 przewiduje karę pieniężną za naruszenie zakazu z ust. 1, który utracił moc, więc sankcja nie ma już normy, której naruszenie miałaby karać.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/1997/776\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 6c ust. 3g\", \"art. 4b ust. 2\", \"art. 4b ust. 3\"],\n    \"quotes\": [\n      \"ustalenie poziomu potrzeby wsparcia, o którym mowa w art. 4b ust. 2\",\n      \"Poziom potrzeby wsparcia, o której mowa w ust. 1, ustala się w wartościach punktowych w skali od 0 do 100.\"\n    ],\n    \"why\": \"Art. 4b ust. 2 wskazuje jedynie osoby, którym ustala się potrzebę wsparcia; poziom potrzeby wsparcia określa art. 4b ust. 3 (tak też odsyłają art. 6b[5] ust. 1 i art. 6d ust. 4 pkt 5a).\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/1998/576\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 85 ust. 1\", \"art. 85 ust. 3\", \"art. 85 ust. 4\"],\n    \"quotes\": [\n      \"może zawiesić organy samorządu województwa i ustanowić zarząd komisaryczny na okres do 2 lat\",\n      \"Komisarza rządowego powołuje Prezes Rady Ministrów na wniosek wojewody, zgłoszony za pośrednictwem ministra właściwego do spraw administracji publicznej.\",\n      \"Komisarz rządowy przejmuje wykonywanie zadań i kompetencje organów samorządu województwa z dniem powołania.\"\n    ],\n    \"why\": \"Ustawa ustanawia „zarząd komisaryczny” (ust. 1–2), a następnie reguluje powołanie „komisarza rządowego” (ust. 3–4) jako podmiotu przejmującego zadania organów województwa, nie wiążąc tych pojęć; dodatkowo ust. 1 przewiduje wniosek ministra, a ust. 3 – wniosek wojewody.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/1997/943\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 13a ust. 1 pkt 13\", \"art. 28 ust. 1 pkt 7\"],\n    \"quotes\": [\n      \"edukacji ekologicznej i promocji ekologicznych warunków życia – w zakresie zadań należących do działu\",\n      \"edukacji ekologicznej i promocji ekologicznych warunków życia – w zakresie zadań należących do działu\"\n    ],\n    \"why\": \"Identyczny zakres spraw przypisano jednocześnie do działu klimat i do działu środowisko, bez reguły kolizyjnej wskazującej właściwego ministra.\",\n    \"confidence\": 0.4\n  }\n]"
+}

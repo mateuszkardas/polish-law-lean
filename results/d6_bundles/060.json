@@ -1,0 +1,37 @@
+{
+ "bundle": 60,
+ "elis": [
+  "DU/2013/403",
+  "DU/2013/455",
+  "DU/2013/628",
+  "DU/2013/888",
+  "DU/2013/1160",
+  "DU/2013/1251",
+  "DU/2013/1289",
+  "DU/2013/1291",
+  "DU/2013/1304",
+  "DU/2013/1635",
+  "DU/2014/24",
+  "DU/2014/40",
+  "DU/2014/169",
+  "DU/2014/295",
+  "DU/2014/301"
+ ],
+ "chars": 961814,
+ "secs": 346,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 337992,
+  "completion_tokens": 43262,
+  "total_tokens": 381254,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 42835
+  }
+ },
+ "usd": 0.055430200000000006,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2013/1635\",\"type\":\"odeslanie\",\"units\":[\"art. 30 ust. 2\",\"art. 17\"],\"quotes\":[\"są obowiązani uzyskać certyfikat operatora numerów alarmowych na zasadach określonych w art. 17 ust. 1 i 3\",\"Art. 17. (uchylony)\"],\"why\":\"Art. 30 ust. 2 odsyła do art. 17 ust. 1 i 3, ale art. 17 w tym tekście jest oznaczony jako uchylony, więc odesłanie nie wskazuje istniejącej normy.\",\"confidence\":0.95},{\"eli\":\"DU/2013/403\",\"type\":\"liczby\",\"units\":[\"art. 8 ust. 2\",\"art. 8 ust. 4\",\"art. 8 ust. 4a\"],\"quotes\":[\"w transakcjach handlowych, w których dłużnikiem jest podmiot publiczny będący podmiotem leczniczym, termin ten nie może przekraczać 60 dni\",\"Jeżeli ustalony w umowie termin zapłaty jest dłuższy niż 30 dni\",\"po upływie 30 dni przysługują odsetki\",\"w której dłużnikiem jest podmiot publiczny będący podmiotem leczniczym\",\"po upływie 60 dni przysługują odsetki\"],\"why\":\"Wobec podmiotu leczniczego art. 8 ust. 2 dopuszcza termin do 60 dni, ale art. 8 ust. 4 przyznaje odsetki już po 30 dniach, a art. 8 ust. 4a wiąże je z upływem 60 dni. Brak reguły kolizyjnej dla terminu między 31 a 60 dniem.\",\"confidence\":0.72}]"
+}

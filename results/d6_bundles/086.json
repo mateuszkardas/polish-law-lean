@@ -1,0 +1,37 @@
+{
+ "bundle": 86,
+ "elis": [
+  "DU/2021/1177",
+  "DU/2021/1494",
+  "DU/2021/1551",
+  "DU/2021/1623",
+  "DU/2021/1641",
+  "DU/2021/1666",
+  "DU/2021/1718",
+  "DU/2021/1803",
+  "DU/2021/1992",
+  "DU/2021/2133",
+  "DU/2021/2262",
+  "DU/2021/2290",
+  "DU/2021/2314",
+  "DU/2021/2333",
+  "DU/2021/2389"
+ ],
+ "chars": 679143,
+ "secs": 632,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 244352,
+  "completion_tokens": 65559,
+  "total_tokens": 309911,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 64197
+  }
+ },
+ "usd": 0.0572147,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2021/1718\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 28 ust. 6 pkt 1\", \"art. 28 ust. 6 pkt 2\", \"art. 28 ust. 6 pkt 3\"],\n    \"quotes\": [\n      \"IGO będącego rośliną albo materiałem biologicznym pochodzącym od zwierzęcia\",\n      \"IGO będącego zwierzęciem albo materiałem biologicznym pochodzącym od zwierzęcia\",\n      \"wojewódzkiego inspektora ochrony roślin i nasiennictwa właściwego ze względu na miejsce zatrzymania IGO będącego rośliną\"\n    ],\n    \"why\": \"Ten sam przedmiot zatrzymania (materiał biologiczny pochodzący od zwierzęcia) jest wskazany w pkt 1 jako sprawa regionalnego dyrektora ochrony środowiska i w pkt 2 jako sprawa powiatowego lekarza weterynarii; roślina występuje zaś w pkt 1 i pkt 3. Ustawa nie zawiera reguły kolizyjnej, choć skutki są różne (w art. 28 ust. 8 regionalny dyrektor nakazuje zniszczenie materiału, a w ust. 10–12 lekarz weterynarii bada zwierzę).\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/2021/1177\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"załącznik (wzór prospektu informacyjnego), przypis 7\", \"art. 49 ust. 6\", \"art. 49 ust. 8\"],\n    \"quotes\": [\n      \"wysokość składki jest wyliczana według stawki procentowej obowiązującej w dniu rozpoczęcia sprzedaży lokali mieszkalnych lub domów jednorodzinnych\",\n      \"stawkę procentową określa akt wykonawczy wydany na podstawie art. 48 ust. 8 ustawy\"\n    ],\n    \"why\": \"Przypis 7 do wzoru prospektu powołuje art. 48 ust. 6 i art. 48 ust. 8, tymczasem w tekście ustawy stawkę procentową dla składki reguluje art. 49 ust. 6, a akt wykonawczy wydaje się na podstawie art. 49 ust. 8. Art. 48 ust. 6 dotyczy zupełnie innej materii (pokrywania kosztów obsługi Funduszu), więc odesłanie prowadzi do jednostki o innej treści.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2021/1718\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 33 ust. 1\", \"art. 34 ust. 1\"],\n    \"quotes\": [\n      \"podlega administracyjnej karze pieniężnej w wysokości do 1 000 000 złotych\",\n      \"podlega karze pozbawienia wolności od 3 miesięcy do lat 5\"\n    ],\n    \"why\": \"Te same czyny (naruszenie zakazów z art. 7 ust. 1 i 2) są równocześnie zagrożone administracyjną karą pieniężną nakładaną przez regionalnego dyrektora ochrony środowiska oraz karą kryminalną. Ustawa nie zawiera reguły kolizyjnej ani podziału między oba reżimy odpowiedzialności.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/2021/1623\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 2 ust. 1\", \"art. 5 ust. 1 pkt 2\"],\n    \"quotes\": [\n      \"bez obowiązku dokonywania dopłat w przypadku różnej wartości zamienianych nieruchomości\",\n      \"zapłaty przez podmiot, z którym zawarto umowę zamiany, określonej w tej umowie różnicy między wartością nieruchomości będących przedmiotem zamiany\"\n    ],\n    \"why\": \"Art. 2 ust. 1 stanowi, że zamiana następuje bez obowiązku dopłat przy różnej wartości nieruchomości, a art. 5 ust. 1 pkt 2 przewiduje żądanie zapłaty różnicy wartości określonej w umowie zamiany. Ustawa nie rozstrzyga, czy umowa może w ogóle określać taką różnicę.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/2021/1641\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 23 ust. 1\", \"art. 59\"],\n    \"quotes\": [\n      \"Minister właściwy do spraw szkolnictwa wyższego i nauki opracowuje Politykę otwartego dostępu do danych badawczych finansowanych ze środków publicznych\",\n      \"Politykę otwartego dostępu do danych badawczych finansowanych ze środków publicznych minister właściwy do spraw nauki i szkolnictwa wyższego opracuje w terminie 18 miesięcy od dnia wejścia w życie niniejszej ustawy\"\n    ],\n    \"why\": \"Ten sam dokument jest przypisany ministrowi określonemu raz jako właściwy do spraw szkolnictwa wyższego i nauki (art. 23 ust. 1), a raz jako właściwy do spraw nauki i szkolnictwa wyższego (art. 59). Ustawa posługuje się dwoma różnymi oznaczeniami tego samego organu bez wyjaśnienia, czy chodzi o ten sam podmiot.\",\n    \"confidence\": 0.35\n  }\n]"
+}

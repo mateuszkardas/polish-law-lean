@@ -1,0 +1,37 @@
+{
+ "bundle": 17,
+ "elis": [
+  "DU/1997/494",
+  "DU/1997/539",
+  "DU/1997/554",
+  "DU/1997/556",
+  "DU/1997/593",
+  "DU/1997/604",
+  "DU/1997/628",
+  "DU/1997/642",
+  "DU/1997/650",
+  "DU/1997/673",
+  "DU/1997/674",
+  "DU/1997/679",
+  "DU/1997/681",
+  "DU/1997/687",
+  "DU/1997/724"
+ ],
+ "chars": 398720,
+ "secs": 340,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 144801,
+  "completion_tokens": 33450,
+  "total_tokens": 178251,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 31596
+  }
+ },
+ "usd": 0.0312051,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1997/593\",\"type\":\"odeslanie\",\"units\":[\"art. 10 ust. 3 pkt 2\",\"art. 2 ust. 2 pkt 1\"],\"quotes\":[\"adres miejsca wykonywania praktyki, o której mowa w art. 2 ust. 2 pkt 1 lit. c i ust. 3 pkt 1\",\"podmioty wykonujące działalność leczniczą w celu sprawowania profilaktycznej opieki zdrowotnej nad pracującymi, z wyłączeniem pielęgniarek i położnych wykonujących zawód w formach określonych odrębnymi przepisami, zwane dalej „podstawowymi jednostkami służby medycyny pracy”\"],\"why\":\"Art. 2 ust. 2 pkt 1 nie ma wyliczenia literowego, w szczególności lit. c; odesłanie wskazuje jednostkę, która w tym tekście nie istnieje.\",\"confidence\":0.96},{\"eli\":\"DU/1997/593\",\"type\":\"odeslanie\",\"units\":[\"art. 12 ust. 2 pkt 10\",\"art. 18 ust. 2\"],\"quotes\":[\"w trybie określonym w art. 18 ust. 2 pkt 2\",\"Jeżeli w wyniku przeprowadzonej kontroli zostały stwierdzone nieprawidłowości, kierownik wojewódzkiego ośrodka medycyny pracy kieruje do podstawowej jednostki służby medycyny pracy lub osób, o których mowa w art. 2 ust. 3, wystąpienie pokontrolne\"],\"why\":\"Art. 18 ust. 2 nie jest podzielony na punkty; wskazany pkt 2 nie istnieje.\",\"confidence\":0.96},{\"eli\":\"DU/1997/604\",\"type\":\"odeslanie\",\"units\":[\"art. 45 pkt 2\",\"art. 39\"],\"quotes\":[\"postanowienia Sądu o wykreśleniu wpisu partii z ewidencji z przyczyn, o których mowa w art. 20, 21, 39 i 44\",\"Art. 39. (uchylony)\"],\"why\":\"Art. 45 pkt 2 wskazuje art. 39 jako podstawę wykreślenia, choć art. 39 w tym tekście jest uchylony i nie zawiera normy.\",\"confidence\":0.96},{\"eli\":\"DU/1997/724\",\"type\":\"liczby\",\"units\":[\"art. 4 pkt 26\"],\"quotes\":[\"26) „domu tymczasowego” – rozumie się przez to gospodarstwo domowe, w którym zwierzę bezdomne zostało umieszczone przez podmiot prowadzący schronisko dla zwierząt albo przez organizację społeczną, której statutowym celem działania jest ochrona zwierząt, w celu zapewnienia temu zwierzęciu opieki;\",\"26) „kojcu” – rozumie się przez to miejsce, w którym utrzymuje się psa na ograniczonej przestrzeni poza lokalem mieszkalnym, z której nieuwiązany pies nie może samodzielne wyjść, znajdujące się na ogrodzonym lub nieogrodzonym terenie.\"],\"why\":\"Dwa różne pojęcia są oznaczone tym samym numerem 26 w art. 4; nie ma reguły kolizyjnej ani oznaczenia, które z nich obowiązuje.\",\"confidence\":0.88},{\"eli\":\"DU/1997/681\",\"type\":\"kolizja\",\"units\":[\"art. 17 ust. 12\",\"art. 6 ust. 6\"],\"quotes\":[\"Dane, o których mowa w ust. 5 pkt 1–4, 6–10 i 18, są przechowywane w systemie e-krew przez okres 60 lat od dnia dokonania ostatniego wpisu i udostępniane Polskiemu Czerwonemu Krzyżowi, w celu wykonywania zadań ustawowych i aktualizowania danych dotyczących osób odznaczonych.\",\"Przekazanie danych przez jednostkę organizacyjną publicznej służby krwi do Polskiego Czerwonego Krzyża wymaga zgody dawcy krwi wyrażonej w formie pisemnej.\"],\"why\":\"Art. 17 ust. 12 nakazuje udostępnianie danych PCK, a art. 6 ust. 6 uzależnia przekazanie tych danych do PCK od pisemnej zgody dawcy; brak wyłączenia lub reguły pierwszeństwa.\",\"confidence\":0.85},{\"eli\":\"DU/1997/628\",\"type\":\"odeslanie\",\"units\":[\"art. 7a ust. 6\",\"art. 1 ust. 3\"],\"quotes\":[\"pracownikom zatrudnionym w zakładach, które, zgodnie z art. 1 ust. 3, produkują wyroby zawierające azbest\",\"dopuszcza się wprowadzanie do obrotu i stosowanie diafragm do istniejących instalacji elektrolitycznych zawierających azbest chryzotylowy\"],\"why\":\"Art. 1 ust. 3 nie reguluje produkcji, lecz dopuszcza obrót i stosowanie określonych wyrobów; produkcja wyrobów zawierających azbest jest zakazana w art. 1 ust. 1. Odesłanie przypisuje więc art. 1 ust. 3 treść, której on nie ma.\",\"confidence\":0.84},{\"eli\":\"DU/1997/604\",\"type\":\"odeslanie\",\"units\":[\"art. 21 ust. 1\",\"art. 12 ust. 2\"],\"quotes\":[\"Sąd postanawia o zawieszeniu postępowania, o którym mowa w art. 12 ust. 2\",\"Przez wpis rozumie się także zmianę oraz wykreślenie wpisu.\"],\"why\":\"Art. 12 ust. 2 nie opisuje postępowania, lecz definiuje pojęcie wpisu; analogiczny art. 14 odsyła do art. 12 bez wskazania ust. 2.\",\"confidence\":0.8},{\"eli\":\"DU/1997/554\",\"type\":\"liczby\",\"units\":[\"art. 5 § 2 pkt 51 lit. a\"],\"quotes\":[\"art. 40 ust. 2, art. 41 ust. 1, art. 42, 43 ust. 1 i 2, art. 44 ust. 1, art. 45 ust. 1, art. 46 ust. 3, art. 47, 48 ust. 2 i 3 oraz art. 49 ust. 1 otrzymują sankcje:\",\"art. 43 ust. 3 – „podlega grzywnie i karze pozbawienia wolności do lat 10”\"],\"why\":\"Lista jednostek objętych sankcjami wymienia art. 43 ust. 1 i 2, a nie ust. 3; przypisanie sankcji do art. 43 ust. 3 nie ma podstawy w tym wyliczeniu.\",\"confidence\":0.78},{\"eli\":\"DU/1997/687\",\"type\":\"kolizja\",\"units\":[\"art. 7 ust. 1\",\"art. 7 ust. 7\"],\"quotes\":[\"Skarb Państwa zachowuje wszystkie akcje w Spółce.\",\"osoby uprawnione do nieodpłatnego nabycia od Skarbu Państwa udziałów albo akcji spółki przejmowanej, w miejsce prawa do nieodpłatnego nabycia udziałów albo akcji spółki przejmowanej, mogą skorzystać z prawa do nieodpłatnego nabycia akcji objętych przez Skarb Państwa w wyniku przejęcia.\"],\"why\":\"Ust. 1 zakłada, że Skarb Państwa zachowuje wszystkie akcje Spółki, a ust. 7 przewiduje nabycie przez inne osoby akcji objętych przez Skarb Państwa; brak zastrzeżenia lub reguły kolizyjnej.\",\"confidence\":0.7}]"
+}

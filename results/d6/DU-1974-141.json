@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1974/141",
+ "effort": "high",
+ "chars": 369704,
+ "secs": 301,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 127652,
+  "completion_tokens": 34226,
+  "total_tokens": 161878,
+  "prompt_tokens_details": {
+   "cached_tokens": 127616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 33282
+  }
+ },
+ "usd": 0.018392759999999998,
+ "reasoning_chars": 140662,
+ "content": "[{\"type\":\"odeslanie\",\"units\":[\"art. 304[2]\",\"art. 217\"],\"quotes\":[\"stosuje się odpowiednio art. 208 § 1, art. 213 § 2, art. 217 § 2\"],\"why\":\"Art. 217 w tym tekście nie ma § 2 – jest przepisem jednoparagraphowym. Odesłanie wskazuje więc nieistniejącą jednostkę.\",\"confidence\":0.96},{\"type\":\"odeslanie\",\"units\":[\"art. 138 §5\",\"art. 130 §2\"],\"quotes\":[\"Przepisy art. 130 § 2 zdanie drugie\"],\"why\":\"Art. 130 §2 w tym tekście ma tylko jedno zdanie; przypis 6) wskazuje, że jego drugie zdanie zostało uchylone. Odesłanie do „zdania drugiego” prowadzi do nieistniejącego fragmentu.\",\"confidence\":0.95},{\"type\":\"kolizja\",\"units\":[\"art. 63[2] §5\",\"art. 63[2] §7\"],\"quotes\":[\"umowa o pracę wygasa z upływem 30 dni od dnia śmierci pracodawcy\",\"Jeżeli termin rozwiązania umowy o pracę na czas określony przypada po upływie 30 dni od dnia śmierci pracodawcy umowa o pracę wygasa z dniem wygaśnięcia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do powołania zarządcy sukcesyjnego\"],\"why\":\"§ 5 nakazuje wygaśnięcie umowy po 30 dniach od śmierci pracodawcy, gdy nie ustanowiono zarządu sukcesyjnego, a § 7 dla umowy na czas określony przewiduje w tym samym przypadku wygaśnięcie dopiero z dniem wygaśnięcia zarządu lub uprawnienia do powołania zarządcy. Brak reguły kolizyjnej.\",\"confidence\":0.8},{\"type\":\"liczby\",\"units\":[\"art. 36 §1 pkt 2\",\"art. 36 §1 pkt 3\"],\"quotes\":[\"1 miesiąc, jeżeli pracownik był zatrudniony co najmniej 6 miesięcy\",\"3 miesiące, jeżeli pracownik był zatrudniony co najmniej 3 lata\"],\"why\":\"Przy zatrudnieniu wynoszącym co najmniej 3 lata spełnione są równocześnie oba progi, a przepisy przewidują różne okresy wypowiedzenia (1 miesiąc i 3 miesiące), bez wyraźnej reguły pierwszeństwa.\",\"confidence\":0.72},{\"type\":\"liczby\",\"units\":[\"art. 93 §2 pkt 2\",\"art. 93 §2 pkt 3\"],\"quotes\":[\"trzymiesięczne wynagrodzenie, jeżeli pracownik był zatrudniony co najmniej 10 lat\",\"sześciomiesięczne wynagrodzenie, jeżeli pracownik był zatrudniony co najmniej 15 lat\"],\"why\":\"Przy 15 latach zatrudnienia spełnione są oba warunki, a odprawa pośmiertna miałaby wynosić równocześnie trzy i sześć miesięcznych wynagrodzeń; brak reguły rozstrzygającej.\",\"confidence\":0.7},{\"type\":\"liczby\",\"units\":[\"art. 130 §1 pkt 2\",\"art. 130 §2\"],\"quotes\":[\"dni pozostałych do końca okresu rozliczeniowego, przypadających od poniedziałku do piątku\",\"Każde święto występujące w okresie rozliczeniowym i przypadające w innym dniu niż niedziela obniża wymiar czasu pracy o 8 godzin\"],\"why\":\"§ 1 liczy wymiar tylko z dni od poniedziałku do piątku, a § 2 nakazuje obniżenie o 8 godzin także wtedy, gdy święto wypada w sobotę – dzień nieuwzględniony w obliczeniu.\",\"confidence\":0.65}]"
+}

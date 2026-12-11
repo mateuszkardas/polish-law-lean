@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1964/296",
+ "effort": "high",
+ "chars": 1168761,
+ "secs": 802,
+ "finish": "length",
+ "usage": {
+  "prompt_tokens": 411847,
+  "completion_tokens": 64000,
+  "total_tokens": 475847,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 64000
+  }
+ },
+ "usd": 0.0731847,
+ "reasoning_chars": 341850,
+ "content": ""
+}

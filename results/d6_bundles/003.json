@@ -1,0 +1,37 @@
+{
+ "bundle": 3,
+ "elis": [
+  "DU/1974/117",
+  "DU/1974/142",
+  "DU/1974/159",
+  "DU/1977/163",
+  "DU/1978/130",
+  "DU/1980/18",
+  "DU/1981/58",
+  "DU/1981/101",
+  "DU/1981/122",
+  "DU/1981/123",
+  "DU/1982/19",
+  "DU/1982/80",
+  "DU/1982/84",
+  "DU/1982/124",
+  "DU/1982/145"
+ ],
+ "chars": 910220,
+ "secs": 396,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 323234,
+  "completion_tokens": 36429,
+  "total_tokens": 359663,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35079
+  }
+ },
+ "usd": 0.050480300000000006,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1974/117\",\"type\":\"odeslanie\",\"units\":[\"art. 62 pkt 3\",\"art. 37\",\"art. 46\"],\"quotes\":[\"zmieniać wysokość kwot, o których mowa w art. 37 ust. 5, art. 46 ust. 2 i art. 59 ust. 2 i 3\"],\"why\":\"Art. 62 pkt 3 odsyła do art. 37 ust. 5 i art. 46 ust. 2, ale art. 37 ma tylko ust. 1, a art. 46 jest przepisem bez wyodrębnionych ustępów. Odesłania nie mają odpowiednika w tym tekście.\",\"confidence\":0.95},{\"eli\":\"DU/1977/163\",\"type\":\"odeslanie\",\"units\":[\"art. 2 ust. 4\",\"art. 2 ust. 2\"],\"quotes\":[\"W razie braku umów międzynarodowych, o których mowa w ust. 2 i 3\"],\"why\":\"Art. 2 ust. 4 odsyła do umów międzynarodowych, o których mowa w ust. 2 i 3, tymczasem art. 2 ust. 2 jest oznaczony jako „(uchylony)”. Odesłanie do uchylonej jednostki nie ma treści normatywnej.\",\"confidence\":0.95},{\"eli\":\"DU/1974/117\",\"type\":\"odeslanie\",\"units\":[\"art. 41\",\"art. 13\",\"art. 17\"],\"quotes\":[\"Inwalidom wojskowym przysługują uprawnienia określone w art. 13–18 oraz 21–23c.\"],\"why\":\"Zakres art. 13–18 obejmuje art. 13 i art. 17, które w tym samym akcie są oznaczone jako „(uchylony)”. Odesłanie obejmuje więc jednostki bez obowiązującej treści.\",\"confidence\":0.92},{\"eli\":\"DU/1982/19\",\"type\":\"odeslanie\",\"units\":[\"art. 91b ust. 2 pkt 3\",\"art. 91b ust. 2 pkt 4\",\"art. 70a ust. 9\"],\"quotes\":[\"oraz przepisy wydane na podstawie art. 70a ust. 9\"],\"why\":\"Art. 91b ust. 2 pkt 3 i 4 odsyłają do przepisów wydanych na podstawie art. 70a ust. 9, ale art. 70a ust. 9 jest w tym tekście oznaczony jako „(uchylony)”. Nie ma podstawy do wydania takich przepisów.\",\"confidence\":0.92},{\"eli\":\"DU/1974/117\",\"type\":\"odeslanie\",\"units\":[\"art. 62 pkt 2\",\"art. 25 ust. 2\"],\"quotes\":[\"podwyższać podstawę wymiaru rent, określoną w art. 11 ust. 1 oraz w art. 25 ust. 2 pkt 1\"],\"why\":\"Art. 62 pkt 2 odsyła do art. 25 ust. 2 pkt 1, tymczasem art. 25 ust. 2 nie jest podzielony na punkty. Wskazana jednostka nie istnieje w tym tekście.\",\"confidence\":0.9},{\"eli\":\"DU/1974/117\",\"type\":\"odeslanie\",\"units\":[\"art. 59 ust. 4\",\"art. 13\"],\"quotes\":[\"Osobom, o których mowa w ust. 1 i 2, przysługują uprawnienia określone w art. 12, 13, 15, 16, 18 i 21–23c\"],\"why\":\"Art. 59 ust. 4 przyznaje uprawnienia określone m.in. w art. 13, który w tym akcie jest oznaczony jako „(uchylony)”. Odesłanie prowadzi do jednostki bez obowiązującej treści.\",\"confidence\":0.9},{\"eli\":\"DU/1982/145\",\"type\":\"kolizja\",\"units\":[\"art. 60 pkt 11b\",\"art. 227 ust. 3\"],\"quotes\":[\"zawieranie na rachunek radców prawnych umowy ubezpieczenia odpowiedzialności cywilnej radców prawnych za szkody wyrządzone przy wykonywaniu czynności, o których mowa w art. 4 i art. 6 ust. 1\",\"Umowę ubezpieczenia zawiera na rachunek radców prawnych Krajowa Izba Radców Prawnych.\"],\"why\":\"Art. 60 pkt 11b wskazuje Krajową Radę Radców Prawnych jako podmiot zawierający umowę ubezpieczenia, a art. 227 ust. 3 – Krajową Izbę Radców Prawnych. Te same czynności przypisano dwóm różnym podmiotom bez reguły kolizyjnej.\",\"confidence\":0.88},{\"eli\":\"DU/1982/19\",\"type\":\"kolizja\",\"units\":[\"art. 85n ust. 6\",\"art. 85n ust. 7\"],\"quotes\":[\"Na postanowienie o odmowie wznowienia postępowania dyscyplinarnego, osoby, o których mowa w ust. 4, służy zażalenie do odwoławczej komisji dyscyplinarnej\",\"Postanowienie o odmowie wznowienia postępowania dyscyplinarnego jest ostateczne.\"],\"why\":\"Art. 85n ust. 6 przewiduje zażalenie od odmowy wznowienia, a ust. 7 równocześnie uznaje to samo postanowienie za ostateczne. Brak reguły, który przepis ma pierwszeństwo.\",\"confidence\":0.85}]"
+}

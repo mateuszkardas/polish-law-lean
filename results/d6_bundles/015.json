@@ -1,0 +1,37 @@
+{
+ "bundle": 15,
+ "elis": [
+  "DU/1996/176",
+  "DU/1996/350",
+  "DU/1996/356",
+  "DU/1996/395",
+  "DU/1996/406",
+  "DU/1996/475",
+  "DU/1996/491",
+  "DU/1996/492",
+  "DU/1996/497",
+  "DU/1996/561",
+  "DU/1996/622",
+  "DU/1996/703",
+  "DU/1996/722",
+  "DU/1996/776",
+  "DU/1996/777"
+ ],
+ "chars": 633720,
+ "secs": 893,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 217957,
+  "completion_tokens": 45443,
+  "total_tokens": 263400,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 44165
+  }
+ },
+ "usd": 0.0445172,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1996/561\",\"type\":\"odeslanie\",\"units\":[\"art. 3 ust. 3\",\"art. 3 ust. 4\"],\"quotes\":[\"Z zastrzeżeniem ust. 4\",\"4. (uchylony)\"],\"why\":\"Art. 3 ust. 3 odsyła do ust. 4 jako do wyjątku, ale ust. 4 tego artykułu został uchylony, więc odesłanie nie ma odpowiednika w tekście.\",\"confidence\":0.92},{\"eli\":\"DU/1996/561\",\"type\":\"odeslanie\",\"units\":[\"art. 12 ust. 1\",\"art. 12 ust. 2\"],\"quotes\":[\"z zastrzeżeniem ust. 2\",\"2. (uchylony)\"],\"why\":\"Art. 12 ust. 1 nakazuje stosowanie się do zastrzeżenia z ust. 2, a art. 12 ust. 2 jest oznaczony jako uchylony.\",\"confidence\":0.9},{\"eli\":\"DU/1996/350\",\"type\":\"odeslanie\",\"units\":[\"art. 47a\",\"art. 37\"],\"quotes\":[\"art. 37 ust. 3\",\"Art. 37. (uchylony)\"],\"why\":\"Lista w art. 47a wskazuje art. 37 ust. 3, podczas gdy art. 37 jest w całości uchylony.\",\"confidence\":0.9},{\"eli\":\"DU/1996/350\",\"type\":\"odeslanie\",\"units\":[\"art. 8 ust. 1\",\"art. 7c ust. 1\"],\"quotes\":[\"W zawiadomieniu, o którym mowa w art. 7c ust. 1\",\"Wniosek o wyrażenie zgody na pociągnięcie posła lub senatora do odpowiedzialności karnej składa się Marszałkowi Sejmu lub Marszałkowi Senatu.\"],\"why\":\"Art. 8 ust. 1 odsyła do zawiadomienia z art. 7c ust. 1, ale art. 7c ust. 1 dotyczy złożenia wniosku Marszałkowi, a nie zawiadomienia.\",\"confidence\":0.85},{\"eli\":\"DU/1996/475\",\"type\":\"odeslanie\",\"units\":[\"art. 24a ust. 3\",\"art. 24 ust. 6\",\"art. 21 ust. 1\"],\"quotes\":[\"W przypadku upływu okresu, o którym mowa w ust. 1 pkt 3 albo art. 24 ust. 4 albo 6, kandydat na doradcę podatkowego może złożyć kolejny wniosek, o którym mowa w art. 21 ust. 1. Przepis ust. 1 stosuje się.\"],\"why\":\"Dla osób z art. 24 ust. 5 właściwym wnioskiem jest wniosek z art. 24 ust. 6 i egzamin obejmuje tylko część ustną, a przepis każe im złożyć wniosek z art. 21 ust. 1 i stosuje cykl egzaminacyjny z ust. 1.\",\"confidence\":0.78},{\"eli\":\"DU/1996/475\",\"type\":\"kolizja\",\"units\":[\"art. 6 ust. 2\",\"art. 7 ust. 4 pkt 3\"],\"quotes\":[\"Na listę doradców podatkowych wpisuje się również osoby, które spełniają warunki określone w ust. 1 pkt 2–5 oraz:\",\"dokumenty potwierdzające spełnienie warunków, o których mowa w art. 6 ust. 1 pkt 6 i 7.\"],\"why\":\"Art. 6 ust. 2 pozwala wpisać osoby bez praktyki i egzaminu, a art. 7 ust. 4 pkt 3 nadal wymaga dokumentów potwierdzających praktykę i egzamin, bez wyjątku dla tych osób.\",\"confidence\":0.7},{\"eli\":\"DU/1996/350\",\"type\":\"liczby\",\"units\":[\"art. 2 ust. 4\",\"art. 2 ust. 5\"],\"quotes\":[\"w terminie trzech miesięcy od pierwszego posiedzenia Sejmu lub Senatu\",\"w terminie trzech miesięcy od uzyskania mandatu\"],\"why\":\"Dla tego samego trzy­miesięcznego terminu związanego ze ślubowaniem jeden przepis liczy go od pierwszego posiedzenia, a drugi od uzyskania mandatu, bez wskazania wyjątku.\",\"confidence\":0.65},{\"eli\":\"DU/1996/622\",\"type\":\"kolizja\",\"units\":[\"art. 6i ust. 2\",\"art. 6m ust. 2\"],\"quotes\":[\"w miesiącu, w którym nastąpiła zmiana, uiszcza się w gminie, w której dotychczas zamieszkiwał, a w nowym miejscu zamieszkania – począwszy od miesiąca następnego\",\"Opłatę za gospodarowanie odpadami komunalnymi w zmienionej wysokości uiszcza się za miesiąc, w którym nastąpiła zmiana.\"],\"why\":\"Przy zmianie liczby mieszkańców art. 6i ust. 2 każe rozliczać nowe miejsce zamieszkania od następnego miesiąca, a art. 6m ust. 2 nakazuje uiścić zmienioną opłatę już za miesiąc zmiany.\",\"confidence\":0.6}]"
+}

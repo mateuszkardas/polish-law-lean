@@ -1,0 +1,37 @@
+{
+ "bundle": 16,
+ "elis": [
+  "DU/1997/24",
+  "DU/1997/43",
+  "DU/1997/44",
+  "DU/1997/84",
+  "DU/1997/152",
+  "DU/1997/163",
+  "DU/1997/164",
+  "DU/1997/165",
+  "DU/1997/251",
+  "DU/1997/252",
+  "DU/1997/253",
+  "DU/1997/254",
+  "DU/1997/483",
+  "DU/1997/484",
+  "DU/1997/491"
+ ],
+ "chars": 923532,
+ "secs": 882,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 322550,
+  "completion_tokens": 93756,
+  "total_tokens": 416306,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 91852
+  }
+ },
+ "usd": 0.079133,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1997/484\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 42c ust. 5\"],\n    \"quotes\": [\"5. Do poręczenia, o którym mowa w ust. 1, stosuje się odpowiednio art. 2b ust. 1, art. 34, 38 ust. 3 oraz art. 39.\"],\n    \"why\": \"Przepis odsyła do art. 38 ust. 3 i art. 39, których w tym akcie nie ma – po art. 34a–34h tekst przechodzi do art. 40 i dalszych, bez art. 38 ani 39. Odesłanie wskazuje więc jednostki nieistniejące w tekście.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/1997/24\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 31a (Rozdział 4)\", \"art. 31a (Rozdział 4a)\"],\n    \"quotes\": [\n      \"Art. 31a. (uchylony)\",\n      \"Art. 31a. 1. Rzecz ruchoma o wartości historycznej, artystycznej lub naukowej wypożyczana z zagranicy na wystawę czasową organizowaną na terytorium Rzeczypospolitej Polskiej, zwana dalej „rzeczą ruchomą”, może zostać objęta ochroną prawną, jeżeli:\"\n    ],\n    \"why\": \"W jednym akcie występują dwa różne artykuły o tym samym oznaczeniu „art. 31a”: uchylony na końcu rozdziału 4 oraz nowy, w pełni normatywny, w rozdziale 4a. Odesłania do „art. 31a” (np. w art. 31d i art. 31e) stają się przez to niejednoznaczne.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/1997/24\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 6 ust. 1\", \"art. 6 ust. 5\"],\n    \"quotes\": [\n      \"1. Muzeum działa na podstawie statutu nadanego przez podmiot, o którym mowa w art. 5 ust. 1, w uzgodnieniu z ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego, z zastrzeżeniem ust. 5.\",\n      \"5. (uchylony)\"\n    ],\n    \"why\": \"Art. 6 ust. 1 zawiera zastrzeżenie „z zastrzeżeniem ust. 5”, ale ust. 5 został uchylony i nie ma żadnej treści normatywnej. Zastrzeżenie odsyła więc do jednostki oznaczonej jako uchylona.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/1997/152\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 19g ust. 1a\"],\n    \"quotes\": [\n      \"1a. Kursy, o których mowa w ust. 1, mogą być realizowane w formie kursu e-learningowego, jeżeli możliwość takiej formy przewiduje program specjalizacji.\",\n      \"1a. Kursy, o których mowa w ust. 1, mogą być realizowane z wykorzystaniem metod i technik kształcenia na odległość, jeżeli możliwość takiej formy przewiduje program specjalizacji lub została uzyskana zgoda dyrektora CMKP.\"\n    ],\n    \"why\": \"W art. 19g dwa różne przepisy noszą to samo oznaczenie „ust. 1a”, przez co nie można jednoznacznie ustalić, który z nich jest adresatem odesłań do „art. 19g ust. 1a”.\",\n    \"confidence\": 0.75\n  },\n  {\n    \"eli\": \"DU/1997/152\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 19ia ust. 2\"],\n    \"quotes\": [\n      \"2. Zespół kontrolny, w składzie co najmniej 3-osobowym, wykonując czynności kontrolne, za okazaniem upoważnienia, ma prawo:\",\n      \"2. Do kontroli, o której mowa w ust. 1, stosuje się art. 19i ust. 3–9.\"\n    ],\n    \"why\": \"W art. 19ia dwa kolejne przepisy oznaczono jako ust. 2 (kolejny powinien mieć numer 3), a następne jednostki zachowują numerację 3 i 4. Numeracja jest przez to sprzeczna sama ze sobą.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/1997/484\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 42b ust. 4\", \"art. 42d ust. 7\", \"art. 45\"],\n    \"quotes\": [\n      \"art. 43–44b, art. 45 pkt 1, art. 46 pkt 1 i art. 47\",\n      \"Art. 45. Minister właściwy do spraw finansów publicznych prowadzi ewidencję należności i zobowiązań Skarbu Państwa z tytułu udzielonych poręczeń i gwarancji.\"\n    ],\n    \"why\": \"Art. 42b ust. 4 i art. 42d ust. 7 odsyłają do „art. 45 pkt 1”, ale art. 45 nie jest podzielony na punkty – to jednozdaniowy artykuł. Odesłanie wskazuje jednostkę, która w tym tekście nie istnieje.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/1997/152\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 29 ust. 18\", \"art. 29 ust. 17\"],\n    \"quotes\": [\n      \"18. Komisja bioetyczna, która wydała opinię, jest obowiązana przesłać odwołanie wraz z aktami sprawy Odwoławczej Komisji Bioetycznej w terminie 30 dni od dnia, w którym otrzymała odwołanie, jeżeli w tym terminie nie wydała nowej opinii na podstawie ust. 16.\",\n      \"17. Jeżeli komisja bioetyczna, która wydała opinię, uzna, że odwołanie zasługuje w całości na uwzględnienie, może wydać nową opinię, w której uchyli albo zmieni opinię objętą odwołaniem.\"\n    ],\n    \"why\": \"Możliwość wydania nowej opinii reguluje art. 29 ust. 17, a nie ust. 16, który dotyczy terminu wniesienia odwołania. Odesłanie w ust. 18 prowadzi więc do jednostki o innej treści niż ta, o której mowa.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/1997/164\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 2 ust. 1\", \"art. 5 ust. 3\"],\n    \"quotes\": [\n      \"rekompensaty pieniężnej, zwanej dalej „rekompensatą”\",\n      \"emerytury i renty, podwyższone w wyniku doliczenia wartości świadectw rekompensacyjnych do podstawy wymiaru, wypłaca się od dnia wejścia w życie ustawy\"\n    ],\n    \"why\": \"Ustawa definiuje „rekompensatę” (art. 2 ust. 1), a w art. 5 ust. 3 mówi o „świadectwach rekompensacyjnych”, zaś załącznik posługuje się pojęciem „rekompensacyjnych świadectw udziałowych”. To samo uprawnienie jest więc nazywane trzema różnymi pojęciami.\",\n    \"confidence\": 0.4\n  }\n]"
+}

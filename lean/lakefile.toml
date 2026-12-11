@@ -1,0 +1,6 @@
+name = "pl-law"
+version = "0.1.0"
+defaultTargets = ["PlLaw"]
+
+[[lean_lib]]
+name = "PlLaw"

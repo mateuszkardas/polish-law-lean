@@ -1,0 +1,28 @@
+{
+ "bundle": 65,
+ "elis": [
+  "DU/2015/1688",
+  "DU/2015/1712",
+  "DU/2015/1770",
+  "DU/2015/1777",
+  "DU/2015/1824",
+  "DU/2015/1844"
+ ],
+ "chars": 996609,
+ "secs": 721,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 345186,
+  "completion_tokens": 32916,
+  "total_tokens": 378102,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 32372
+  }
+ },
+ "usd": 0.0509766,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2015/1844\",\"type\":\"pojecie\",\"units\":[\"art. 145 ust. 2\"],\"quotes\":[\"Prawo do wytoczenia powództwa o uchylenie uchwały walnego zgromadzenia przysługuje osobom, o których mowa w art. 144 ust. 2.\"],\"why\":\"Art. 145 dotyczy powództwa o stwierdzenie nieważności uchwały, a nie o jej uchylenie. Ust. 2 posługuje się pojęciem powództwa o uchylenie i odsyła do art. 144 ust. 2, przez co nie określa kręgu podmiotów uprawnionych do powództwa o stwierdzenie nieważności.\",\"confidence\":0.82},{\"eli\":\"DU/2015/1844\",\"type\":\"pojecie\",\"units\":[\"art. 115\"],\"quotes\":[\"Do towarzystwa innego niż towarzystwo ubezpieczeń wzajemnych uznane za małe towarzystwo ubezpieczeń wzajemnych stosuje się odpowiednio przepisy art. 82‒99.\"],\"why\":\"Przepis odnosi się do „towarzystwa innego niż towarzystwo ubezpieczeń wzajemnych”, które jednocześnie miałoby być „małym towarzystwem ubezpieczeń wzajemnych”. Jest to wewnętrznie sprzeczne, ponieważ małe towarzystwo ubezpieczeń wzajemnych jest towarzystwem ubezpieczeń wzajemnych (art. 102).\",\"confidence\":0.72},{\"eli\":\"DU/2015/1844\",\"type\":\"odeslanie\",\"units\":[\"art. 270 ust. 1 pkt 1 lit. b\"],\"quotes\":[\"jest w trakcie opracowywania częściowego lub pełnego modelu wewnętrznego zgodnie z art. 257\"],\"why\":\"Art. 257 reguluje jedynie możliwość zobowiązania zakładu przez organ nadzoru do stosowania modelu wewnętrznego, a nie opracowywanie modelu. Tryb opracowania i zatwierdzenia modelu wewnętrznego określa art. 258, więc odesłanie wskazuje jednostkę o innej treści.\",\"confidence\":0.68}]"
+}

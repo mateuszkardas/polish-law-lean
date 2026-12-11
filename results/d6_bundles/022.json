@@ -1,0 +1,37 @@
+{
+ "bundle": 22,
+ "elis": [
+  "DU/1999/728",
+  "DU/1999/762",
+  "DU/1999/804",
+  "DU/1999/884",
+  "DU/1999/931",
+  "DU/1999/932",
+  "DU/1999/999",
+  "DU/1999/1063",
+  "DU/1999/1255",
+  "DU/2000/1",
+  "DU/2000/69",
+  "DU/2000/306",
+  "DU/2000/440",
+  "DU/2000/443",
+  "DU/2000/580"
+ ],
+ "chars": 338716,
+ "secs": 260,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 122060,
+  "completion_tokens": 31872,
+  "total_tokens": 153932,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 31869
+  }
+ },
+ "usd": 0.028142,
+ "estimated": false,
+ "content": "[]"
+}

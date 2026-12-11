@@ -1,0 +1,37 @@
+{
+ "bundle": 26,
+ "elis": [
+  "DU/2001/508",
+  "DU/2001/509",
+  "DU/2001/539",
+  "DU/2001/636",
+  "DU/2001/639",
+  "DU/2001/640",
+  "DU/2001/677",
+  "DU/2001/726",
+  "DU/2001/733",
+  "DU/2001/734",
+  "DU/2001/747",
+  "DU/2001/760",
+  "DU/2001/761",
+  "DU/2001/763",
+  "DU/2001/785"
+ ],
+ "chars": 961924,
+ "secs": 421,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 336245,
+  "completion_tokens": 31493,
+  "total_tokens": 367738,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 30434
+  }
+ },
+ "usd": 0.049371,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2001/747\",\"type\":\"odeslanie\",\"units\":[\"art. 4i ust. 6\"],\"quotes\":[\"przechowuje ocenę ryzyka, o której mowa w ust. 1, i jej aktualizację, o której mowa w ust. 2, przez co najmniej 12 lat od dnia ich dokonania, a w przypadku, o którym mowa w ust. 6, przez okres dłuższy – do dnia dokonania aktualizacji oceny ryzyka\"],\"why\":\"Przepis w art. 4i ust. 6 odsyła do „przypadku, o którym mowa w ust. 6”, czyli do samego siebie; w ust. 6 nie wskazano odrębnego przypadku uzasadniającego dłuższe przechowywanie. Odesłanie jest wewnętrznie niespójne, prawdopodobnie chodziło o ust. 5.\",\"confidence\":0.9},{\"eli\":\"DU/2001/726\",\"type\":\"kolizja\",\"units\":[\"art. 8 ust. 2 pkt 1\",\"art. 8 ust. 2 pkt 2\"],\"quotes\":[\"wszystkich stopni – w przypadku skazania za popełnienie zbrodni lub występku\",\"najwyższego posiadanego stopnia – w przypadku popełnienia występku, za który została wymierzona tylko kara grzywny\"],\"why\":\"Dla tego samego przypadku – skazania za występek z karą wyłącznie grzywny – pkt 1 przewiduje pozbawienie wszystkich stopni Medalu, a pkt 2 tylko najwyższego posiadanego stopnia. Brak reguły kolizyjnej rozstrzygającej ten zbieg.\",\"confidence\":0.85},{\"eli\":\"DU/2001/763\",\"type\":\"odeslanie\",\"units\":[\"art. 47 ust. 3\",\"art. 18 ust. 4\"],\"quotes\":[\"Orzeczenia Krajowej Komisji Dyscyplinarnej, z zastrzeżeniem art. 18 ust. 4 oraz art. 48, są ostateczne.\",\"W przypadku odmowy wpisu do rejestru prywatnych praktyk psychologicznych psychologowi przysługuje prawo odwołania do ministra właściwego do spraw pracy\"],\"why\":\"Art. 47 ust. 3 dotyczy orzeczeń dyscyplinarnych, ale wyłącza ich ostateczność z powołaniem na art. 18 ust. 4, który reguluje odwołanie od odmowy wpisu do rejestru prywatnych praktyk, a nie środek w postępowaniu dyscyplinarnym. Odesłanie nie odpowiada treści przywołanej jednostki.\",\"confidence\":0.8},{\"eli\":\"DU/2001/763\",\"type\":\"pojecie\",\"units\":[\"art. 25 ust. 2\",\"art. 59 ust. 1\",\"art. 32\"],\"quotes\":[\"na wniosek Regionalnego Rzecznika Odpowiedzialności Dyscyplinarnej\",\"Regionalnego Rzecznika Odpowiedzialności Zawodowej\"],\"why\":\"Ustawa posługuje się nazwą „Regionalny Rzecznik Odpowiedzialności Zawodowej”, a art. 25 ust. 2 używa nieokreślonego terminu „Regionalny Rzecznik Odpowiedzialności Dyscyplinarnej”. Ten sam organ jest nazwany dwoma różnymi określeniami.\",\"confidence\":0.75},{\"eli\":\"DU/2001/639\",\"type\":\"pojecie\",\"units\":[\"art. 2 pkt 9\",\"art. 12 ust. 2 pkt 3\"],\"quotes\":[\"opłacie produktowej – rozumie się przez to opłatę obliczaną i wpłacaną w przypadku nieosiągnięcia wymaganego poziomu odzysku i recyklingu\",\"w przypadku nieosiągnięcia odpowiednio wymaganego poziomu: 1) odzysku; 2) recyklingu; 3) zbierania.\"],\"why\":\"Definicja opłaty produktowej ogranicza ją do nieosiągnięcia poziomów odzysku i recyklingu, natomiast art. 12 ust. 2 pkt 3 nakazuje obliczać tę opłatę także za nieosiągnięcie poziomu zbierania. Zakres pojęcia nie odpowiada jego późniejszemu użyciu.\",\"confidence\":0.6}]"
+}

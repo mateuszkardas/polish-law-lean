@@ -1,0 +1,37 @@
+{
+ "bundle": 37,
+ "elis": [
+  "DU/2004/1843",
+  "DU/2004/1844",
+  "DU/2004/1925",
+  "DU/2004/1962",
+  "DU/2004/2414",
+  "DU/2004/2507",
+  "DU/2004/2662",
+  "DU/2004/2702",
+  "DU/2005/67",
+  "DU/2005/114",
+  "DU/2005/141",
+  "DU/2005/202",
+  "DU/2005/448",
+  "DU/2005/551",
+  "DU/2005/565"
+ ],
+ "chars": 643599,
+ "secs": 398,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 224003,
+  "completion_tokens": 56243,
+  "total_tokens": 280246,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 54934
+  }
+ },
+ "usd": 0.050521800000000006,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2005/141\",\n    \"type\": \"odesłanie\",\n    \"units\": [\"art. 13 ust. 8\", \"art. 12 ust. 7 pkt 1\"],\n    \"quotes\": [\"Do ustalania dodatkowych nazw ulic w języku mniejszości zastosowanie mają przepisy ustawy, o której mowa w ust. 7 pkt 1.\"],\n    \"why\": \"Art. 13 ma tylko 12 ustępów – nie istnieje art. 13 ust. 7 pkt 1. Jedynym miejscem, gdzie mowa jest o „ustawie” w ust. 7 pkt 1, jest art. 12 ust. 7 pkt 1 (ustawa o samorządzie gminnym); odesłanie w art. 13 ust. 8 jest więc wewnętrznie nieoznaczone.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2004/2702\",\n    \"type\": \"odesłanie\",\n    \"units\": [\"art. 27\", \"art. 21 ust. 2 pkt 4\", \"art. 12 pkt 4\"],\n    \"quotes\": [\"Odpis prawomocnego orzeczenia o karze określonej w art. 21 ust. 2 pkt 4 organ, który je wydał, przesyła niezwłocznie Ministrowi Sprawiedliwości w celu skreślenia tłumacza przysięgłego z listy.\", \"prawomocnego orzeczenia kary pozbawienia prawa wykonywania zawodu tłumacza przysięgłego\"],\n    \"why\": \"Art. 21 ust. 2 pkt 4 to zawieszenie prawa wykonywania zawodu (na 3 miesiące do roku), a nie pozbawienie go. Art. 12 przewiduje skreślenie z listy tylko w razie pozbawienia prawa wykonywania zawodu (pkt 4), nie zaś zawieszenia, więc konsekwencja z art. 27 jest przyporządkowana oczywiście nie temu przepisowi.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/2005/202\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 14 ust. 2\", \"załącznik\"],\n    \"quotes\": [\"Wprowadzający pojazd jest zwolniony z opłaty za brak sieci, jeżeli nie zapewnił sieci przez okres nie dłuższy niż 21 dni w ciągu roku kalendarzowego.\", \"E z indeksem liczbowym – liczba dni, w których do zapewnienia sieci brakowało kolejnych stacji demontażu lub punktów zbierania pojazdów.\"],\n    \"why\": \"Załącznik nalicza opłatę za każdy dzień braku sieci (B + C×D×dni/365), a art. 14 ust. 2 zwalnia całkowicie z opłaty przy braku sieci do 21 dni. Dla tej samej sytuacji (np. 5 dni braku sieci) przepis zwalnia, a wzór daje kwotę dodatnią – brak reguły kolizyjnej.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/2004/1843\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 4 ust. 1b\", \"art. 4 ust. 2\"],\n    \"quotes\": [\"1b. Jeżeli skarga dotyczy przewlekłości postępowania przed sądem okręgowym i sądem apelacyjnym – właściwy do jej rozpoznania w całości jest sąd apelacyjny.\", \"2. Jeżeli skarga dotyczy przewlekłości postępowania przed sądem apelacyjnym lub Sądem Najwyższym – właściwy do jej rozpoznania jest Sąd Najwyższy.\"],\n    \"why\": \"Ta sama przewlekłość przed sądem apelacyjnym prowadzi do różnego organu: przy połączeniu z postępowaniem przed sądem okręgowym rozpoznaje sąd apelacyjny (ust. 1b), a samodzielnie – Sąd Najwyższy (ust. 2). Ust. 1b nie zawiera wyraźnego wyjątku od ust. 2 ani reguły pierwszeństwa.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/2005/551\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 18 ust. 2\", \"art. 18 ust. 6\"],\n    \"quotes\": [\"Spółka, nabywając akcje własne, wypłaca cenę wykupu akcjonariuszom w terminie trzech tygodni od dnia jej ogłoszenia przez zarząd spółki.\", \"W terminie 14 dni od upływu terminu określonego w ust. 4, spółka wypłaca cenę wykupu akcjonariuszom, o których mowa w art. 17 ust. 2\"],\n    \"why\": \"Dla tej samej wypłaty ceny wykupu akcjonariuszom żądającym wykupu ust. 2 wskazuje trzy tygodnie od ogłoszenia ceny, a ust. 6 – 14 dni po upływie terminu wpłat z ust. 4, czyli pięć tygodni. Brak wyraźnego wyjątku czy rozgraniczenia obu przypadków.\",\n    \"confidence\": 0.3\n  }\n]"
+}

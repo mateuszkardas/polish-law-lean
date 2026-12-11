@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1992/86",
+ "effort": "high",
+ "chars": 844110,
+ "secs": 1035,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 300156,
+  "completion_tokens": 71897,
+  "total_tokens": 372053,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 70441
+  }
+ },
+ "usd": 0.06596410000000001,
+ "reasoning_chars": 258134,
+ "content": "[{\"type\": \"odeslanie\", \"units\": [\"art. 1a ust. 2 pkt 3 lit. a\", \"art. 1a ust. 2 pkt 1 lit. c\"], \"quotes\": [\"spełniają warunki wymienione w pkt 1 lit. a–c3)\", \"c) (uchylona)\"], \"why\": \"Przepis nakazuje spełniać warunki z pkt 1 lit. a–c, ale lit. c jest w tym samym tekście uchylona, więc odesłanie obejmuje jednostkę, która nie istnieje normatywnie.\", \"confidence\": 0.95}, {\"type\": \"odeslanie\", \"units\": [\"art. 38n ust. 1\", \"art. 38na\", \"art. 1a ust. 2 pkt 4\"], \"quotes\": [\"Warunek określony w art. 1a ust. 2 pkt 1 lit. d lub pkt 4 uważa się za spełniony\", \"Warunek określony w art. 1a ust. 2 pkt 4 uważa się za spełniony\", \"4) (uchylony)\"], \"why\": \"Dwa przepisy odsyłają do art. 1a ust. 2 pkt 4, który w tym tekście jest oznaczony jako uchylony; nie ma do czego stosować wskazanych warunków.\", \"confidence\": 0.9}, {\"type\": \"odeslanie\", \"units\": [\"art. 42\", \"art. 30\", \"art. 33\"], \"quotes\": [\"z wyjątkiem art. 30 i 33, które wchodzą w życie z dniem ogłoszenia\", \"Art. 29–36. (pominięte)\"], \"why\": \"Przepis końcowy wskazuje art. 30 i 33, które w tym tekście są oznaczone jako pominięte, więc odesłanie prowadzi do jednostek nieobecnych w tekście.\", \"confidence\": 0.7}, {\"type\": \"liczby\", \"units\": [\"art. 18d ust. 3d\", \"art. 18d ust. 3e\", \"art. 18d ust. 7\"], \"quotes\": [\"100 % kosztów wskazanych w ust. 2 pkt 2–5, ust. 2a i 3\", \"200 % kosztów, o których mowa w ust. 2–3a\", \"100 % kosztów, o których mowa w ust. 2 pkt 5\"], \"why\": \"Dla tych samych kosztów kwalifikowanych i tej samej grupy podatników (CBR, w tym MSP) ust. 3d/3e przewidują 100 %, a ust. 7 pkt 1/2 – 200 %; brak reguły kolizyjnej.\", \"confidence\": 0.6}, {\"type\": \"odeslanie\", \"units\": [\"art. 16p ust. 2\", \"art. 12 ust. 4 pkt 4a\"], \"quotes\": [\"Przepisów art. 12 ust. 4 pkt 2, 3c, 3e–4a, 6a, 11, 12 i 21 nie stosuje się\", \"4a) (uchylony)\"], \"why\": \"Zakres „3e–4a” obejmuje art. 12 ust. 4 pkt 4a, który jest uchylony, więc odesłanie obejmuje jednostkę nieistniejącą.\", \"confidence\": 0.55}, {\"type\": \"liczby\", \"units\": [\"art. 16 ust. 1 pkt 49a\", \"art. 16 ust. 5e\", \"art. 16 ust. 1 pkt 4\"], \"quotes\": [\"w jakiej kwota, o której mowa w pkt 4 odpowiednio lit. b lub c, pozostaje do wartości samochodu osobowego\", \"kwota limitu, o którym mowa w ust. 1 pkt 49a, wynosi 225 000 zł\"], \"why\": \"Dla samochodu elektrycznego/wodorowego limit z pkt 4 to 225 000 zł (lit. a), ale pkt 49a każe liczyć proporcję od lit. b lub c (150 000/100 000 zł), a ust. 5e jednocześnie nakazuje stosować do pkt 49a kwotę 225 000 zł.\", \"confidence\": 0.45}, {\"type\": \"odeslanie\", \"units\": [\"art. 26 ust. 7\", \"art. 26 ust. 1af\"], \"quotes\": [\"Wypłata, o której mowa w ust. 1, 1af, 1c, 1d, 1m, 2c i 2e\", \"Oświadczenie, o którym mowa w ust. 1ae, składa się jednokrotnie\"], \"why\": \"Ust. 7 definiuje „wypłatę” przez odesłanie do ust. 1af, który reguluje składanie oświadczenia w sprawie obligacji, a nie dokonywanie wypłaty należności.\", \"confidence\": 0.4}, {\"type\": \"liczby\", \"units\": [\"art. 4a pkt 10\", \"art. 19 ust. 1 pkt 2 lit. a\", \"art. 25 ust. 1g\"], \"quotes\": [\"na pierwszy dzień roboczy października poprzedniego roku podatkowego, w zaokrągleniu do 1000 zł\", \"na pierwszy dzień roboczy roku podatkowego, w zaokrągleniu do 1000 zł\"], \"why\": \"Ten sam próg 2 000 000 euro jest przeliczany według kursu euro z różnych dni (październik roku poprzedniego albo początek roku podatkowego), co daje różne kwoty progowe w tym samym roku; dodatkowo art. 4a pkt 10 liczy przychód ze sprzedaży z VAT, a art. 19 ust. 1 pkt 2 – przychody ogółem.\", \"confidence\": 0.4}]"
+}

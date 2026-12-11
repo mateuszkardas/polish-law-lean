@@ -1,0 +1,37 @@
+{
+ "bundle": 87,
+ "elis": [
+  "DU/2021/2430",
+  "DU/2021/2448",
+  "DU/2021/2490",
+  "DU/2022/1",
+  "DU/2022/24",
+  "DU/2022/202",
+  "DU/2022/350",
+  "DU/2022/501",
+  "DU/2022/583",
+  "DU/2022/684",
+  "DU/2022/835",
+  "DU/2022/847",
+  "DU/2022/857",
+  "DU/2022/974",
+  "DU/2022/1079"
+ ],
+ "chars": 941190,
+ "secs": 886,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 339866,
+  "completion_tokens": 47444,
+  "total_tokens": 387310,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 45219
+  }
+ },
+ "usd": 0.0577086,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2022/583\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 50c ust. 10\", \"art. 50c ust. 11\", \"art. 50 ust. 6a\"],\n    \"quotes\": [\n      \"na których jednostka samorządu terytorialnego otrzymała w 2025 r. wsparcie, o którym mowa w art. 50 ust. 6a\",\n      \"6a. (uchylony)\"\n    ],\n    \"why\": \"Formuła w art. 50c ust. 10 i 11 wyłącza z symbolu Lut−1 dzieci i uczniów, na których jednostka samorządu terytorialnego otrzymała wsparcie z art. 50 ust. 6a, a art. 50 ust. 6a jest w tym tekście oznaczony jako uchylony (przypis 5). Odesłanie nie wskazuje więc żadnej obowiązującej normy i nie da się ustalić, o jakie wsparcie chodzi.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/2022/202\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 20 ust. 1\", \"art. 20 ust. 2\"],\n    \"quotes\": [\n      \"Maksymalny łączny limit wydatków Funduszu Wypłaty Różnicy Ceny będący skutkiem finansowym niniejszej ustawy wynosi 10 000 000 000 zł.\",\n      \"w 2023 r. – 2 000 000 000 zł\",\n      \"w 2024 r. – 1 000 000 000 zł\"\n    ],\n    \"why\": \"Ust. 1 określa maksymalny łączny limit na 10 000 000 000 zł, a rozbicie roczne w ust. 2 sumuje się do 13 000 000 000 zł (10 mld + 2 mld + 1 mld). Jedna z kwot jest błędna albo ust. 1 nie jest faktycznym limitem łącznym.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2021/2448\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 9 pkt 11\", \"art. 8 ust. 1\", \"załącznik nr 5\"],\n    \"quotes\": [\n      \"poprawa infrastruktury Akademii Wymiaru Sprawiedliwości\",\n      \"Rektora-Komendanta Akademii Wymiaru Sprawiedliwości\",\n      \"Poprawa infrastruktury Szkoły Wyższej Wymiaru Sprawiedliwości\"\n    ],\n    \"why\": \"Ten sam podmiot, którego dotyczy przedsięwzięcie nr 11 i dotacja celowa, jest nazwany w art. 8 ust. 1 i art. 9 pkt 11 „Akademią Wymiaru Sprawiedliwości”, a w załączniku nr 5 „Szkołą Wyższą Wymiaru Sprawiedliwości”. Powstaje niejasność, kto realizuje przedsięwzięcie i komu ma być przekazana dotacja.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2022/583\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 55a\", \"art. 1 ust. 1\"],\n    \"quotes\": [\n      \"na rzecz osób, o których mowa w art. 1 ust. 1\",\n      \"Art. 1. (uchylony)\"\n    ],\n    \"why\": \"Art. 55a odsyła do osób, o których mowa w art. 1 ust. 1, a art. 1 jest w tym tekście uchylony. Przepis nie pozwala więc ustalić, do jakiej grupy osób odnosi się wyłączenie stosowania art. 44w ust. 2 ustawy o systemie oświaty.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2021/2448\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 10 ust. 1 pkt 4\", \"art. 31 ust. 2 pkt 4\"],\n    \"quotes\": [\n      \"w 2025 r. – 423 615 tys. zł\",\n      \"w 2025 r. – 503 308 tys. zł\"\n    ],\n    \"why\": \"Dla 2025 r. wydatki Programu modernizacji SW określono na 423 615 tys. zł, a maksymalny limit wydatków na ten sam Program w art. 31 ust. 2 na 503 308 tys. zł. Dla lat 2022–2024 oba przepisy podają identyczne kwoty, co wskazuje na omyłkę w jednej z kwot 2025 r.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2022/835\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 1 pkt 2\", \"art. 6 ust. 1 pkt 2\"],\n    \"quotes\": [\n      \"z wyłączeniem art. 8, art. 12 i art. 16\",\n      \"na podstawie art. 7 ust. 1 lub art. 8 rozporządzenia 269/2014\"\n    ],\n    \"why\": \"Art. 1 pkt 2 wyłącza stosowanie art. 8 rozporządzenia 269/2014, a art. 6 ust. 1 pkt 2 nakłada karę pieniężną za niedopełnienie obowiązku informacyjnego wymaganego m.in. na podstawie art. 8 tego rozporządzenia. Kara dotyczy więc obowiązku, którego ustawa nie stosuje, bez reguły kolizyjnej.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2022/1079\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 146 pkt 4\", \"art. 84\"],\n    \"quotes\": [\n      \"art. 84, który wchodzi w życie z dniem 1 lipca 2022 r.\",\n      \"Art. 84. (uchylony)\"\n    ],\n    \"why\": \"Przepis końcowy określa odrębny dzień wejścia w życie art. 84, który jest w tym tekście oznaczony jako uchylony. Odesłanie nie ma przedmiotu, a termin wejścia w życie jest martwy.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2022/583\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 42h\", \"art. 42c\", \"art. 42f ust. 1\"],\n    \"quotes\": [\n      \"W przypadku złożenia wniosku o wydanie karty pobytu w trybie, o którym mowa w art. 42c\",\n      \"obywatel Ukrainy składa wniosek o wydanie karty pobytu wyłącznie w postaci elektronicznej\"\n    ],\n    \"why\": \"Art. 42h odsyła do „trybu” z art. 42c, tymczasem art. 42c zawiera wyłącznie przesłanki wydania karty pobytu, a tryb składania wniosku (wyłącznie usługa online) określa art. 42f ust. 1. Odesłanie wskazuje jednostkę o innej treści niż ta, o której mowa.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/2021/2490\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 17 ust. 5\", \"art. 18 ust. 2\"],\n    \"quotes\": [\n      \"Świadczenie ratownicze organ przyznający przyznaje od miesiąca złożenia wniosku.\",\n      \"począwszy od miesiąca, w którym przyznano świadczenie ratownicze\"\n    ],\n    \"why\": \"Jedno świadczenie ma dwa różne punkty początkowe: art. 17 ust. 5 wiąże je z miesiącem złożenia wniosku, a art. 18 ust. 2 z miesiącem wydania decyzji. Przy dłuższym postępowaniu (art. 17 ust. 8 przewiduje 60 dni) powstaje różnica bez reguły rozstrzygającej.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/2022/857\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 5 ust. 4\", \"art. 5 ust. 5\"],\n    \"quotes\": [\n      \"przywraca w terminie 7 dni oznaczenia poprzedniej nazwy\",\n      \"W przypadku nieprzywrócenia oznaczeń poprzedniej nazwy w terminie 14 dni od dnia doręczenia rozstrzygnięcia nadzorczego\"\n    ],\n    \"why\": \"Przywrócenie poprzedniej nazwy ma nastąpić w terminie 7 dni, ale interwencja wojewody jest uzależniona od bezskutecznego upływu 14 dni. Ten sam obowiązek jest więc powiązany z dwoma różnymi terminami (powtórzone także w art. 10 ust. 5 i 6).\",\n    \"confidence\": 0.3\n  }\n]"
+}

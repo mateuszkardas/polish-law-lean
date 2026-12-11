@@ -1,0 +1,36 @@
+{
+ "bundle": 28,
+ "elis": [
+  "DU/2001/1353",
+  "DU/2001/1371",
+  "DU/2001/1382",
+  "DU/2001/1402",
+  "DU/2001/1451",
+  "DU/2001/1546",
+  "DU/2001/1785",
+  "DU/2002/110",
+  "DU/2002/361",
+  "DU/2002/365",
+  "DU/2002/553",
+  "DU/2002/556",
+  "DU/2002/558",
+  "DU/2002/596"
+ ],
+ "chars": 871097,
+ "secs": 393,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 314976,
+  "completion_tokens": 44740,
+  "total_tokens": 359716,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 43541
+  }
+ },
+ "usd": 0.05386760000000001,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2001/1371\",\"type\":\"odeslanie\",\"units\":[\"art. 18 ust. 1 pkt 1 lit. c\",\"art. 18 ust. 1 pkt 1 lit. d\",\"art. 4 pkt 7a\"],\"quotes\":[\"na mocy porozumienia, o którym mowa w art. 4 pkt 7a\",\"w granicach określonych w art. 4 pkt 7a lit. a albo lit. b\",\"7a) (uchylony)\"],\"why\":\"Art. 18 ust. 1 pkt 1 lit. c i d odsyłają do art. 4 pkt 7a, który w tym samym tekście jest oznaczony jako uchylony. Odesłanie nie wskazuje więc istniejącej jednostki normatywnej.\",\"confidence\":0.95},{\"eli\":\"DU/2001/1353\",\"type\":\"odeslanie\",\"units\":[\"art. 17c\",\"art. 17a ust. 9\",\"art. 17a ust. 10\",\"art. 17b ust. 9\",\"art. 17b ust. 10\"],\"quotes\":[\"a także wzory protokołów, o których mowa w art. 17a ust. 9 i art. 17b ust. 9\",\"Po zakończeniu kontroli osobistej żołnierz Żandarmerii Wojskowej poucza osobę kontrolowaną\",\"Z kontroli osobistej sporządza się protokół\"],\"why\":\"Art. 17c nakazuje określić wzory protokołów z art. 17a ust. 9 i art. 17b ust. 9, ale oba ust. 9 dotyczą pouczenia, a nie protokołu. Protokół regulują odpowiednio art. 17a ust. 10 i art. 17b ust. 10.\",\"confidence\":0.92},{\"eli\":\"DU/2001/1371\",\"type\":\"kolizja\",\"units\":[\"art. 51 ust. 6 pkt 1 lit. a\",\"art. 51 ust. 6 pkt 2\"],\"quotes\":[\"określonych w art. 50 pkt 2, 3 i 4\",\"w pozostałych sprawach oraz w sprawach określonych w art. 50 pkt 4\"],\"why\":\"Ten sam zakres spraw z art. 50 pkt 4 jest przypisany jednocześnie Głównemu Inspektorowi Transportu Drogowego i wojewódzkiemu inspektorowi transportu drogowego. Przepis nie zawiera reguły kolizyjnej.\",\"confidence\":0.9},{\"eli\":\"DU/2001/1371\",\"type\":\"odeslanie\",\"units\":[\"art. 87 ust. 2\",\"art. 33 ust. 10\",\"art. 33 ust. 1\"],\"quotes\":[\"wypis zaświadczenia, o którym mowa w art. 33 ust. 10\",\"wzór zaświadczenia, o którym mowa w ust. 1, oraz wypisu z tego zaświadczenia\"],\"why\":\"Art. 87 ust. 2 wymaga okazania wypisu zaświadczenia z art. 33 ust. 10, ale art. 33 ust. 10 dotyczy rozporządzenia o wzorze zaświadczenia. Samo zaświadczenie reguluje art. 33 ust. 1.\",\"confidence\":0.9},{\"eli\":\"DU/2001/1353\",\"type\":\"odeslanie\",\"units\":[\"art. 26a ust. 3 pkt 3\",\"art. 23\",\"art. 42\"],\"quotes\":[\"w przypadkach i na zasadach określonych w art. 23 i w ustawie z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej\",\"mają obowiązek respektowania godności ludzkiej, przestrzegania i ochrony praw człowieka\"],\"why\":\"Art. 26a ust. 3 pkt 3 odsyła w sprawie użycia środków przymusu bezpośredniego i broni palnej do art. 23, który reguluje godność i prawa człowieka, a nie użycie tych środków. Odpowiednim przepisem wewnętrznym jest art. 42.\",\"confidence\":0.88},{\"eli\":\"DU/2001/1371\",\"type\":\"liczby\",\"units\":[\"art. 16b ust. 2\",\"art. 95a ust. 2\"],\"quotes\":[\"zwrócić, w terminie nie dłuższym niż 7 dni, certyfikat kompetencji zawodowych organowi, o którym mowa w ust. 1\",\"w terminie 14 dni od dnia, w którym decyzja ta stała się ostateczna – podlega karze pieniężnej w wysokości 500 zł\"],\"why\":\"Oba przepisy dotyczą zwrotu tego samego certyfikatu kompetencji zawodowych po stwierdzeniu niezdolności zarządzającego transportem, ale wskazują różne terminy: 7 dni i 14 dni. Nie ma wyraźnego wyjątku ani reguły pierwszeństwa.\",\"confidence\":0.8}]"
+}

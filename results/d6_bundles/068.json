@@ -1,0 +1,31 @@
+{
+ "bundle": 68,
+ "elis": [
+  "DU/2016/929",
+  "DU/2016/961",
+  "DU/2016/996",
+  "DU/2016/1155",
+  "DU/2016/1202",
+  "DU/2016/1206",
+  "DU/2016/1340",
+  "DU/2016/1444",
+  "DU/2016/1454"
+ ],
+ "chars": 923971,
+ "secs": 598,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 323772,
+  "completion_tokens": 57532,
+  "total_tokens": 381304,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 56837
+  }
+ },
+ "usd": 0.061143199999999995,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2016/1202\",\"type\":\"kolizja\",\"units\":[\"art. 4 ust. 2 pkt 3\",\"art. 4 ust. 2 pkt 4\"],\"quotes\":[\"od trzykrotności do pięciokrotności podstawy wymiaru – dla spółki, która w co najmniej jednym z dwóch ostatnich lat obrotowych spełniła przynajmniej dwie poniższe przesłanki:\",\"od czterokrotności do ośmiokrotności podstawy wymiaru – dla spółki, która w co najmniej jednym z dwóch ostatnich lat obrotowych spełniła przynajmniej dwie poniższe przesłanki:\",\"zatrudniała średniorocznie co najmniej 51 pracowników\",\"zatrudniała średniorocznie co najmniej 251 pracowników\",\"osiągnęła roczny obrót netto ze sprzedaży towarów, wyrobów i usług oraz operacji finansowych wyższy niż równowartość w złotych 10 milionów euro\",\"osiągnęła roczny obrót netto ze sprzedaży towarów, wyrobów i usług oraz operacji finansowych wyższy niż równowartość w złotych 50 milionów euro\"],\"why\":\"Spółka zatrudniająca 300 osób i osiągająca 60 mln euro obrotu spełnia po dwie przesłanki zarówno z pkt 3 (≥51 pracowników, >10 mln euro), jak i z pkt 4 (≥251 pracowników, >50 mln euro), więc są do niej przypisane dwa różne przedziały części stałej; ustawa nie zawiera reguły wyboru jednego z nich.\",\"confidence\":0.8},{\"eli\":\"DU/2016/996\",\"type\":\"odeslanie\",\"units\":[\"art. 222 ust. 8\",\"art. 222 ust. 1\",\"art. 222 ust. 4\"],\"quotes\":[\"Zobowiązania, o których mowa w ust. 4, nie obejmują:\",\"W przypadku emisji instrumentu finansowego lub zaciągnięcia zobowiązania, dla których prawem właściwym jest prawo państwa trzeciego\",\"nie może wykonać obowiązku określonego w ust. 1, niezwłocznie powiadamia o tym Fundusz\"],\"why\":\"Ust. 8 wyłącza z „zobowiązań, o których mowa w ust. 4” instrumenty AT1, Tier II, obligacje i należności upadłościowe, ale ust. 4 nie tworzy katalogu zobowiązań – reguluje powiadomienie Funduszu o niemożności wykonania obowiązku z ust. 1. Wyłączenia te odpowiadają zakresowi obowiązku z ust. 1, więc odesłanie do ust. 4 wskazuje jednostkę o innej treści.\",\"confidence\":0.6}]"
+}

@@ -1,0 +1,37 @@
+{
+ "bundle": 12,
+ "elis": [
+  "DU/1994/36",
+  "DU/1994/83",
+  "DU/1994/163",
+  "DU/1994/214",
+  "DU/1994/225",
+  "DU/1994/323",
+  "DU/1994/324",
+  "DU/1994/363",
+  "DU/1994/386",
+  "DU/1994/388",
+  "DU/1994/395",
+  "DU/1994/396",
+  "DU/1994/398",
+  "DU/1994/414",
+  "DU/1994/473"
+ ],
+ "chars": 922329,
+ "secs": 572,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 326727,
+  "completion_tokens": 58307,
+  "total_tokens": 385034,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 56061
+  }
+ },
+ "usd": 0.0618262,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1994/214\",\"type\":\"odeslanie\",\"units\":[\"art. 18h ust. 3\"],\"quotes\":[\"W przypadku osoby, która pełniła służbę w organach bezpieczeństwa państwa, ... przepis art. 15b ust. 1 pkt 1 stosuje się.\",\"Art. 15b. (uchylony)\"],\"why\":\"Art. 18h ust. 3 odsyła do art. 15b ust. 1 pkt 1, podczas gdy art. 15b został w całości uchylony – wskazana jednostka nie istnieje w tekście. Odesłanie jest więc wewnętrznie bezprzedmiotowe (w tym akcie nie ma normy, do której miałoby prowadzić).\",\"confidence\":0.85},\n{\"eli\":\"DU/1994/36\",\"type\":\"odeslanie\",\"units\":[\"art. 31 ust. 5\"],\"quotes\":[\"Odwołanie do sądu przysługuje również w przypadku niewydania przez organ emerytalny decyzji w terminie określonym w ust. 3\",\"Postępowanie w sprawie ustalenia prawa do zaopatrzenia emerytalnego wszczyna się na wniosek zainteresowanego.\",\"Postępowanie, o którym mowa w ust. 3, powinno być zakończone nie później niż w terminie 60 dni od dnia zgłoszenia wniosku.\"],\"why\":\"Termin 60 dni na zakończenie postępowania jest uregulowany w art. 31 ust. 3a, a nie w ust. 3, który dotyczy wyłącznie wszczęcia postępowania na wniosek. Odesłanie w ust. 5 wskazuje więc niewłaściwą jednostkę (w analogicznym art. 32 ust. 5 ustawy DU/1994/214 odsyła się do ust. 3a).\",\"confidence\":0.8},\n{\"eli\":\"DU/1994/363\",\"type\":\"odeslanie\",\"units\":[\"art. 15 ust. 3\"],\"quotes\":[\"Warunki zwolnienia oraz ulgi, o których mowa w ust. 1 i 2, określa się w umowie\",\"2. (uchylony)\"],\"why\":\"Art. 15 ust. 3 nakazuje określić w umowie warunki zwolnień i ulg, o których mowa w ust. 1 i 2, lecz ust. 2 tego artykułu jest uchylony. Odesłanie obejmuje jednostkę, która w tym tekście nie zawiera już żadnej normy.\",\"confidence\":0.75},\n{\"eli\":\"DU/1994/398\",\"type\":\"odeslanie\",\"units\":[\"art. 11 ust. 2\"],\"quotes\":[\"W razie wątpliwości, czy powstała szkoda jest następstwem ryzyka określonego w art. 2–4, ciężar udowodnienia tego faktu spoczywa na ubezpieczającym.\",\"Art. 4. (uchylony)\"],\"why\":\"Przepis rozkładający ciężar dowodu odsyła do ryzyka określonego w art. 2–4, ale art. 4 jest w całości uchylony. Zakres odesłania obejmuje zatem jednostkę, której w aktualnym tekście nie ma.\",\"confidence\":0.7},\n{\"eli\":\"DU/1994/363\",\"type\":\"odeslanie\",\"units\":[\"art. 4\"],\"quotes\":[\"Przy gospodarowaniu nieruchomościami uwzględnia się, w pierwszej kolejności, potrzeby państwowych jednostek organizacyjnych nieposiadających osobowości prawnej oraz osób uprawnionych, o których mowa w art. 16 ust. 1.\",\"Art. 16. (uchylony)\"],\"why\":\"Art. 4 nakazuje uwzględniać osoby uprawnione „o których mowa w art. 16 ust. 1”, lecz art. 16 został uchylony, a więc nie definiuje już żadnych osób uprawnionych. Odesłanie prowadzi do nieistniejącej normy.\",\"confidence\":0.65},\n{\"eli\":\"DU/1994/363\",\"type\":\"odeslanie\",\"units\":[\"art. 23\"],\"quotes\":[\"Do nieruchomości przekazanych jednostce samorządu terytorialnego na własność stosuje się odpowiednio przepisy niniejszej ustawy, z wyjątkiem art. 16.\",\"Art. 16. (uchylony)\"],\"why\":\"Przepis wyłącza stosowanie art. 16, który jest uchylony, a więc wyłączenie nie ma przedmiotu. To wewnętrzna niespójność tekstu tego aktu, widoczna bez potrzeby sięgania do innych ustaw.\",\"confidence\":0.6},\n{\"eli\":\"DU/1994/414\",\"type\":\"kolizja\",\"units\":[\"art. 29 ust. 1 pkt 14 lit. c\",\"art. 29 ust. 2 pkt 2\"],\"quotes\":[\"wolno stojących: ... wiat – o powierzchni zabudowy do 35 m2, przy czym łączna liczba tych obiektów na działce nie może przekraczać dwóch na każde 500 m2 powierzchni działki\",\"wiat o powierzchni zabudowy do 50 m2, sytuowanych na działce, na której znajduje się budynek mieszkalny ... Nie wymaga decyzji o pozwoleniu na budowę oraz zgłoszenia, o którym mowa w art. 30, budowa:\"],\"why\":\"Wiata o powierzchni np. 30 m2 na działce z budynkiem mieszkalnym spełnia jednocześnie art. 29 ust. 1 pkt 14 lit. c (budowa wymaga zgłoszenia) i art. 29 ust. 2 pkt 2 (budowa nie wymaga ani pozwolenia, ani zgłoszenia). Ustawa nie zawiera reguły kolizyjnej rozstrzygającej, który skutek przeważa.\",\"confidence\":0.5},\n{\"eli\":\"DU/1994/163\",\"type\":\"odeslanie\",\"units\":[\"art. 5 ust. 8a\",\"art. 6 ust. 2\"],\"quotes\":[\"Odpisy i zwiększenia, o których mowa w art. 5, 13 i 14, u pracodawcy tworzą jeden Fundusz.\",\"Równowartość dokonanych odpisów i zwiększeń naliczonych zgodnie z art. 5, 13 i 14 na dany rok kalendarzowy\",\"Art. 13. (pominięty)\",\"Art. 14. (pominięty)\"],\"why\":\"Przepisy o tworzeniu i przekazywaniu środków Funduszu odsyłają do art. 13 i 14, które w tym tekście są oznaczone jako „(pominięty)” i nie zawierają norm widocznych w akcie. Odesłanie nie pozwala zatem ustalić, jakie odpisy i zwiększenia ma na myśli art. 5 ust. 8a i art. 6 ust. 2.\",\"confidence\":0.4},\n{\"eli\":\"DU/1994/414\",\"type\":\"kolizja\",\"units\":[\"art. 29 ust. 1 pkt 32\",\"art. 29 ust. 2 pkt 33\"],\"quotes\":[\"jednokondygnacyjnych budynków gospodarczych i wiat o prostej konstrukcji, związanych z produkcją rolną, o powierzchni zabudowy do 300 m2, przy rozpiętości konstrukcji nie większej niż 7 m\",\"jednokondygnacyjnych budynków gospodarczych i wiat o prostej konstrukcji, związanych z produkcją rolną, o powierzchni zabudowy do 150 m2, przy rozpiętości konstrukcji nie większej niż 6 m\"],\"why\":\"Budynek gospodarczy rolny o powierzchni np. 100 m2 i rozpiętości 5 m mieści się jednocześnie w art. 29 ust. 1 pkt 32 (wymaga zgłoszenia) i w art. 29 ust. 2 pkt 33 (nie wymaga pozwolenia ani zgłoszenia). Brak przepisu rozstrzygającego tę sprzeczność.\",\"confidence\":0.4},\n{\"eli\":\"DU/1994/163\",\"type\":\"liczby\",\"units\":[\"art. 3 ust. 3\",\"art. 3 ust. 3b\"],\"quotes\":[\"Pracodawcy zatrudniający według stanu na dzień 1 stycznia danego roku mniej niż 50 pracowników w przeliczeniu na pełne etaty mogą tworzyć Fundusz\",\"U pracodawców, o których mowa w ust. 3, zatrudniających co najmniej 50 pracowników, objętych układem zbiorowym pracy, postanowienia w sprawie nietworzenia Funduszu i niewypłacania świadczenia urlopowego zawiera się w układzie zbiorowym pracy.\"],\"why\":\"Art. 3 ust. 3b odnosi się do pracodawców z ust. 3, których ust. 3 definiuje jako zatrudniających mniej niż 50 pracowników, i jednocześnie wymaga „co najmniej 50 pracowników” – próg jest pozornie wewnętrznie sprzeczny (choć można bronić wykładni, że ust. 3 liczy etaty, a ust. 3b osoby).\",\"confidence\":0.35}]"
+}

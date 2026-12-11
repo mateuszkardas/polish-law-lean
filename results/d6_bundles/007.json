@@ -1,0 +1,37 @@
+{
+ "bundle": 7,
+ "elis": [
+  "DU/1989/390",
+  "DU/1989/406",
+  "DU/1989/440",
+  "DU/1990/89",
+  "DU/1990/95",
+  "DU/1990/159",
+  "DU/1990/160",
+  "DU/1990/191",
+  "DU/1990/198",
+  "DU/1990/252",
+  "DU/1990/255",
+  "DU/1990/256",
+  "DU/1990/306",
+  "DU/1990/310",
+  "DU/1990/461"
+ ],
+ "chars": 436802,
+ "secs": 404,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 173006,
+  "completion_tokens": 44493,
+  "total_tokens": 217499,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 43576
+  }
+ },
+ "usd": 0.03954710000000001,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/1990/461\", \"type\": \"odeslanie\", \"units\": [\"art. 16b ust. 12 pkt 2\", \"art. 16b ust. 6 pkt 2 lit. a\", \"art. 16b ust. 11 pkt 3\"], \"quotes\": [\"dokumenty potwierdzające pozostawanie ubezpieczonych, o których mowa w ust. 6 pkt 1, w ubezpieczeniach emerytalnym i rentowych w ostatnim dniu miesiąca kalendarzowego\", \"a) każdego ubezpieczonego zgłoszonego do ubezpieczeń emerytalnego i rentowych i pozostającego w tych ubezpieczeniach w ostatnim dniu miesiąca kalendarzowego\", \"informacje o ubezpieczonych, o których mowa w ust. 6 pkt 2 lit. a\"], \"why\": \"Ust. 6 pkt 1 określa wyłącznie wysokość rekompensaty (65% średniego przychodu) i nie mówi nic o ubezpieczonych; osoby ubezpieczone reguluje ust. 6 pkt 2 lit. a. W tym samym artykule ust. 11 pkt 3 i ust. 12 pkt 4 odsyłają w tej materii do ust. 6 pkt 2 lit. a, co wskazuje, że odesłanie w ust. 12 pkt 2 do „ust. 6 pkt 1” jest wewnętrznie niespójne.\", \"confidence\": 0.6}, {\"eli\": \"DU/1990/95\", \"type\": \"odeslanie\", \"units\": [\"art. 5c ust. 2d\", \"art. 5c ust. 2a\", \"art. 5c ust. 2\"], \"quotes\": [\"2d. W przypadku odrzucenia wniosku złożonego przez podmiot, o którym mowa w ust. 2, kolejny wniosek może być złożony przez ten sam podmiot\", \"2a. Rada gminy tworzy gminną radę seniorów na wniosek:\", \"2. Rada gminy, z własnej inicjatywy lub na wniosek zainteresowanych środowisk, może utworzyć gminną radę seniorów.\"], \"why\": \"Ust. 2 nie wskazuje żadnego „podmiotu” składającego wniosek – podmiotami uprawnionymi do złożenia wniosku są mieszkańcy określeni w ust. 2a (por. analogiczny art. 5b ust. 4, który odsyła do „ust. 2 pkt 2”, gdzie owe podmioty są wymienione). Odesłanie z ust. 2d do ust. 2 odnosi się zatem do jednostki o innej treści niż ta, o której mowa w odesłaniu.\", \"confidence\": 0.5}, {\"eli\": \"DU/1990/95\", \"type\": \"liczby\", \"units\": [\"art. 24b ust. 2\", \"art. 24b ust. 3\"], \"quotes\": [\"otrzymuje urlop bezpłatny na okres sprawowania mandatu oraz 3 miesięcy po jego wygaśnięciu\", \"przedłuża się do 3 miesięcy po zakończeniu tego urlopu\"], \"why\": \"Urlop bezpłatny obejmuje już 3 miesiące po wygaśnięciu mandatu (ust. 2), więc przedłużenie umowy terminowej „do 3 miesięcy po zakończeniu tego urlopu” (ust. 3) daje radnemu zatrudnionemu na czas określony ochronę sięgającą 6 miesięcy po mandacie, przy 3 miesiącach dla pozostałych radnych w tej samej sytuacji.\", \"confidence\": 0.4}]"
+}

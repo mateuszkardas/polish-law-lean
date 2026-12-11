@@ -1,0 +1,34 @@
+{
+ "bundle": 91,
+ "elis": [
+  "DU/2023/326",
+  "DU/2023/332",
+  "DU/2023/412",
+  "DU/2023/588",
+  "DU/2023/605",
+  "DU/2023/650",
+  "DU/2023/658",
+  "DU/2023/839",
+  "DU/2023/919",
+  "DU/2023/1030",
+  "DU/2023/1073",
+  "DU/2023/1113"
+ ],
+ "chars": 980424,
+ "secs": 1050,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 344853,
+  "completion_tokens": 102567,
+  "total_tokens": 447420,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 101232
+  }
+ },
+ "usd": 0.0857688,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2023/650\",\n    \"type\": \"odesłanie\",\n    \"units\": [\"art. 49\"],\n    \"quotes\": [\"Krajowa Rada Onkologiczna zgłosi po raz pierwszy propozycje kluczowych wskaźników jakości opieki onkologicznej, o których mowa w przepisach wydanych na podstawie art. 17 ust. 4, i przekaże je wraz z rekomendacjami do ministra właściwego do spraw zdrowia w terminie 2 miesięcy od dnia ustalenia składu Krajowej Rady Onkologicznej pierwszej kadencji.\"],\n    \"why\": \"Art. 17 ustawy zawiera tylko ust. 1 i 2, więc wskazany w odesłaniu art. 17 ust. 4 nie istnieje. W art. 29 pkt 5 i art. 35 ust. 2 ustawa prawidłowo odsyła do art. 17 ust. 2, co potwierdza, że odesłanie w art. 49 jest błędne.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2023/650\",\n    \"type\": \"odesłanie\",\n    \"units\": [\"art. 54\"],\n    \"quotes\": [\"Dotychczasowe przepisy wykonawcze wydane na podstawie art. 32b ust. 5 ustawy zmienianej w art. 44 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 40 ust. 5 niniejszej ustawy, nie dłużej jednak niż przez 24 miesiące od dnia wejścia w życie niniejszej ustawy.\"],\n    \"why\": \"Art. 40 ust. 5 jest oznaczony jako „(uchylony)”. Przepis przejściowy uzależnia więc moc dotychczasowych rozporządzeń od wejścia w życie przepisów wykonawczych, których nie można wydać na podstawie uchylonej jednostki.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2023/412\",\n    \"type\": \"odesłanie\",\n    \"units\": [\"art. 147a ust. 11\"],\n    \"quotes\": [\"Do płatności dla małych gospodarstw stosuje się przepisy art. 65 ust. 3–7, art. 66–69 i art. 74–78\"],\n    \"why\": \"Art. 65 ust. 7 jest oznaczony jako „(uchylony)”, a odesłanie obejmuje cały zakres ust. 3–7. Oznacza to nakaz stosowania jednostki, która nie obowiązuje.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/2023/588\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 19 ust. 3\"],\n    \"quotes\": [\"Minister właściwy do spraw rynków rolnych sprawdza, czy wniosek o cofnięcie rejestracji spełnia wymagania określone w ust. 1 i 2, art. 6 ust. 3 i art. 7, w terminie 14 dni od dnia otrzymania krajowego sprzeciwu.\"],\n    \"why\": \"Przepis dotyczy wniosku o cofnięcie rejestracji, ale termin 14 dni liczy od otrzymania krajowego sprzeciwu, który w tym postępowaniu nie jest przedmiotem oceny. Wygląda to na pozostałość po art. 10 ust. 5 dotyczącym krajowego sprzeciwu wobec wniosku o rejestrację.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/2023/588\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 10 ust. 6\"],\n    \"quotes\": [\"W przypadku stwierdzenia, że krajowy sprzeciw nie spełnia wymagań określonych w ust. 1–4, art. 6 ust. 3 lub art. 7, minister właściwy do spraw rynków rolnych wzywa grupę do uzupełnienia braków w wyznaczonym terminie, nie krótszym niż 14 dni od dnia otrzymania wezwania.\"],\n    \"why\": \"Krajowy sprzeciw wnosi „podmiot wnoszący krajowy sprzeciw” (art. 10 ust. 2 pkt 1), a nie grupa. Wezwanie do uzupełnienia braków tego sprzeciwu powinno być kierowane do wnoszącego sprzeciw; wskazanie grupy jest niespójne z konstrukcją art. 10.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2023/1113\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 15 ust. 4\"],\n    \"quotes\": [\"O terminie obowiązkowej kontroli właściwy wojewódzki inspektor nadzoru budowlanego zawiadamia inwestora w terminie 7 dni od dnia otrzymania wniosku o wydanie decyzji o ustaleniu lokalizacji inwestycji w zakresie elektrowni szczytowo-pompowej.\"],\n    \"why\": \"Obowiązkowa kontrola dotyczy wniosku o pozwolenie na użytkowanie (zdanie pierwsze), a termin zawiadomienia o jej terminie został powiązany z wnioskiem o ustalenie lokalizacji – innym dokumentem i innym etapem postępowania. Przepis nie zawiera reguły kolizyjnej.\",\n    \"confidence\": 0.5\n  }\n]"
+}

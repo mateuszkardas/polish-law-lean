@@ -1,0 +1,37 @@
+{
+ "bundle": 0,
+ "elis": [
+  "DU/1920/178",
+  "DU/1933/311",
+  "DU/1936/240",
+  "DU/1936/241",
+  "DU/1936/282",
+  "DU/1936/283",
+  "DU/1938/242",
+  "DU/1939/210",
+  "DU/1946/17",
+  "DU/1947/78",
+  "DU/1947/265",
+  "DU/1947/266",
+  "DU/1948/456",
+  "DU/1949/118",
+  "DU/1950/87"
+ ],
+ "chars": 227649,
+ "secs": 211,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 82871,
+  "completion_tokens": 21323,
+  "total_tokens": 104194,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 21056
+  }
+ },
+ "usd": 0.0189486,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1933/311\",\"type\":\"kolizja\",\"units\":[\"art. 6 ust. 4l\",\"art. 6 ust. 4m\"],\"quotes\":[\"Umowa o udzielenie dotacji na dofinansowanie zadań wykonanych w okresie 3 lat poprzedzających rok złożenia wniosku zawiera:\",\"Dotacja może być udzielona na dofinansowanie nakładów koniecznych na zadania związane z opieką nad grobami i cmentarzami wojennymi, które zostaną wykonane w roku złożenia wniosku o udzielenie dotacji lub w roku następującym po roku złożenia tego wniosku.\"],\"why\":\"Art. 6 ust. 4l przewiduje umowę dotacji na zadania już wykonane w okresie 3 lat poprzedzających wniosek, a ust. 4m dopuszcza dotację tylko na zadania, które dopiero zostaną wykonane w roku wniosku lub roku następnym. Oba przepisy dotyczą tej samej dotacji i nie zawierają reguły kolizyjnej.\",\"confidence\":0.9}]"
+}

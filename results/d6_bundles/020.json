@@ -1,0 +1,28 @@
+{
+ "bundle": 20,
+ "elis": [
+  "DU/1998/578",
+  "DU/1998/603",
+  "DU/1998/631",
+  "DU/1998/872",
+  "DU/1998/887",
+  "DU/1998/930"
+ ],
+ "chars": 911118,
+ "secs": 377,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 332810,
+  "completion_tokens": 41518,
+  "total_tokens": 374328,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 40026
+  }
+ },
+ "usd": 0.05404,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1998/887\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 111 ust. 2\", \"art. 39 ust. 2\"],\n    \"quotes\": [\n      \"Przepis art. 39 ust. 2 stosuje się odpowiednio.\",\n      \"2. (uchylony)\"\n    ],\n    \"why\": \"Art. 111 ust. 2 odsyła do art. 39 ust. 2, który w tym samym akcie jest oznaczony jako „(uchylony)”. Odesłanie nie wskazuje więc istniejącej treści normatywnej.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/1998/887\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 111 ust. 9\", \"art. 39 ust. 4\"],\n    \"quotes\": [\n      \"Przepis art. 39 ust. 4 zdanie drugie stosuje się odpowiednio.\",\n      \"4. (uchylony)\"\n    ],\n    \"why\": \"Art. 111 ust. 9 odsyła do zdania drugiego art. 39 ust. 4, a art. 39 ust. 4 jest w tym tekście oznaczony jako „(uchylony)”. Odesłanie prowadzi do jednostki bez treści.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/1998/887\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 16 ust. 2\", \"art. 16 ust. 5a\", \"art. 8 ust. 11\"],\n    \"quotes\": [\n      \"Składki na ubezpieczenie chorobowe podlegających temu ubezpieczeniu osób, wymienionych w ust. 1 pkt 1–4, 7a–9 i 11 oraz w ust. 1c, finansują w całości, z własnych środków, sami ubezpieczeni.\",\n      \"Składki na ubezpieczenia emerytalne i rentowe, chorobowe i wypadkowe osób współpracujących finansuje w całości z własnych środków osoba prowadząca pozarolniczą działalność lub osoba fizyczna, o której mowa w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.\",\n      \"Za osobę współpracującą z osobami prowadzącymi pozarolniczą działalność, zleceniobiorcami oraz z osobami fizycznymi, wskazanymi w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, o której mowa w art. 6 ust. 1 pkt 4–5a, uważa się małżonka, dzieci własne, dzieci drugiego małżonka i dzieci przysposobione, rodziców, macochę i ojczyma oraz osoby przysposabiające, jeżeli pozostają z nimi we wspólnym gospodarstwie domowym i współpracują przy prowadzeniu tej działalności lub wykonywaniu umowy agencyjnej lub umowy zlecenia\"\n    ],\n    \"why\": \"Osoba współpracująca ze zleceniobiorcą jest objęta art. 16 ust. 1 pkt 9, więc zgodnie z ust. 2 miałaby sama finansować składkę chorobową. Ten sam krąg osób jest jednak objęty ust. 5a, według którego składkę chorobową finansuje w całości osoba, z którą współpracują. Brak reguły kolizyjnej.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/1998/930\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 21b ust. 1\", \"art. 57h ust. 1\"],\n    \"quotes\": [\n      \"kwotę w wysokości nieprzekraczającej 1,5 % podatku należnego\",\n      \"przekazanie kwoty nieprzekraczającej 1 % podatku należnego następuje również\"\n    ],\n    \"why\": \"Dla przekazania podatku organizacji pożytku publicznego art. 21b ust. 1 wskazuje 1,5 %, a art. 57h ust. 1 wskazuje 1 % podatku należnego. Przepis art. 57h nie zawiera wyraźnego zastrzeżenia, że chodzi o inny albo niższy limit.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/1998/872\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 19a ust. 5\", \"art. 19a ust. 6\", \"art. 19a ust. 7\"],\n    \"quotes\": [\n      \"W przypadkach określonych w ust. 1 tworzy się jedną powiatową radę zatrudnienia, której przewodniczącym jest odpowiednio prezydent miasta na prawach powiatu lub starosta powiatu, w którym nie ma siedziby powiatowego urzędu pracy.\",\n      \"składa się z 16 osób powołanych w równych częściach przez zainteresowane organy zatrudnienia\",\n      \"gdy powiatowy urząd pracy działa na obszarze przekraczającym granice dwóch powiatów, powiatowa rada zatrudnienia składa się z 24 osób powoływanych zgodnie z zasadami określonymi w ust. 6. Funkcję przewodniczącego tej rady pełnią kolejno starostowie obu powiatów przez dwa lata w ramach jednej kadencji, przy czym pierwszym przewodniczącym jest starosta powiatu o mniejszej liczbie mieszkańców.\"\n    ],\n    \"why\": \"Dla powiatowej rady zatrudnienia przy powiatowym urzędzie pracy obejmującym dwa powiaty art. 19a ust. 5 i 6 przewidują jednego przewodniczącego oraz 16 członków, a ust. 7 przewiduje 24 członków i dwóch starostów pełniących kolejno funkcję przewodniczącego. Brak „z zastrzeżeniem” lub innej reguły pierwszeństwa.\",\n    \"confidence\": 0.55\n  }\n]"
+}

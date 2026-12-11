@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1997/555",
+ "effort": "high",
+ "chars": 747590,
+ "secs": 1373,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 262078,
+  "completion_tokens": 100700,
+  "total_tokens": 362778,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 99501
+  }
+ },
+ "usd": 0.07655780000000001,
+ "reasoning_chars": 379338,
+ "content": "[{\"type\":\"odeslanie\",\"units\":[\"art. 232b § 3\"],\"quotes\":[\"Na postanowienie, o którym mowa w ust. 2, przysługuje zażalenie.\"],\"why\":\"W całym kodeksie jednostki redakcyjne artykułu oznacza się symbolem „§” (art. 232b ma § 1–5), a oznaczenie „ust. 2” nie istnieje w tym akcie. Odesłanie jest więc formalnie nieprawidłowe i nie wskazuje jednoznacznie przepisu, do którego się odnosi.\",\"confidence\":0.7},{\"type\":\"kolizja\",\"units\":[\"art. 90 § 3\"],\"quotes\":[\"Sąd dopuszcza przedstawiciela organizacji społecznej do występowania w sprawie, jeżeli przynajmniej jedna ze stron wyrazi na to zgodę.\",\"W wypadku braku zgody choćby jednej ze stron na występowanie w sprawie przedstawiciela organizacji społecznej sąd wyłącza tego przedstawiciela od udziału w sprawie\"],\"why\":\"Zdanie pierwsze wystarcza do dopuszczenia, gdy zgodzi się choćby jedna strona, a zdanie trzecie nakazuje wyłączenie, gdy sprzeciwi się choćby jedna strona. W sprawie z kilkoma stronami te same okoliczności faktyczne prowadzą do dwóch przeciwnych skutków, bez reguły kolizyjnej.\",\"confidence\":0.55},{\"type\":\"pojecie\",\"units\":[\"art. 334 § 2 pkt 2\",\"art. 334 § 2a\"],\"quotes\":[\"po jednej kopii tego aktu dla każdego oskarżonego, a w przypadku określonym w art. 335 § 2 także dla każdego pokrzywdzonego\",\"Odpisy aktu oskarżenia, o których mowa w § 2 pkt 2, mogą być przesłane sądowi w postaci elektronicznej\"],\"why\":\"Po zmianie § 2 pkt 2 mówi o „kopiach”, a § 2a nadal odsyła do tego samego pkt 2 jako do „Odpisów”. Ten sam dokument jest nazywany w dwóch powiązanych przepisach dwoma różnymi terminami.\",\"confidence\":0.5},{\"type\":\"odeslanie\",\"units\":[\"art. 338 § 5\",\"art. 131 § 1 pkt 1\"],\"quotes\":[\"zawiadamia się adresata za pośrednictwem operatora pocztowego, o którym mowa w art. 131 § 1 pkt 1\",\"na adres do doręczeń elektronicznych\"],\"why\":\"W nowym brzmieniu art. 131 § 1 pkt 1 dotyczy adresu do doręczeń elektronicznych, a operator pocztowy został przeniesiony do § 1a pkt 2. Art. 338 § 5, nieobjęty zmianą, nadal wskazuje § 1 pkt 1 jako podstawę dla operatora pocztowego.\",\"confidence\":0.5},{\"type\":\"pojecie\",\"units\":[\"art. 338 § 1\",\"art. 338 § 4\"],\"quotes\":[\"niezwłocznie zarządza doręczenie jego kopii oskarżonemu\",\"Odpis aktu oskarżenia w postaci elektronicznej doręcza się na adres poczty elektronicznej\"],\"why\":\"Oba przepisy regulują doręczanie tego samego dokumentu (aktu oskarżenia), ale § 1 nazywa go „kopią”, a § 4 – „odpisem”. Brak reguły, który termin jest właściwy.\",\"confidence\":0.45},{\"type\":\"kolizja\",\"units\":[\"art. 156a\"],\"quotes\":[\"udostępnia się wyłącznie organom państwowym oraz organom samorządu terytorialnego na ich wniosek\",\"Można je udostępnić także na wniosek innych instytucji lub osób, jeżeli przemawia za tym ich ważny interes.\"],\"why\":\"Zdanie pierwsze zastrzega dane z załącznika adresowego wyłącznie dla organów państwowych i samorządowych, a zdanie drugie dopuszcza ich udostępnienie innym instytucjom lub osobom. Brak reguły rozstrzygającej, czy drugie zdanie jest wyjątkiem od pierwszego.\",\"confidence\":0.4},{\"type\":\"liczby\",\"units\":[\"art. 217 § 4\",\"art. 230 § 1\"],\"quotes\":[\"Doręczenie powinno nastąpić w terminie 14 dni od zatrzymania rzeczy.\",\"a w ciągu 7 dni od dnia czynności nie nastąpiło jej zatwierdzenie, należy niezwłocznie zwrócić zatrzymane rzeczy osobie uprawnionej\"],\"why\":\"Dla tego samego zatrzymania rzeczy ustala się 7 dni na zatwierdzenie czynności i 14 dni na doręczenie postanowienia o zatwierdzeniu. Jeżeli doręczenie jest sposobem poinformowania o zatwierdzeniu, terminy są niespójne.\",\"confidence\":0.35}]"
+}

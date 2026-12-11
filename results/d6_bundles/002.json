@@ -1,0 +1,37 @@
+{
+ "bundle": 2,
+ "elis": [
+  "DU/1959/62",
+  "DU/1960/67",
+  "DU/1961/320",
+  "DU/1963/169",
+  "DU/1964/60",
+  "DU/1964/86",
+  "DU/1964/94",
+  "DU/1964/276",
+  "DU/1964/297",
+  "DU/1966/151",
+  "DU/1968/65",
+  "DU/1969/151",
+  "DU/1971/115",
+  "DU/1971/156",
+  "DU/1973/152"
+ ],
+ "chars": 680111,
+ "secs": 561,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 259563,
+  "completion_tokens": 61366,
+  "total_tokens": 320929,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 60095
+  }
+ },
+ "usd": 0.056581700000000006,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1966/151\",\"type\":\"odeslanie\",\"units\":[\"art. 111 § 3\"],\"quotes\":[\"Osoba, o której mowa w § 1 pkt 2, składa wadium w terminie złożenia wniosku o przejęcie nieruchomości.\",\"Wadium wynosi jedną dziesiątą części oszacowanej wartości nieruchomości.\",\"Z zastrzeżeniem § 5 i 6, wadium składa: 1) przystępujący do licytacji; 2) osoba, która składa wniosek o przejęcie nieruchomości, o którym mowa w art. 110y § 1, art. 111h § 2 i art. 111i § 3.\"],\"why\":\"Art. 111 § 1 to jedno zdanie określające wysokość wadium i nie ma w nim punktów; podmioty obowiązane do złożenia wadium wskazuje § 2 (pkt 1 i 2). Odesłanie do „§ 1 pkt 2” prowadzi więc do nieistniejącej jednostki, a chodzi oczywiście o § 2 pkt 2.\",\"confidence\":0.85},{\"eli\":\"DU/1973/152\",\"type\":\"kolizja\",\"units\":[\"art. 7\",\"art. 17 ust. 5\"],\"quotes\":[\"W razie warunkowego umorzenia postępowania oskarżony obowiązany jest uiścić opłatę w wysokości od 60 zł do 100 zł.\",\"Nie pobiera się opłaty w wypadku warunkowego umorzenia postępowania lub skazania żołnierza odbywającego zasadniczą służbę wojskową\"],\"why\":\"Ta sama instytucja (warunkowe umorzenie postępowania) raz nakazuje uiszczenie opłaty 60–100 zł, a raz nakazuje nie pobierać opłaty; żaden z przepisów nie zawiera reguły kolizyjnej. Niespójność potwierdza art. 12, który zakłada istnienie opłaty w sprawach o warunkowe umorzenie.\",\"confidence\":0.65},{\"eli\":\"DU/1959/62\",\"type\":\"odeslanie\",\"units\":[\"art. 7 ust. 6\"],\"quotes\":[\"Przy zmianie przeznaczenia terenu cmentarnego przepis art. 6 ust. 4\",\"Użycie terenu cmentarnego na inny cel jest dopuszczalne pod warunkiem zachowania znajdujących się na jego terenie zabytków\",\"Przy zmianie przeznaczenia terenu cmentarnego szczątki zwłok znajdujące się na tym terenie powinny być przeniesione na inny cmentarz na koszt nabywcy terenu lub nowego jego użytkownika.\"],\"why\":\"Art. 6 ust. 4 dotyczy zabytków, a nie przenoszenia szczątków; celem odesłania w art. 7 ust. 6 jest niewątpliwie art. 6 ust. 7 o przenoszeniu szczątków na koszt nabywcy. Odesłanie wskazuje więc jednostkę o innej treści niż ta, o której mowa.\",\"confidence\":0.5},{\"eli\":\"DU/1973/152\",\"type\":\"liczby\",\"units\":[\"art. 3 ust. 1\",\"art. 3 ust. 2\"],\"quotes\":[\"w razie orzeczenia grzywny obok kary pozbawienia wolności – w wysokości 20% od kwoty wymierzonej grzywny\",\"W razie orzeczenia grzywny na podstawie art. 71 § 1 Kodeksu karnego skazany w pierwszej instancji obowiązany jest uiścić opłatę w wysokości 10% od kwoty wymierzonej mu grzywny\"],\"why\":\"Art. 71 § 1 Kodeksu karnego dotyczy orzekania grzywny obok kary pozbawienia wolności, czyli sytuacji, dla której art. 3 ust. 1 przewiduje stawkę 20%. Ten sam wypadek jest więc opodatkowany dwiema różnymi stawkami (20% i 10%) bez reguły kolizyjnej.\",\"confidence\":0.45},{\"eli\":\"DU/1963/169\",\"type\":\"odeslanie\",\"units\":[\"art. 9 ust. 2\",\"art. 9 ust. 3\"],\"quotes\":[\"o których mowa w art. 6 ust. 1 oraz art. 6a pkt 1\",\"o której mowa w art. 6 ust. 2 oraz art. 6a pkt 2\",\"Jeżeli nie jest możliwe ustalenie uprawnionych do udziału we wspólnocie gruntowej, o których mowa w art. 6 ust. 1 lub 2, uprawnionymi do udziału w tej wspólnocie są:\"],\"why\":\"Art. 6a nie ma punktów na poziomie artykułu – składa się z ust. 1 (z pkt 1 i 2) oraz ust. 2. Odesłania „art. 6a pkt 1” i „art. 6a pkt 2” nie odpowiadają więc żadnej istniejącej jednostce; powinny wskazywać art. 6a ust. 1 pkt 1 albo pkt 2.\",\"confidence\":0.45}]"
+}

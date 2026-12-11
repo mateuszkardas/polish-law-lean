@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1971/114",
+ "effort": "high",
+ "chars": 108936,
+ "secs": 244,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 39606,
+  "completion_tokens": 27477,
+  "total_tokens": 67083,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 26885
+  }
+ },
+ "usd": 0.0176991,
+ "reasoning_chars": 111546,
+ "content": "[{\"type\":\"liczby\",\"units\":[\"art. 1 § 1\",\"art. 24 § 1a\"],\"quotes\":[\"grzywny do 5000 złotych\",\"grzywnę wymierza się w wysokości do 30 000 złotych\"],\"why\":\"Art. 1 § 1 definiuje wykroczenie m.in. przez grzywnę do 5000 zł, a art. 24 § 1a dla wymienionych wykroczeń pozwala wymierzyć grzywnę do 30 000 zł; w art. 1 § 1 nie ma wewnętrznego zastrzeżenia o wyższym limicie.\",\"confidence\":0.6},{\"type\":\"liczby\",\"units\":[\"art. 2a § 1\",\"art. 10 § 2\",\"art. 25 § 3\"],\"quotes\":[\"jeden dzień pozbawienia wolności za równoważny grzywnie w kwocie od 10 do 250 złotych\",\"jeden dzień aresztu za równoważny jednemu dniowi pozbawienia wolności, dwóm dniom ograniczenia wolności oraz grzywnie w kwocie od 20 do 150 złotych\",\"jeden dzień zastępczej kary aresztu jest równoważny grzywnie od 20 do 150 złotych\"],\"why\":\"Ten sam przelicznik jednego dnia pozbawienia wolności/aresztu na grzywnę ma różne widełki: 10–250 zł w art. 2a § 1 oraz 20–150 zł w art. 10 § 2 i art. 25 § 3; brak reguły kolizyjnej.\",\"confidence\":0.5},{\"type\":\"liczby\",\"units\":[\"art. 19\",\"art. 52 § 1\",\"art. 96a § 2\"],\"quotes\":[\"Kara aresztu trwa najkrócej 5, najdłużej 30 dni; wymierza się ją w dniach.\",\"podlega karze aresztu do 14 dni, karze ograniczenia wolności albo karze grzywny\",\"podlega karze aresztu do 14 dni albo grzywny\"],\"why\":\"Art. 19 określa maksimum kary aresztu na 30 dni, a art. 52 § 1 i art. 96a § 2 dla tej samej kary aresztu przewidują maksimum 14 dni; nie ma wyraźnego wyjątku.\",\"confidence\":0.4}]"
+}

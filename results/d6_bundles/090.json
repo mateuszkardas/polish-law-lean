@@ -1,0 +1,36 @@
+{
+ "bundle": 90,
+ "elis": [
+  "DU/2022/2280",
+  "DU/2022/2375",
+  "DU/2022/2417",
+  "DU/2022/2418",
+  "DU/2022/2463",
+  "DU/2022/2687",
+  "DU/2022/2698",
+  "DU/2022/2705",
+  "DU/2022/2727",
+  "DU/2022/2731",
+  "DU/2022/2754",
+  "DU/2023/28",
+  "DU/2023/180",
+  "DU/2023/203"
+ ],
+ "chars": 924677,
+ "secs": 562,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 329265,
+  "completion_tokens": 75783,
+  "total_tokens": 405048,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 74056
+  }
+ },
+ "usd": 0.070818,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2022/2687\",\"type\":\"odeslanie\",\"units\":[\"art. 6 ust. 7\"],\"quotes\":[\"Wnioski o wypłatę rekompensaty za rok 2023 niezatwierdzone przed dniem złożenia wniosku o rozliczenie rekompensaty, o którym mowa w art. 7 ust. 1 lit. a\",\"o którym mowa w art. 7 ust. 1 lit. b\"],\"why\":\"Art. 7 ust. 1 dzieli wnioski o rozliczenie rekompensaty na pkt 1 (za 2023 r.) i pkt 2 (za 2024 r.) i nie zawiera lit. a ani b. Odesłanie wskazuje jednostki, które w tym tekście nie istnieją.\",\"confidence\":0.85},{\"eli\":\"DU/2022/2687\",\"type\":\"odeslanie\",\"units\":[\"art. 84 ust. 2\"],\"quotes\":[\"Środki, o których mowa w ust. 2, nie stanowią dochodu budżetu państwa.\"],\"why\":\"Przepis odsyła sam do siebie, a środki z należności celnych opisuje ust. 1. W ust. 2 nie ma żadnych innych środków, do których odesłanie mogłoby się odnosić.\",\"confidence\":0.85},{\"eli\":\"DU/2022/2280\",\"type\":\"odeslanie\",\"units\":[\"art. 160 ust. 1\",\"art. 160 ust. 3\"],\"quotes\":[\"rejestrem diagnostów laboratoryjnych, o którym mowa w art. 11 pkt 14\",\"rejestru diagnostów laboratoryjnych, o którym mowa w art. 11 pkt 14\"],\"why\":\"Art. 11 nie ma punktów na poziomie artykułu; rejestr diagnostów jest wskazany w art. 11 ust. 1 pkt 14. Odesłanie pomija jednostkę redakcyjną „ust. 1”.\",\"confidence\":0.65},{\"eli\":\"DU/2022/2705\",\"type\":\"liczby\",\"units\":[\"art. 183 ust. 4\",\"art. 187 ust. 2\"],\"quotes\":[\"w terminie 30 dni od dnia ogłoszenia orzeczenia\",\"w terminie 2 miesięcy od dnia ogłoszenia tego orzeczenia\"],\"why\":\"Art. 1 ust. 4 obejmuje Wyższy Sąd Dyscyplinarny pojęciem „sąd ratowników medycznych”, więc oba terminy dotyczą doręczenia orzeczenia tego samego sądu. Art. 187 ust. 2 nie został oznaczony jako wyjątek od art. 183 ust. 4.\",\"confidence\":0.6},{\"eli\":\"DU/2022/2705\",\"type\":\"liczby\",\"units\":[\"art. 17 ust. 2\",\"art. 28 ust. 1 pkt 11\",\"art. 32\"],\"quotes\":[\"Prawo wykonywania zawodu, o którym mowa w ust. 1, jest przyznawane na okres 5 lat.\",\"adnotację, że dane prawo wykonywania zawodu jest przyznane na podstawie zgody ministra właściwego do spraw zdrowia na okres 5 lat, jeżeli dotyczy;\",\"upływu 5 lat od dnia wydania zgody, o której mowa w art. 7 ust. 1;\"],\"why\":\"Art. 17 ust. 2 nadaje wszystkim prawom wykonywania zawodu 5-letni okres, natomiast art. 28 i art. 32 wiążą ten okres wyłącznie z prawami opartymi na zgodzie z art. 7 („jeżeli dotyczy”). Dla pozostałych praw brakuje podstawy wygaśnięcia i trybu odnowienia.\",\"confidence\":0.55},{\"eli\":\"DU/2023/180\",\"type\":\"kolizja\",\"units\":[\"art. 34 ust. 1\",\"art. 35\"],\"quotes\":[\"Kto, wbrew przepisom ustawy, ujawnia osobom nieuprawnionym przetwarzane w SInF informacje rejestrowane\",\"Kto, bez uprawnienia lub z naruszeniem posiadanych uprawnień, przetwarza informacje rejestrowane\"],\"why\":\"Ujawnianie jest jednym z rodzajów przetwarzania zdefiniowanych w art. 3 pkt 7, więc ten sam czyn może być objęty obiema sankcjami: do 3 lat pozbawienia wolności i do 2 lat. Brak reguły kolizyjnej.\",\"confidence\":0.5},{\"eli\":\"DU/2022/2463\",\"type\":\"kolizja\",\"units\":[\"art. 33\",\"art. 34\",\"art. 18 ust. 2\"],\"quotes\":[\"Do planu finansowego Instytutu na rok 2022 nie stosuje się przepisu art. 13 ust. 1 pkt 3 w zakresie zasięgnięcia opinii Rady Instytutu.\",\"Dyrektor Instytutu przygotowuje i, po zasięgnięciu opinii Rady Instytutu, przedstawia ministrowi właściwemu do spraw oświaty i wychowania do zatwierdzenia projekt rocznego planu finansowego Instytutu\"],\"why\":\"Przepisy przejściowe uchylają wymóg opinii Rady tylko w odniesieniu do art. 13 ust. 1 pkt 3, a identyczny wymóg dla planu finansowego pozostaje w art. 18 ust. 2. W efekcie ten sam plan ma być przedstawiony zarówno bez opinii, jak i po opinii.\",\"confidence\":0.45},{\"eli\":\"DU/2022/2280\",\"type\":\"pojecie\",\"units\":[\"art. 55 ust. 4\",\"art. 55 ust. 6\",\"art. 58 ust. 3\"],\"quotes\":[\"albo 2) egzaminu ustnego.\",\"Egzamin ustny i egzamin praktyczny przeprowadza się w zakresie danej dziedziny medycyny laboratoryjnej\",\"Za wynik pozytywny PESDL uznaje się uzyskanie pozytywnych wyników z części teoretycznej i praktycznej.\"],\"why\":\"„Egzamin ustny” jest najpierw zaliczony do części teoretycznej, a następnie traktowany jako odrębny egzamin obok praktycznego; art. 58 mówi tylko o części teoretycznej i praktycznej. Termin „egzamin ustny” ma więc dwa różne znaczenia w tym samym akcie.\",\"confidence\":0.4},{\"eli\":\"DU/2022/2280\",\"type\":\"pojecie\",\"units\":[\"art. 128 ust. 3\",\"art. 141\"],\"quotes\":[\"wskazanie faktów, które sąd dyscyplinarny uznał za udowodnione lub nieudowodnione\",\"Nieopłacone w terminie koszty postępowania w przedmiocie odpowiedzialności dyscyplinarnej\"],\"why\":\"Ustawa posługuje się pojęciami „sąd diagnostów laboratoryjnych” (art. 100 ust. 2) i „odpowiedzialność zawodowa” (art. 100 ust. 1), a w tych jednostkach używa nieokreślonych terminów „sąd dyscyplinarny” i „odpowiedzialność dyscyplinarna”.\",\"confidence\":0.35}]"
+}

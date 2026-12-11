@@ -1,0 +1,37 @@
+{
+ "bundle": 99,
+ "elis": [
+  "DU/2026/179",
+  "DU/2026/187",
+  "DU/2026/203",
+  "DU/2026/435",
+  "DU/2026/451",
+  "DU/2026/465",
+  "DU/2026/548",
+  "DU/2026/755",
+  "DU/2026/760",
+  "DU/2026/821",
+  "DU/2026/830",
+  "DU/2026/912",
+  "DU/2026/971",
+  "DU/2026/985",
+  "DU/2026/986"
+ ],
+ "chars": 847866,
+ "secs": 616,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 300696,
+  "completion_tokens": 83051,
+  "total_tokens": 383747,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 81926
+  }
+ },
+ "usd": 0.07159510000000001,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2026/912\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 63 ust. 3\", \"art. 87 ust. 2 pkt 2\"],\n    \"quotes\": [\"dla gmin niebędących miastami na prawach powiatu, wchodzących w skład związku metropolitalnego, mnożąc 0,0024 przez dochód gminy\", \"wysokość części stałej składki rocznej poszczególnych jednostek samorządu terytorialnego odpowiada proporcji wysokości dochodów danej jednostki z tytułu udziału w podatku dochodowym od osób fizycznych\"],\n    \"why\": \"Art. 63 ust. 3 ustala wysokość części stałej składki jako iloczyn stawki (0,0024 dla gmin i miast na prawach powiatu, 0,00069 dla powiatów) i dochodu z PIT, a art. 87 ust. 2 pkt 2 – na lata 2027–2029 – każe ustalać ją jako udział proporcjonalny do PIT, bez odesłania uchylającego jeden z tych sposobów. Dla powiatów daje to różne kwoty w zależności od tego, który przepis zastosować.\",\n    \"confidence\": 0.3\n  },\n  {\n    \"eli\": \"DU/2026/465\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 19 ust. 1 pkt 1\", \"art. 19 ust. 3 pkt 3\"],\n    \"quotes\": [\"zmianie danych lub informacji, o których mowa w art. 17 ust. 1 pkt 1, 2, 5–8, 10 i 11\", \"Zmiana danych lub informacji, o których mowa w art. 17 ust. 1 pkt 4, 6, 9 i 12, nie wymaga zmiany zezwolenia.\"],\n    \"why\": \"Dane z art. 17 ust. 1 pkt 6 (podstawowe parametry orbitalne) występują jednocześnie w wykazie zmian, o których operator ma obowiązek informować (ust. 1 pkt 1 – za niedopełnienie grozi kara z art. 62 ust. 1 pkt 2), i w wykazie zmian, które „nie wymagają zmiany zezwolenia” (ust. 3). Brak reguły rozstrzygającej, czy parametr orbitalny podlega kontynuacji czy zmianie zezwolenia.\",\n    \"confidence\": 0.25\n  },\n  {\n    \"eli\": \"DU/2026/986\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 2 pkt 7\", \"art. 24 ust. 1\"],\n    \"quotes\": [\"osoba starsza – osobę, która ukończyła 60. rok życia\", \"Bon senioralny jest formą wsparcia osoby, która ukończyła 65. rok życia, zwanej dalej „seniorem”\"],\n    \"why\": \"Ustawa o osobach starszych definiuje osobę starszą jako osobę po 60. roku życia, ale jako adresata bonu senioralnego wskazuje osobę po 65. roku życia, bez wskazania, że chodzi o węższą kategorię niż adresaci ustawy ani bez kryterium rozróżniającego. Powstaje wątpliwość, czy „senior” to podgrupa „osoby starszej” czy odrębne pojęcie.\",\n    \"confidence\": 0.25\n  },\n  {\n    \"eli\": \"DU/2026/187\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 94 ust. 2\", \"art. 94 ust. 3\", \"art. 17 ust. 1\"],\n    \"quotes\": [\"zakaz wykonywania opieki, o której mowa w art. 17 ust. 1, na okres od roku do 5 lat\", \"Po uzyskaniu wpisu do Rejestru psycholog współpracuje z opiekunem w sprawach dotyczących rozwoju zawodowego.\"],\n    \"why\": \"Środek dodatkowy został określony jako zakaz wykonywania „opieki, o której mowa w art. 17 ust. 1”, tymczasem art. 17 ust. 1 normuje współpracę psychologa z opiekunem (współpraca, nie opieka), a ustawa posługuje się pojęciem „opiekun” i „współpraca z opiekunem”. Brak jednostki, która definiowałaby „opiekę” w tym znaczeniu.\",\n    \"confidence\": 0.25\n  }\n]"
+}

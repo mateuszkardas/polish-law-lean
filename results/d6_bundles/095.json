@@ -1,0 +1,31 @@
+{
+ "bundle": 95,
+ "elis": [
+  "DU/2024/1572",
+  "DU/2024/1674",
+  "DU/2024/1685",
+  "DU/2024/1688",
+  "DU/2024/1823",
+  "DU/2024/1826",
+  "DU/2024/1907",
+  "DU/2024/1925",
+  "DU/2025/39"
+ ],
+ "chars": 920925,
+ "secs": 821,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 324682,
+  "completion_tokens": 83143,
+  "total_tokens": 407825,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 82416
+  }
+ },
+ "usd": 0.0740397,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/2024/1685\", \"type\": \"liczby\", \"units\": [\"art. 16 ust. 3 pkt 6\", \"art. 96 ust. 3\"], \"quotes\": [\"braku zapłaty w ciągu 3 lat podatkowych od zakończenia roku podatkowego podatku dochodowego w części bieżącej zgodnie z art. 96 ust. 3\", \"nie zostanie zapłacony w ciągu 3 lat kalendarzowych od zakończenia roku podatkowego\"], \"why\": \"Art. 16 ust. 3 pkt 6 wprost odsyła do art. 96 ust. 3, ale określa ten sam termin jako „3 lata podatkowe”, podczas gdy art. 96 ust. 3 mówi o „3 latach kalendarzowych”. Oba przepisy dotyczą tego samego zdarzenia (brak zapłaty podatku bieżącego ponad 1 000 000 euro), a terminy kalendarzowy i podatkowy nie są tożsame, gdy rok podatkowy nie pokrywa się z kalendarzowym; brak reguły kolizyjnej.\", \"confidence\": 0.55}, {\"eli\": \"DU/2025/39\", \"type\": \"odeslanie\", \"units\": [\"art. 5 ust. 1 pkt 1 lit. b\"], \"quotes\": [\"zawartych w dokumentach, o których mowa w art. 4 pkt 5 lit. a oraz c\"], \"why\": \"Odesłanie wskazuje „art. 4 pkt 5”, choć art. 4 nie ma pkt 5 na poziomie artykułu – właściwą jednostką jest art. 4 ust. 1 pkt 5. W tym samym przepisie (lit. a) prawidłowo wskazano „art. 4 ust. 1 pkt 1–4 oraz pkt 5 lit. b”, co potwierdza, że w lit. b pominięto „ust. 1”.\", \"confidence\": 0.5}, {\"eli\": \"DU/2024/1907\", \"type\": \"liczby\", \"units\": [\"art. 95a ust. 3\", \"art. 95a ust. 4\"], \"quotes\": [\"w drodze postanowienia w terminie 45 dni od dnia otrzymania kompletnego zawiadomienia\", \"W przypadku niewydania przez organ ochrony ludności postanowienia w terminie 3 miesięcy od dnia otrzymania kompletnego zawiadomienia\"], \"why\": \"Ust. 3 wyznacza organowi termin 45 dni na wydanie postanowienia, a ust. 4 tego samego artykułu wiąże skutek prawny z „niewydaniem” postanowienia dopiero po 3 miesiącach. Oba przepisy regulują tę samą czynność organu (wydanie postanowienia o pojemności i kategorii odporności budowli ochronnej) i nie zawierają wyraźnej reguły kolizyjnej ani zastrzeżenia.\", \"confidence\": 0.4}]"
+}

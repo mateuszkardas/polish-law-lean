@@ -1,0 +1,35 @@
+{
+ "bundle": 58,
+ "elis": [
+  "DU/2011/1385",
+  "DU/2011/1386",
+  "DU/2012/161",
+  "DU/2012/362",
+  "DU/2012/459",
+  "DU/2012/769",
+  "DU/2012/855",
+  "DU/2012/891",
+  "DU/2012/915",
+  "DU/2012/969",
+  "DU/2012/1068",
+  "DU/2012/1203",
+  "DU/2012/1342"
+ ],
+ "chars": 767383,
+ "secs": 333,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 274973,
+  "completion_tokens": 30854,
+  "total_tokens": 305827,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 30294
+  }
+ },
+ "usd": 0.042924300000000006,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2012/459\",\"type\":\"liczby\",\"units\":[\"art. 7\",\"art. 9\"],\"quotes\":[\"Dyrektorzy delegatur do dnia 30 kwietnia 2012 r. przekażą protokolarnie wojewodzie dokumentację dotyczącą spraw, o których mowa w art. 7b ust. 1 ustawy wymienionej w art. 3, w brzmieniu nadanym niniejszą ustawą.\",\"Ustawa wchodzi w życie z dniem 30 kwietnia 2012 r., z wyjątkiem art. 7, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia.\"],\"why\":\"Art. 7 nakłada obowiązek przekazania dokumentacji do 30 kwietnia 2012 r., ale art. 9 opóźnia wejście w życie samego art. 7 do 14 dni po ogłoszeniu (ogłoszenie nastąpiło 27 kwietnia 2012 r.). Obowiązek byłby więc wymagany przed wejściem w życie przepisu, który go ustanawia.\",\"confidence\":0.92},{\"eli\":\"DU/2012/855\",\"type\":\"kolizja\",\"units\":[\"art. 55 ust. 1b\",\"art. 57 ust. 2\"],\"quotes\":[\"Część nadwyżki bilansowej Kasy Krajowej za dany rok, niewiększa niż 10 %, może być przez walne zgromadzenie Kasy Krajowej przeznaczona na jej fundusz zasobowy, z zastrzeżeniem art. 57 ust. 3.\",\"Nadwyżka bilansowa Kasy Krajowej powiększa fundusz stabilizacyjny, z zastrzeżeniem ust. 3.\"],\"why\":\"Dwa przepisy wskazują różne przeznaczenie tej samej nadwyżki bilansowej Kasy Krajowej: art. 55 ust. 1b pozwala do 10 % przeznaczyć na fundusz zasobowy, a art. 57 ust. 2 nakazuje powiększyć nią fundusz stabilizacyjny. Zastrzeżenie w art. 55 ust. 1b odsyła do art. 57 ust. 3 (pokrywanie straty), a nie do art. 57 ust. 2, więc brak reguły kolizyjnej.\",\"confidence\":0.74}]"
+}

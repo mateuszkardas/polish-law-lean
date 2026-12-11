@@ -1,0 +1,37 @@
+{
+ "bundle": 1,
+ "elis": [
+  "DU/1950/139",
+  "DU/1950/270",
+  "DU/1950/325",
+  "DU/1950/336",
+  "DU/1951/1",
+  "DU/1951/28",
+  "DU/1951/39",
+  "DU/1952/309",
+  "DU/1956/57",
+  "DU/1956/188",
+  "DU/1956/243",
+  "DU/1957/137",
+  "DU/1958/37",
+  "DU/1958/71",
+  "DU/1958/72"
+ ],
+ "chars": 115905,
+ "secs": 296,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 45543,
+  "completion_tokens": 31969,
+  "total_tokens": 77512,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 31334
+  }
+ },
+ "usd": 0.0205388,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1950/336\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 2c ust. 1\", \"art. 2c ust. 2\", \"art. 2c ust. 6\"],\n    \"quotes\": [\n      \"Naczelna Rada Lekarska powołuje komisję złożoną z lekarzy specjalistów z odpowiednich dziedzin medycyny.\",\n      \"O powołaniu komisji minister właściwy do spraw zdrowia powiadamia niezwłocznie felczera, którego postępowanie dotyczy.\",\n      \"Naczelna Rada Lekarska zawiesza prawo wykonywania zawodu do czasu zakończenia postępowania przed komisją\"\n    ],\n    \"why\": \"Komisję powołuje Naczelna Rada Lekarska (ust. 1), a o jej powołaniu zawiadamia felczera minister właściwy do spraw zdrowia (ust. 2) – minister nie powołuje tej komisji i nie prowadzi postępowania, którego organem pozostaje Naczelna Rada Lekarska (ust. 6). Dla równoległej komisji z art. 2b ust. 2 zawiadomienia dokonuje Naczelna Rada Lekarska, co potwierdza, że organ w art. 2c ust. 2 jest oznaczony niespójnie.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/1957/137\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 11 ust. 1\", \"art. 11 ust. 2\"],\n    \"quotes\": [\n      \"Decyzje przewidziane w niniejszej ustawie należą do właściwości starosty.\",\n      \"Wnioski o oddanie nieruchomości w posiadanie, o nadanie własności, o przyznanie nieruchomości zamiennej lub wynagrodzenia pieniężnego (art. 6 ust. 4) składa się w ciągu 18 miesięcy od dnia wejścia w życie ustawy do prezydium rady narodowej.\"\n    ],\n    \"why\": \"Ust. 1 przypisuje orzekanie staroście, natomiast ust. 2 nakazuje składać wnioski wszczynające te same sprawy do prezydium rady narodowej – organu, którego nie wskazuje ust. 1 i który w tym tekście nie występuje już w żadnej roli decyzyjnej. Brak reguły kolizyjnej wskazującej, którym z tych organów kieruje się strona.\",\n    \"confidence\": 0.55\n  }\n]"
+}

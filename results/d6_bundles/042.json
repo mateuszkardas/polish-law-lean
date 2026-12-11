@@ -1,0 +1,37 @@
+{
+ "bundle": 42,
+ "elis": [
+  "DU/2006/1225",
+  "DU/2006/1353",
+  "DU/2006/1354",
+  "DU/2006/1381",
+  "DU/2006/1410",
+  "DU/2006/1411",
+  "DU/2006/1482",
+  "DU/2006/1483",
+  "DU/2006/1532",
+  "DU/2006/1537",
+  "DU/2006/1538",
+  "DU/2006/1539",
+  "DU/2006/1592",
+  "DU/2006/1635",
+  "DU/2006/1658"
+ ],
+ "chars": 979883,
+ "secs": 595,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 343032,
+  "completion_tokens": 58622,
+  "total_tokens": 401654,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 56408
+  }
+ },
+ "usd": 0.06361420000000001,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2006/1225\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 67 ust. 1 pkt 5\", \"art. 64 ust. 2 pkt 1b\", \"art. 64 ust. 3 pkt 3\"],\n    \"quotes\": [\n      \"numer wpisu do ewidencji gospodarstw rolnych, o którym mowa w art. 64 ust. 3 pkt 3\",\n      \"numer identyfikacyjny w ewidencji gospodarstw rolnych\",\n      \"3) (uchylony)\"\n    ],\n    \"why\": \"Rejestr zakładów ma zawierać numer wpisu do ewidencji gospodarstw rolnych z odesłaniem do art. 64 ust. 3 pkt 3, który jest uchylony. Faktyczna podstawa tego numeru (numer identyfikacyjny w ewidencji gospodarstw rolnych) znajduje się w art. 64 ust. 2 pkt 1b.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2006/1225\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 42 ust. 4\", \"art. 42 ust. 5\", \"art. 44 pkt 3\", \"art. 44 pkt 5\"],\n    \"quotes\": [\n      \"według wzoru określonego na podstawie art. 44 pkt 3\",\n      \"wykaz i rodzaje przetworów grzybowych dopuszczonych do obrotu oraz wymagania, jakie muszą spełniać te przetwory\",\n      \"wzory atestów na grzyby świeże i grzyby suszone\"\n    ],\n    \"why\": \"Atesty na grzyby świeże i suszone mają być wydawane według wzoru określonego na podstawie art. 44 pkt 3, ale ten punkt dotyczy przetworów grzybowych. Wzory atestów przewiduje art. 44 pkt 5.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2006/1658\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 14lg pkt 5\", \"art. 5 pkt 13\", \"art. 14lh pkt 5\"],\n    \"quotes\": [\n      \"zgodnie z wymogami wynikającymi z rozporządzenia 2021/214\",\n      \"rozporządzenie 2021/241 – rozporządzenie Parlamentu Europejskiego i Rady (UE) 2021/241\",\n      \"zgodnie z wymogami wynikającymi z rozporządzenia 2021/241\"\n    ],\n    \"why\": \"Ustawa definiuje i używa pojęcia „rozporządzenie 2021/241”, a w art. 14lg pkt 5 odwołuje się do „rozporządzenia 2021/214” – aktu o innym numerze, nieokreślonego w tekście. Ten sam obowiązek audytowy przy inwestycji (art. 14lh pkt 5) odsyła poprawnie do rozporządzenia 2021/241.\",\n    \"confidence\": 0.75\n  },\n  {\n    \"eli\": \"DU/2006/1592\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 20 ust. 6\", \"art. 20 ust. 7\", \"art. 58\", \"art. 11 ust. 1\"],\n    \"quotes\": [\n      \"celem zamieszczenia w rejestrze, o którym mowa w art. 11 ust. 1\",\n      \"1. (utracił moc)\",\n      \"rejestr oświadczeń, o którym mowa w art. 11 ust. 1\"\n    ],\n    \"why\": \"Przepisy nakazują zamieszczanie oświadczeń lustracyjnych w rejestrze „o którym mowa w art. 11 ust. 1”, a Prezes IPN ma ten rejestr utworzyć, tymczasem art. 11 ust. 1 utracił moc. Odesłanie wskazuje więc jednostkę, która w tekście nie obowiązuje.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/2006/1658\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 52\", \"Rozdział 4\"],\n    \"quotes\": [\n      \"Do Narodowych Strategicznych Ram Odniesienia nie stosuje się art. 24.\",\n      \"Rozdział 4\",\n      \"(uchylony)\"\n    ],\n    \"why\": \"Art. 52 wyłącza stosowanie art. 24, ale Rozdział 4, w którym ten artykuł byłby umieszczony, jest w całości „(uchylony)” – art. 24 nie istnieje już w tekście. Odesłanie nie ma więc przedmiotu.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/2006/1225\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 41 ust. 3\", \"art. 44 pkt 4\", \"art. 44 pkt 6\"],\n    \"quotes\": [\n      \"których uprawnienia określają przepisy wydane na podstawie art. 44 pkt 4\",\n      \"warunki skupu, przechowywania i sprzedaży grzybów oraz wymagania technologiczne i warunki przetwarzania grzybów\",\n      \"warunki i tryb uzyskiwania uprawnień klasyfikatora grzybów i grzyboznawcy\"\n    ],\n    \"why\": \"Uprawnienia klasyfikatorów grzybów i grzyboznawców mają wynikać z przepisów wydanych na podstawie art. 44 pkt 4, który dotyczy skupu, przechowywania i sprzedaży grzybów. Uprawnienia tych osób regulują art. 43 oraz art. 44 pkt 6.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2006/1658\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 51 ust. 1\", \"art. 5 pkt 8\"],\n    \"quotes\": [\n      \"stają się planem wykonawczym w rozumieniu art. 5 pkt 8\",\n      \"8) (uchylony)\"\n    ],\n    \"why\": \"Narodowe Strategiczne Ramy Odniesienia mają stać się „planem wykonawczym w rozumieniu art. 5 pkt 8”, tymczasem art. 5 pkt 8 jest uchylony. Odesłanie prowadzi do jednostki, która w tekście nie istnieje.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2006/1354\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 4 ust. 1 pkt 3\", \"art. 4 ust. 1 pkt 4\", \"art. 4 ust. 3\"],\n    \"quotes\": [\n      \"najemcą lokalu mieszkalnego\",\n      \"Dopłaty mogą być stosowane również w przypadku, gdy ubiegający się o kredyt preferencyjny docelowy kredytobiorca, który w dniu zawarcia umowy kredytu preferencyjnego jest najemcą lokalu mieszkalnego\"\n    ],\n    \"why\": \"Ust. 1 wyłącza dopłaty, gdy kredytobiorca jest najemcą lokalu (pkt 4) albo przysługuje mu spółdzielcze lokatorskie prawo do lokalu (pkt 3), a ust. 3 pozwala na dopłaty właśnie takim osobom, jeśli zobowiążą się zrzec tych praw. Brak reguły kolizyjnej (np. „z zastrzeżeniem ust. 3”).\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2006/1539\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 12a ust. 2 pkt 2 lit. c\", \"art. 12b ust. 1\", \"art. 12b ust. 4 pkt 4\"],\n    \"quotes\": [\n      \"karty informacyjnej partii leżakowanego alkoholu, zwanej dalej „kartą leżakowania”\",\n      \"sporządza zgodnie z informacjami zawartymi w ewidencji leżakowania kartę leżakowania alkoholu etylowego wyprowadzanego ze składu podatkowego\",\n      \"numer partii leżakowanego alkoholu albo numer partii leżakowanego napoju spirytusowego rozlanego do opakowań jednostkowych\"\n    ],\n    \"why\": \"Art. 12a ust. 2 pkt 2 lit. c definiuje „kartę leżakowania” jako kartę informacyjną partii leżakowanego alkoholu, a art. 12b posługuje się tym pojęciem wobec karty alkoholu etylowego wyprowadzanego ze składu podatkowego, obejmującej także rozlany napój spirytusowy. Zakres tego samego pojęcia różni się zatem w zależności od przepisu.\",\n    \"confidence\": 0.4\n  }\n]"
+}

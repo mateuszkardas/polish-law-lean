@@ -1,0 +1,21 @@
+{
+ "eli": "DU/2017/59",
+ "effort": "high",
+ "chars": 616934,
+ "secs": 767,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 206189,
+  "completion_tokens": 82062,
+  "total_tokens": 288251,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 80731
+  }
+ },
+ "usd": 0.0616499,
+ "reasoning_chars": 316502,
+ "content": "[\n  {\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 122 ust. 8 pkt 2\", \"art. 122 ust. 3\"],\n    \"quotes\": [\"w wysokości, o której mowa w ust. 3 pkt 1\", \"Kwota dofinansowania, o której mowa w ust. 2 pkt 1 i 2, obejmuje za okres kształcenia wynoszący 36 miesięcy\"],\n    \"why\": \"Ust. 8 pkt 2 odsyła do „ust. 3 pkt 1”, ale art. 122 ust. 3 nie ma żadnych punktów – to jedno zdanie o kwocie dofinansowania z ust. 2. Odesłanie wskazuje więc jednostkę, która w tekście nie istnieje w takim oznaczeniu; chodziło zapewne o ust. 2 pkt 1.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 101 ust. 3\", \"art. 101 ust. 1\", \"art. 101 ust. 2\"],\n    \"quotes\": [\"może utworzyć stanowisko wicedyrektora w innych przypadkach niż określone w ust. 1\", \"W przedszkolu: 1) liczącym co najmniej 6 oddziałów lub 2) posiadającym oddziały zlokalizowane w różnych miejscach lub 3) w którym co najmniej 2 oddziały pracują dłużej niż 10 godzin dziennie – może być utworzone stanowisko wicedyrektora przedszkola\"],\n    \"why\": \"Ust. 1 stanowi jedynie, że podstawową jednostką organizacyjną przedszkola jest oddział; przypadki, o których mowa w ust. 3, są określone w ust. 2. Odesłanie do ust. 1 wskazuje jednostkę o oczywiście innej treści niż ta, której dotyczy przepis.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"type\": \"liczby\",\n    \"units\": [\"art. 121a ust. 11\", \"art. 121a ust. 12\"],\n    \"quotes\": [\"Dobowy łączny wymiar zajęć edukacyjnych realizowanych przez ucznia w szkole i stażu uczniowskiego nie może przekraczać 8 godzin\", \"dopuszcza się możliwość przedłużenia dobowego wymiaru godzin stażu uczniowskiego dla uczniów w wieku powyżej 18 lat, niedłużej jednak niż do 12 godzin\"],\n    \"why\": \"Jeżeli sam staż może trwać do 12 godzin na dobę, to łączny dobowy wymiar zajęć szkolnych i stażu zawsze przekroczy limit 8 godzin z ust. 11; ust. 11 nie zawiera zastrzeżenia wyłączającego stosowanie ust. 12, więc oba przepisy dają różne skutki dla tej samej sytuacji.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 68 ust. 3\", \"art. 68 ust. 3a\"],\n    \"quotes\": [\"Przepis ust. 2 nie dotyczy ucznia objętego obowiązkiem szkolnym.\", \"dyrektor szkoły artystycznej może skreślić ucznia z listy uczniów w trybie określonym w ust. 2\"],\n    \"why\": \"Ust. 3 wyłącza stosowanie ust. 2 wobec uczniów objętych obowiązkiem szkolnym, a ust. 3a pozwala skreślić takiego ucznia (szkoły artystycznej) właśnie w trybie ust. 2. Brak wprost wyrażonej reguły kolizyjnej między tymi dwoma zdaniami.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"type\": \"liczby\",\n    \"units\": [\"art. 26b ust. 17\", \"art. 94\"],\n    \"quotes\": [\"za okres od dnia 1 stycznia roku szkolnego, o którym mowa w ust. 7 pkt 4, do dnia 10 maja roku, w którym jest prowadzony monitoring karier absolwentów\", \"Rok szkolny we wszystkich szkołach i placówkach rozpoczyna się z dniem 1 września każdego roku\"],\n    \"why\": \"Rok szkolny nie rozpoczyna się w styczniu, więc „1 stycznia roku szkolnego” nie ma ustalonego znaczenia (nie wiadomo, czy chodzi o rok rozpoczęcia, czy zakończenia roku szkolnego); sąsiednie przepisy (ust. 11 i 14) liczą okresy od dat powiązanych z końcem roku szkolnego, co wskazuje na wadliwe oznaczenie daty.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"type\": \"liczby\",\n    \"units\": [\"art. 122 ust. 5\", \"art. 122 ust. 6\"],\n    \"quotes\": [\"a w przypadku waloryzacji dokonywanej po raz pierwszy – za rok 2024\", \"a w przypadku waloryzacji dokonywanej po raz pierwszy – w okresie od roku 2025 do roku poprzedzającego termin waloryzacji\"],\n    \"why\": \"Dla tej samej pierwszej waloryzacji ust. 5 przyjmuje jako podstawę rok 2024, a ust. 6 każe liczyć iloczyn wskaźników dopiero od roku 2025 – rok bazowy jest różny w obu przepisach regulujących ten sam mechanizm.\",\n    \"confidence\": 0.35\n  }\n]"
+}

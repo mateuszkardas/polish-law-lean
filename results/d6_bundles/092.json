@@ -1,0 +1,37 @@
+{
+ "bundle": 92,
+ "elis": [
+  "DU/2023/1114",
+  "DU/2023/1130",
+  "DU/2023/1234",
+  "DU/2023/1273",
+  "DU/2023/1285",
+  "DU/2023/1369",
+  "DU/2023/1407",
+  "DU/2023/1429",
+  "DU/2023/1501",
+  "DU/2023/1523",
+  "DU/2023/1537",
+  "DU/2023/1597",
+  "DU/2023/1692",
+  "DU/2023/1703",
+  "DU/2023/1719"
+ ],
+ "chars": 914520,
+ "secs": 872,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 323232,
+  "completion_tokens": 72996,
+  "total_tokens": 396228,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 72196
+  }
+ },
+ "usd": 0.0688212,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2023/1429\",\"type\":\"liczby\",\"units\":[\"art. 70 ust. 1\"],\"quotes\":[\"W latach 2023–2033 maksymalny limit wydatków\",\"j) 2032 r. – 273,23 mln zł\"],\"why\":\"Okres 2023–2033 obejmuje 11 lat, a wykazy limitów w pkt 1 i 2 kończą się na 2032 r. (po 10 pozycji). Suma pozycji obu części (27,60 mln zł + 2113,19 mln zł) równa się dokładnie podanej kwocie 2140,79 mln zł, więc rok 2033 nie ma przypisanego limitu.\",\"confidence\":0.62},{\"eli\":\"DU/2023/1369\",\"type\":\"liczby\",\"units\":[\"art. 23 ust. 4\"],\"quotes\":[\"wyprodukowany nie wcześniej niż 9 miesięcy od dnia sprzedaży\"],\"why\":\"Warunek jest logicznie niemożliwy: laptop nie może zostać wyprodukowany po dacie sprzedaży (i co najmniej 9 miesięcy później). Intencją jest zapewne produkcja nie wcześniej niż 9 miesięcy przed sprzedażą, co też kłóci się z wymaganiem, by sprzęt był fabrycznie nowy i nieużywany.\",\"confidence\":0.58},{\"eli\":\"DU/2023/1369\",\"type\":\"pojecie\",\"units\":[\"art. 5 ust. 2 pkt 4\",\"art. 30 ust. 1\"],\"quotes\":[\"imiona i nazwiska rodziców, którym organ prowadzący szkołę przekazał na własność albo użyczył laptopy\",\"Po raz pierwszy przekazanie laptopów organowi prowadzącemu szkołę dla uczniów klas objętych wsparciem\"],\"why\":\"Cała ustawa adresuje wsparcie do nauczycieli w formie bonu na zakup laptopa (art. 2 ust. 1 pkt 2 i art. 11), a jednocześnie ewidencja i przepis przejściowy mówią o laptopach przekazywanych rodzicom i uczniom przez organ prowadzący szkołę – odbiorca wsparcia jest określany dwoma różnymi pojęciami.\",\"confidence\":0.5},{\"eli\":\"DU/2023/1429\",\"type\":\"kolizja\",\"units\":[\"art. 64 ust. 1 i 2\",\"art. 71 pkt 1 i 2\"],\"quotes\":[\"może otrzymać świadczenie wspierające od dnia 1 stycznia 2024 r.\",\"wysokość świadczenia wspierającego ustala się zgodnie z przepisami art. 4 ust. 1 pkt 3–6\",\"które wchodzą w życie z dniem 1 stycznia 2026 r.\"],\"why\":\"Art. 64 nakazuje od 1 stycznia 2024 r. stosować art. 4 ust. 1 pkt 3–6 do osób z 70–89 punktami pobierających świadczenia opiekuńcze, a art. 71 pkt 1 i 2 przesuwają wejście w życie części tych punktów na 2025 i 2026 r. Brak reguły kolizyjnej wskazującej, czy przepis przejściowy uchyla harmonogram wejścia w życie.\",\"confidence\":0.4}]"
+}

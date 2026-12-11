@@ -1,0 +1,37 @@
+{
+ "bundle": 30,
+ "elis": [
+  "DU/2002/1271",
+  "DU/2002/1287",
+  "DU/2002/1301",
+  "DU/2002/1360",
+  "DU/2002/1386",
+  "DU/2002/1661",
+  "DU/2002/1673",
+  "DU/2002/1674",
+  "DU/2002/1679",
+  "DU/2002/1682",
+  "DU/2002/1800",
+  "DU/2002/1922",
+  "DU/2002/1955",
+  "DU/2002/1956",
+  "DU/2003/151"
+ ],
+ "chars": 485619,
+ "secs": 197,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 176143,
+  "completion_tokens": 18659,
+  "total_tokens": 194802,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 18351
+  }
+ },
+ "usd": 0.0269438,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2002/1301\",\"type\":\"odeslanie\",\"units\":[\"art. 25a ust. 2 pkt 3\",\"art. 25a ust. 2 pkt 4\"],\"quotes\":[\"z zastrzeżeniem pkt 4.\",\"4) (uchylony)\"],\"why\":\"Art. 25a ust. 2 pkt 3 odsyła do pkt 4, ale pkt 4 w tym samym przepisie został uchylony, więc odesłanie nie wskazuje istniejącej normy.\",\"confidence\":0.95},{\"eli\":\"DU/2002/1800\",\"type\":\"odeslanie\",\"units\":[\"art. 5 ust. 2\",\"art. 58 pkt 1\",\"art. 56\"],\"quotes\":[\"ze źródła, o którym mowa w art. 56 ust. 1.\",\"ze środków pochodzących ze źródła, o którym mowa w art. 56 ust. 1;\",\"Art. 56. (uchylony).\"],\"why\":\"Art. 5 ust. 2 i art. 58 pkt 1 odsyłają do art. 56 ust. 1, który w tym akcie jest oznaczony jako uchylony; odesłanie nie ma więc odpowiednika w tekście.\",\"confidence\":0.95}]"
+}

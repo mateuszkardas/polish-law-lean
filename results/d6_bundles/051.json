@@ -1,0 +1,37 @@
+{
+ "bundle": 51,
+ "elis": [
+  "DU/2010/619",
+  "DU/2010/620",
+  "DU/2010/674",
+  "DU/2010/675",
+  "DU/2010/707",
+  "DU/2010/835",
+  "DU/2010/857",
+  "DU/2010/941",
+  "DU/2010/963",
+  "DU/2010/992",
+  "DU/2010/1040",
+  "DU/2010/1117",
+  "DU/2010/1131",
+  "DU/2010/1228",
+  "DU/2010/1395"
+ ],
+ "chars": 870294,
+ "secs": 375,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 311468,
+  "completion_tokens": 40767,
+  "total_tokens": 352235,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 39567
+  }
+ },
+ "usd": 0.0515303,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/2010/857\", \"type\": \"kolizja\", \"units\": [\"art. 38a\", \"art. 38a\"], \"quotes\": [\"Art. 38a. Uprawianie sportu na boiskach, kortach, bieżniach, lodowiskach, siłowniach plenerowych, skateparkach, rolkowiskach i pumptrackach stanowi powszechne korzystanie ze środowiska\", \"Art. 38a. Sędzia sportowy, który wykonuje zadania związane z prowadzeniem współzawodnictwa sportowego organizowanego przez:\"], \"why\": \"W tekście są dwa różne artykuły o tym samym oznaczeniu art. 38a: pierwszy dotyczy powszechnego korzystania ze środowiska, drugi ochrony prawnej sędziego sportowego. Oznaczenie art. 38a nie identyfikuje jednoznacznie jednostki, co czyni niejednoznacznymi wszelkie odesłania do niego i nowelizacje.\", \"confidence\": 0.85}, {\"eli\": \"DU/2010/857\", \"type\": \"odeslanie\", \"units\": [\"art. 45a ust. 6\", \"art. 45a ust. 5 pkt 4\", \"art. 45a ust. 4\"], \"quotes\": [\"Wymogów, o których mowa w ust. 4 pkt 4, nie stosuje się do osoby posiadającej stopień doktora habilitowanego nauk prawnych.\", \"posiada wyższe wykształcenie prawnicze i zdała egzamin sędziowski, prokuratorski, radcowski, adwokacki lub notarialny.\"], \"why\": \"Art. 45a ust. 4 dotyczy wyłącznie liczby arbitrów i kadencji Trybunału i nie ma punktów; wymóg wykształcenia prawniczego i egzaminu jest w ust. 5 pkt 4. Odesłanie „ust. 4 pkt 4” wskazuje jednostkę nieistniejącą o innej treści niż ta, o którą chodzi.\", \"confidence\": 0.8}, {\"eli\": \"DU/2010/619\", \"type\": \"pojecie\", \"units\": [\"art. 28 ust. 5\", \"art. 32\"], \"quotes\": [\"Rada kuratorów właściwego wydziału wybiera ze swojego grona przewodniczącego i jego zastępcę.\", \"wysokość wynagrodzenia prezesów oddziałów oraz przewodniczących i wiceprzewodniczących rad kuratorów\"], \"why\": \"Ta sama funkcja w radzie kuratorów jest raz nazwana „zastępcą przewodniczącego” (art. 28 ust. 5), a raz „wiceprzewodniczącym” (art. 32); ustawa nie definiuje, czy chodzi o jedno stanowisko, ani nie ustanawia odrębnego „wiceprzewodniczącego”.\", \"confidence\": 0.45}, {\"eli\": \"DU/2010/675\", \"type\": \"liczby\", \"units\": [\"art. 29k ust. 1\"], \"quotes\": [\"w niewięcej niż 50 000 punktach adresowych\", \"w niemniej niż 50 000 punktach adresowych\"], \"why\": \"Progi pokrywają się dokładnie przy 50 000 punktów adresowych: podmiot mający ich dokładnie 50 000 spełnia oba opisane przypadki, którym ust. 1 przypisuje różne tryby i terminy przekazywania oraz aktualizowania danych (do 10. dnia kolejnego miesiąca albo w każdy piątek).\", \"confidence\": 0.45}, {\"eli\": \"DU/2010/1131\", \"type\": \"kolizja\", \"units\": [\"art. 12a ust. 3 pkt 2\", \"art. 12f ust. 2\"], \"quotes\": [\"ukończyła 13. rok życia i przy składaniu wniosku o wydanie dowodu osobistego zgodę na zamieszczenie tego certyfikatu wyrazili jedno z rodziców, opiekun lub kurator tej osoby\", \"W przypadku dowodu osobistego wydanego osobie, która nie ukończyła 18. roku życia, datą początkową ważności certyfikatu podpisu osobistego jest data ukończenia 18. roku życia przez posiadacza dowodu osobistego.\"], \"why\": \"Art. 12a ust. 3 pkt 2 pozwala zamieścić certyfikat podpisu osobistego osobie, która ukończyła 13 lat (za zgodą rodzica/opiekuna), a art. 12f ust. 2 przesuwa początek ważności tego certyfikatu do 18. roku życia - certyfikat zamieszczony u 13-latka byłby przez kilka lat nieważny, co podważa sens pierwszego z przepisów.\", \"confidence\": 0.42}]"
+}

@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1997/555",
+ "effort": "high",
+ "chars": 747590,
+ "secs": 1181,
+ "finish": "length",
+ "usage": {
+  "prompt_tokens": 262078,
+  "completion_tokens": 64000,
+  "total_tokens": 326078,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 64000
+  }
+ },
+ "usd": 0.058207800000000004,
+ "reasoning_chars": 320350,
+ "content": ""
+}

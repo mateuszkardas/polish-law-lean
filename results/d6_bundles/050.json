@@ -1,0 +1,34 @@
+{
+ "bundle": 50,
+ "elis": [
+  "DU/2010/44",
+  "DU/2010/226",
+  "DU/2010/277",
+  "DU/2010/337",
+  "DU/2010/404",
+  "DU/2010/489",
+  "DU/2010/523",
+  "DU/2010/530",
+  "DU/2010/601",
+  "DU/2010/616",
+  "DU/2010/617",
+  "DU/2010/618"
+ ],
+ "chars": 972168,
+ "secs": 290,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 340713,
+  "completion_tokens": 32657,
+  "total_tokens": 373370,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 31859
+  }
+ },
+ "usd": 0.0503998,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2010/523\",\"type\":\"odeslanie\",\"units\":[\"art. 258 ust. 1\",\"art. 237 ust. 2\"],\"quotes\":[\"Przepis art. 237 ust. 2 stosuje się odpowiednio.\",\"2. (uchylony)\"],\"why\":\"Art. 258 ust. 1 nakazuje odpowiednie stosowanie art. 237 ust. 2, który w tym samym akcie jest oznaczony jako uchylony; odesłanie prowadzi zatem do nieistniejącej normy.\",\"confidence\":0.95},{\"eli\":\"DU/2010/523\",\"type\":\"odeslanie\",\"units\":[\"art. 24 ust. 4 pkt 3\",\"art. 2 ust. 2 pkt 9\"],\"quotes\":[\"wobec których kary, środki karne i środki zabezpieczające są wykonywane w systemie dozoru elektronicznego – w zakresie niezbędnym do wykonania zadania, o którym mowa w art. 2 ust. 2 pkt 9\",\"realizacja czynności wykonywanych przez podmioty, o których mowa w art. 43g § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy\"],\"why\":\"Przepis o przetwarzaniu danych osób objętych dozorem elektronicznym odsyła do zadania z art. 2 ust. 2 pkt 9, które dotyczy czynności podmiotów z art. 43g k.k.w., a nie dozoru elektronicznego.\",\"confidence\":0.9},{\"eli\":\"DU/2010/616\",\"type\":\"liczby\",\"units\":[\"art. 12 ust. 1\",\"art. 13 ust. 2\"],\"quotes\":[\"dziesięciu członków powołanych spośród kandydatów wskazanych przez środowiska naukowe\",\"dziesięciu członków powołanych spośród aktywnych zawodowo kandydatów wskazanych przez środowiska społeczno-gospodarcze i finansowe\",\"dwunastu członków wskazanych przez ministrów właściwych do spraw\",\"co 2 lata następuje wymiana piętnastu członków Rady\"],\"why\":\"Art. 12 ust. 1 daje Radzie 10+10+12=32 członków, a art. 13 ust. 2 przewiduje co 2 lata wymianę 15, podczas gdy połowa składu wynosi 16; tekst nie zawiera reguły wyjaśniającej ten podział.\",\"confidence\":0.8},{\"eli\":\"DU/2010/523\",\"type\":\"liczby\",\"units\":[\"art. 208f ust. 1 pkt 1\",\"art. 208f ust. 1 pkt 2\"],\"quotes\":[\"25 lat służby, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie\",\"28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie\"],\"why\":\"Przy dokładnie 28 latach i 6 miesiącach służby dosłownie spełnione są oba progi: pierwszy obejmuje „niewięcej niż” ten okres, drugi zaczyna się od tego okresu; ustawa nie rozstrzyga, które świadczenie wówczas przysługuje.\",\"confidence\":0.7}]"
+}

@@ -1,0 +1,21 @@
+{
+ "eli": "DU/2022/655",
+ "effort": "high",
+ "chars": 981974,
+ "secs": 1362,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 338903,
+  "completion_tokens": 75074,
+  "total_tokens": 413977,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 73698
+  }
+ },
+ "usd": 0.0714273,
+ "reasoning_chars": 349134,
+ "content": "[{\"type\":\"kolizja\",\"units\":[\"art. 386 ust. 3 pkt 1\",\"art. 386 ust. 3 pkt 2\"],\"quotes\":[\"żołnierzy posiadających stopień wojskowy szeregowych lub podoficerów – będący podoficerem w stopniu wojskowym plutonowego (bosmanmata) lub wyższym\",\"oficerów młodszych lub żołnierzy, o których mowa w pkt 1 – będący oficerem młodszym\"],\"why\":\"Dla tych samych żołnierzy (szeregowych lub podoficerów) pkt 1 dopuszcza rzecznika będącego podoficerem, a pkt 2 wymaga oficera młodszego. Brak reguły kolizyjnej rozstrzygającej, który wymóg stosować.\",\"confidence\":0.95},{\"type\":\"odeslanie\",\"units\":[\"art. 105 ust. 5\",\"art. 228 ust. 1 pkt 6\"],\"quotes\":[\"art. 228 ust. 1 pkt 1, 2 i 6–10\",\"6) (uchylony)\"],\"why\":\"Przepis odsyła do art. 228 ust. 1 pkt 6, który w tym samym akcie jest oznaczony jako uchylony.\",\"confidence\":0.95},{\"type\":\"odeslanie\",\"units\":[\"art. 232 ust. 1\",\"art. 228 ust. 1 pkt 6\"],\"quotes\":[\"art. 228 ust. 1 pkt 1 i 6\",\"6) (uchylony)\"],\"why\":\"Przepis odsyła do art. 228 ust. 1 pkt 6, który w tym samym akcie jest oznaczony jako uchylony.\",\"confidence\":0.95},{\"type\":\"odeslanie\",\"units\":[\"art. 472 ust. 11\",\"art. 472 ust. 8\",\"art. 472 ust. 7\"],\"quotes\":[\"funduszu na zapomogi dla byłych żołnierzy innych niż żołnierze zawodowi, o którym mowa w ust. 8\",\"Fundusz na nagrody i zapomogi dla byłych żołnierzy innych niż żołnierze zawodowi tworzy się na dany rok kalendarzowy\"],\"why\":\"Fundusz dla byłych żołnierzy jest tworzony w ust. 7; ust. 8 dotyczy wyodrębnienia środków funduszu dla żołnierzy innych niż zawodowi, a nie funduszu dla byłych żołnierzy.\",\"confidence\":0.9},{\"type\":\"kolizja\",\"units\":[\"art. 200 ust. 1a\",\"art. 450 ust. 1\"],\"quotes\":[\"W okresie dyspozycji żołnierzowi przysługują uposażenie i należności pieniężne według posiadanego stopnia wojskowego w najniższej grupie uposażenia określonej dla tego stopnia\",\"W okresie pozostawania w dyspozycji albo urlopu żołnierz zawodowy otrzymuje, z zastrzeżeniem art. 454 ust. 1–9, uposażenie zasadnicze wraz z dodatkami o charakterze stałym, należne na ostatnio zajmowanym stanowisku służbowym\"],\"why\":\"Dla żołnierza pozostającego w dyspozycji art. 200 ust. 1a przewiduje najniższą grupę uposażenia według stopnia, a art. 450 ust. 1 – uposażenie z ostatniego stanowiska. Art. 450 nie wyłącza wyraźnie art. 200 ust. 1a.\",\"confidence\":0.85},{\"type\":\"kolizja\",\"units\":[\"art. 95 ust. 8\",\"art. 228 ust. 1 pkt 7\"],\"quotes\":[\"zostaje z mocy prawa zwolniony z zawodowej służby wojskowej z dniem skreślenia z ewidencji tej uczelni, szkoły, centrum lub ośrodka, o ile nie wyrazi chęci dalszego pełnienia zawodowej służby wojskowej\",\"skreślenia żołnierza zawodowego w trakcie kształcenia, o którym mowa w art. 95 ust. 4, z listy kształconych z uwagi na niespełnienie wymogów określonych w regulaminie nauki lub studiów\"],\"why\":\"Art. 95 ust. 8 czyni zwolnienie z mocy prawa (chyba że żołnierz chce dalej służyć), a art. 228 ust. 1 pkt 7 przewiduje zwolnienie fakultatywne za ten sam rodzaj skreślenia. Brak reguły pierwszeństwa.\",\"confidence\":0.65},{\"type\":\"kolizja\",\"units\":[\"art. 186 ust. 1 pkt 3\",\"art. 186 ust. 1 pkt 4\"],\"quotes\":[\"w korpusach podoficerów i szeregowych – Szef Sztabu Generalnego Wojska Polskiego, dowódcy rodzajów Sił Zbrojnych, dowódcy wojsk, Komendant Główny Żandarmerii Wojskowej i Dowódca Garnizonu Warszawa, oraz Szef Inspektoratu Wsparcia Sił Zbrojnych w podległych jednostkach wojskowych\",\"w korpusie szeregowych – dowódca jednostki wojskowej zajmujący stanowisko służbowe zaszeregowane do stopnia etatowego co najmniej pułkownika (komandora), w podległych jednostkach wojskowych\"],\"why\":\"W tej samej sprawie powołania szeregowego w jednostce podległej dowódcy z pkt 3 właściwe są równocześnie organ z pkt 3 i dowódca jednostki z pkt 4. Brak reguły kolizyjnej.\",\"confidence\":0.6}]"
+}

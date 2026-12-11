@@ -1,0 +1,37 @@
+{
+ "bundle": 45,
+ "elis": [
+  "DU/2007/1280",
+  "DU/2007/1363",
+  "DU/2007/1365",
+  "DU/2007/1367",
+  "DU/2007/1378",
+  "DU/2007/1379",
+  "DU/2008/224",
+  "DU/2008/225",
+  "DU/2008/226",
+  "DU/2008/227",
+  "DU/2008/228",
+  "DU/2008/258",
+  "DU/2008/274",
+  "DU/2008/300",
+  "DU/2008/401"
+ ],
+ "chars": 328655,
+ "secs": 212,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 118989,
+  "completion_tokens": 31355,
+  "total_tokens": 150344,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 30144
+  }
+ },
+ "usd": 0.0275764,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2007/1367\",\"type\":\"liczby\",\"units\":[\"art. 4 ust. 1\",\"art. 4 ust. 2\"],\"quotes\":[\"Prawo do nieodpłatnego nabycia akcji spółki konsolidującej powstaje po upływie sześciu miesięcy od dnia powstania prawa do nieodpłatnego nabycia akcji spółki konsolidowanej\",\"Termin do składania oświadczeń o zamiarze nieodpłatnego nabycia akcji spółki konsolidującej rozpoczyna się w dniu powstania prawa do nieodpłatnego nabycia akcji spółki konsolidowanej i kończy się z upływem trzech miesięcy od dnia jego rozpoczęcia\"],\"why\":\"Termin na złożenie oświadczenia (3 miesiące od powstania prawa w spółce konsolidowanej) upływa, zanim w ogóle powstanie prawo do akcji spółki konsolidującej (po 6 miesiącach), a niezłożenie oświadczenia powoduje utratę tego prawa.\",\"confidence\":0.8},{\"eli\":\"DU/2007/1367\",\"type\":\"liczby\",\"units\":[\"art. 5 ust. 2\",\"art. 5 ust. 3\"],\"quotes\":[\"bieg terminu na składanie oświadczeń rozpoczyna się po upływie sześciu miesięcy od dnia wejścia w życie ustawy\",\"Prawo do zamiany, o którym mowa w ust. 1, powstaje po upływie dwunastu miesięcy od dnia wejścia w życie ustawy i wygasa z upływem dwunastu miesięcy od dnia powstania\"],\"why\":\"Przy odpowiednim zastosowaniu art. 4 ust. 2 termin na oświadczenia trwa od 6. do 9. miesiąca od wejścia w życie, a prawo do zamiany powstaje dopiero po 12 miesiącach; oświadczenie trzeba złożyć przed powstaniem prawa.\",\"confidence\":0.65},{\"eli\":\"DU/2007/1379\",\"type\":\"liczby\",\"units\":[\"art. 4 ust. 2\",\"art. 4a ust. 1\",\"art. 4a ust. 2\"],\"quotes\":[\"Przedsiębiorstwo górnicze dokonuje spłaty zobowiązań, o których mowa w ust. 1, do dnia 31 grudnia 2015 r. w równych ratach miesięcznych\",\"Od dnia 1 stycznia 2016 r. do dnia 31 grudnia 2017 r. następuje spłata zobowiązań, o których mowa w art. 4 ust. 1, wraz z odsetkami w miesięcznych ratach\"],\"why\":\"Art. 4 ust. 2 wyznacza koniec spłaty na 31 grudnia 2015 r., a art. 4a przewiduje odroczenie do tej samej daty i następnie spłatę w latach 2016–2017; brak reguły kolizyjnej wskazującej, który termin obowiązuje.\",\"confidence\":0.55},{\"eli\":\"DU/2007/1280\",\"type\":\"kolizja\",\"units\":[\"art. 2 ust. 2\",\"art. 19 pkt 4\"],\"quotes\":[\"nieposiadającej zezwolenia na pobyt stały na terytorium Rzeczypospolitej Polskiej, lub\",\"wnioskodawca nabył obywatelstwo polskie albo uzyskał zezwolenie na pobyt stały na terytorium Rzeczypospolitej Polskiej\"],\"why\":\"Art. 2 ust. 2 wymienia brak zezwolenia na pobyt stały jako jeden z alternatywnych warunków (połączonych „lub”), co pozwalałoby przyznać Kartę osobie mającej taki pobyt, gdy nie ma obywatelstwa polskiego, a art. 19 pkt 4 nakazuje odmowę w razie uzyskania pobytu stałego.\",\"confidence\":0.45},{\"eli\":\"DU/2007/1378\",\"type\":\"kolizja\",\"units\":[\"art. 30 ust. 1\",\"art. 30 ust. 2\"],\"quotes\":[\"Organ właściwy dłużnika może umorzyć należności, o których mowa w art. 28 ust. 1 pkt 1, 2 i 4 ustawy, w łącznej wysokości\",\"Organ właściwy wierzyciela może na wniosek dłużnika alimentacyjnego umorzyć jego należności z tytułu wypłaconych świadczeń z funduszu alimentacyjnego łącznie z odsetkami w całości lub w części\"],\"why\":\"Te same należności z funduszu alimentacyjnego (art. 28 ust. 1 pkt 1) może umarzać według różnych kryteriów organ właściwy dłużnika (30/50/100 % za 3/5/7 lat skutecznej egzekucji) oraz organ właściwy wierzyciela (w dowolnej wysokości według uznania), bez reguły pierwszeństwa.\",\"confidence\":0.4}]"
+}

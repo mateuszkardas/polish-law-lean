@@ -1,0 +1,32 @@
+{
+ "bundle": 66,
+ "elis": [
+  "DU/2015/1916",
+  "DU/2015/1925",
+  "DU/2015/1926",
+  "DU/2015/1994",
+  "DU/2015/2292",
+  "DU/2016/64",
+  "DU/2016/65",
+  "DU/2016/68",
+  "DU/2016/177",
+  "DU/2016/178"
+ ],
+ "chars": 996940,
+ "secs": 738,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 351545,
+  "completion_tokens": 79977,
+  "total_tokens": 431522,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 78809
+  }
+ },
+ "usd": 0.075143,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2015/1926\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 44 ust. 3 pkt 1 i 2 w związku z art. 44 ust. 2 pkt 3\"],\n    \"quotes\": [\n      \"lit. a, c, d, f–h, j oraz k – opłaty są pobierane za ocenę kompletności wniosku oraz za jego ocenę merytoryczną\",\n      \"lit. b, e oraz h – wysokość opłaty jest uzależniona od zakresu oceny (pełna albo niepełna ocena wniosku)\"\n    ],\n    \"why\": \"Czynność z ust. 2 pkt 3 lit. h (odnowienie pozwolenia na taki sam produkt) jest wymieniona w obu kategoriach, którym przypisano różne zasady ustalania opłaty (opłata za ocenę kompletności i merytoryczną versus opłata zależna od zakresu oceny). Przepis nie zawiera reguły kolizyjnej, więc nie wiadomo, którą wysokość opłaty zastosować.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2016/64\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 104 ust. 5\"],\n    \"quotes\": [\n      \"dostosować kwalifikację, o której mowa w ust. 3, do wymogów, o których mowa w art. 38 ust. 1 i art. 39\",\n      \"Art. 39. (uchylony)\"\n    ],\n    \"why\": \"Przepis nakłada obowiązek dostosowania kwalifikacji do wymogów art. 39, który w tym tekście został uchylony, więc odesłanie prowadzi do nieistniejącej jednostki i obowiązku nie da się zrealizować.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/2015/1994\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 49 ust. 5\", \"art. 51 ust. 1\", \"art. 58 ust. 1\", \"art. 35 ust. 7\", \"art. 43 ust. 1\"],\n    \"quotes\": [\n      \"PESFZ organizuje CEM.\",\n      \"Potwierdzeniem złożenia PESFZ jest dyplom wydany przez dyrektora CEM.\",\n      \"na podstawie opinii sporządzonej przez dyrektora Centrum Medycznego Kształcenia Podyplomowego, zwanego dalej „CMKP”\",\n      \"Rejestr fizjoterapeutów odbywających szkolenie specjalizacyjne jest prowadzony przez dyrektora CMKP\"\n    ],\n    \"why\": \"Skrót „CEM” jest używany w całym rozdziale o kształceniu podyplomowym (organizacja egzaminu, konto, strona internetowa, wydawanie dyplomów), ale nigdzie nie został zdefiniowany, a funkcje przypisane CEM pełni według innych przepisów CMKP. Ten sam organ występuje więc pod dwoma oznaczeniami, z których jedno nie ma podstawy w tekście.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/2015/1994\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 41 ust. 5\", \"art. 41 ust. 9\"],\n    \"quotes\": [\n      \"o weryfikację postępowania kwalifikacyjnego, w terminie 20 dni od dnia ogłoszenia na stronie internetowej tego organu listy\",\n      \"o weryfikację postępowania kwalifikacyjnego, w terminie 7 dni od dnia przekazania zawiadomienia, o którym mowa w ust. 8\"\n    ],\n    \"why\": \"Dla tego samego wnioskodawcy (niezakwalifikowanego) i tej samej czynności weryfikacji postępowania kwalifikacyjnego ustawa przewiduje dwa różne terminy (20 dni od listy i 7 dni od zawiadomienia) oraz dwa odrębne tryby, bez wskazania, który stosować.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2016/64\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 104 ust. 6\"],\n    \"quotes\": [\n      \"Przepisów art. 29–34 nie stosuje się.\",\n      \"Art. 30. (uchylony)\"\n    ],\n    \"why\": \"Zakres wyłączenia obejmuje art. 30–34, które są w tym tekście oznaczone jako uchylone; odesłanie obejmuje więc jednostki, które nie istnieją, a jego faktyczny skutek ogranicza się do art. 29.\",\n    \"confidence\": 0.45\n  }\n]"
+}

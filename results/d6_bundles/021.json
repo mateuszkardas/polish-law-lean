@@ -1,0 +1,37 @@
+{
+ "bundle": 21,
+ "elis": [
+  "DU/1998/1016",
+  "DU/1998/1117",
+  "DU/1998/1118",
+  "DU/1998/1125",
+  "DU/1999/1",
+  "DU/1999/96",
+  "DU/1999/321",
+  "DU/1999/412",
+  "DU/1999/438",
+  "DU/1999/548",
+  "DU/1999/549",
+  "DU/1999/636",
+  "DU/1999/688",
+  "DU/1999/689",
+  "DU/1999/690"
+ ],
+ "chars": 781765,
+ "secs": 545,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 281760,
+  "completion_tokens": 66281,
+  "total_tokens": 348041,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 63979
+  }
+ },
+ "usd": 0.0613165,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/1998/1118\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 55a ust. 2\", \"art. 55a ust. 3\", \"art. 27\"],\n    \"quotes\": [\n      \"określonego w art. 27 ust. 2 i 3\",\n      \"Art. 27. Ubezpieczonym urodzonym przed dniem 1 stycznia 1949 r. przysługuje emerytura, jeżeli spełnili łącznie następujące warunki:\",\n      \"1) osiągnęli wiek emerytalny wynoszący co najmniej 60 lat dla kobiet i co najmniej 65 lat dla mężczyzn;\"\n    ],\n    \"why\": \"Art. 27 nie ma ustępów – to jedno zdanie z punktami 1 i 2, a ust. 2 i 3 w ogóle nie występują w tekście. Odesłanie w art. 55a ust. 2 i 3 wskazuje więc jednostkę, która nie istnieje.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/1998/1016\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 52a pkt 5\", \"art. 52aa pkt 3\", \"art. 52b ust. 2\"],\n    \"quotes\": [\n      \"5) (utracił moc)\",\n      \"przygotowywanie katalogów, o których mowa w art. 52a pkt 5–8\",\n      \"W katalogu, o którym mowa w art. 52a pkt 5, zamieszcza się ponadto informację o wniosku, o którym mowa w art. 52d ust. 2.\"\n    ],\n    \"why\": \"Art. 52a pkt 5 utracił moc, a inne przepisy tej samej ustawy nadal nakazują przygotowywanie i uzupełnianie katalogu z tego punktu, odsyłając wprost do uchylonej jednostki.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/1999/1\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 2 ust. 1\", \"art. 1 ust. 1\"],\n    \"quotes\": [\n      \"oprócz podmiotów, o których mowa w art. 88 § 1 ustawy wymienionej w art. 1 ust. 1\",\n      \"nie stosuje się, do dnia 31 grudnia 2002 r., przepisów o przedawnieniu w postępowaniu dyscyplinarnym dotyczącym sędziów\"\n    ],\n    \"why\": \"Art. 1 ust. 1 nie wymienia żadnej ustawy ani jej art. 88 § 1 – reguluje wyłącznie przedawnienie w postępowaniu dyscyplinarnym sędziów. Odesłanie w art. 2 ust. 1 wskazuje więc jednostkę, której w tym akcie nie ma.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/1998/1118\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 87 ust. 5a pkt 1\", \"art. 85 ust. 5\", \"art. 85 ust. 6\"],\n    \"quotes\": [\n      \"emerytury wojskowej lub policyjnej, o której mowa w art. 85 ust. 5\",\n      \"Emerytury przysługującej z Funduszu nie podwyższa się do kwoty najniższej emerytury, jeżeli przysługuje ona osobie, która ma ustalone prawo do emerytury wojskowej\"\n    ],\n    \"why\": \"Art. 85 ust. 5 dotyczy świadczeń przyznanych na podstawie umów międzynarodowych, a emerytura wojskowa lub policyjna jest uregulowana w art. 85 ust. 6. Odesłanie w art. 87 ust. 5a pkt 1 prowadzi do jednostki o innej treści.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/1998/1118\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 175 ust. 1\", \"art. 123\"],\n    \"quotes\": [\n      \"art. 123, 124 i 125 stosuje się odpowiednio\",\n      \"Art. 123. (uchylony)\"\n    ],\n    \"why\": \"Art. 175 ust. 1 nakazuje odpowiednio stosować m.in. art. 123, który w tym samym tekście jest oznaczony jako (uchylony). Odesłanie obejmuje jednostkę, która nie obowiązuje.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/1998/1118\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 180 ust. 7 pkt 2\", \"art. 110\", \"art. 111\"],\n    \"quotes\": [\n      \"stosuje się odpowiednio art. 110 lub art. 111\",\n      \"Art. 110. (uchylony)\"\n    ],\n    \"why\": \"Art. 180 ust. 7 pkt 2 odsyła alternatywnie do art. 110 lub art. 111, tymczasem art. 110 jest w tym tekście uchylony – pozostaje tylko art. 111.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/1999/321\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 19a ust. 4\", \"art. 19a ust. 1\", \"art. 19a ust. 3\"],\n    \"quotes\": [\n      \"Do projektu stanowiska, o którym mowa w ust. 1, członkowie komisji mogą zgłaszać poprawki w formie pisemnej.\",\n      \"King. 1. Komisja sporządza sprawozdanie ze swojej działalności.\",\n      \"Przewodniczący komisji opracowuje i przedkłada komisji projekt jej stanowiska.\"\n    ],\n    \"why\": \"Ust. 1 mówi o sprawozdaniu, a nie o stanowisku; projekt stanowiska przedkłada komisji przewodniczący zgodnie z ust. 3. Poprawki do „projektu stanowiska, o którym mowa w ust. 1” nie mają więc przedmiotu.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/1999/549\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 10 ust. 4 pkt 2 lit. c\", \"art. 10 ust. 4 pkt 2 lit. e\", \"art. 10 ust. 5 pkt 1\"],\n    \"quotes\": [\n      \"pistoletów maszynowych o kalibrze od 6 mm do 12 mm\",\n      \"karabinków samoczynnych o kalibrze od 5,45 mm do 7,62 mm\",\n      \"samoczynnej broni palnej, zdolnej do rażenia celów na odległość\"\n    ],\n    \"why\": \"Art. 10 ust. 4 pkt 2 lit. c i e obejmuje pozwoleniem pistolety maszynowe i karabinki samoczynne, czyli broń samoczynną, a art. 10 ust. 5 pkt 1 zakazuje wydania pozwolenia na samoczynną broń palną zdolną do rażenia celów na odległość, bez wyjątku dla tych kategorii. Brak reguły kolizyjnej rozstrzygającej, który przepis stosować.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/1998/1118\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 62 ust. 1 pkt 4\", \"art. 24 ust. 1\", \"art. 103 ust. 2\"],\n    \"quotes\": [\n      \"do dnia, w którym rencista osiągnąłby wiek emerytalny 60 lat\",\n      \"co najmniej 60 lat dla kobiet i co najmniej 65 lat dla mężczyzn\"\n    ],\n    \"why\": \"Art. 24 ust. 1 (i art. 103 ust. 2) różnicuje wiek emerytalny: 60 lat dla kobiet i 65 dla mężczyzn, a art. 62 ust. 1 pkt 4 przy ustalaniu okresu brakującego do 25 lat przyjmuje jeden wiek 60 lat dla wszystkich. Dla mężczyzny oba przepisy wskazują różne daty końcowe.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/1998/1016\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 1 pkt 1 lit. a\", \"art. 2a\"],\n    \"quotes\": [\n      \"w okresie od dnia 8 listopada 1917 r. do dnia 31 lipca 1990 r.\",\n      \"w latach 1925–1950\"\n    ],\n    \"why\": \"Art. 1 pkt 1 lit. a obejmuje dokumenty dotyczące zbrodni ukraińskich nacjonalistów popełnionych w okresie 8 listopada 1917 r. – 31 lipca 1990 r., a art. 2a definiuje te zbrodnie jako czyny z lat 1925–1950. Zakres czasowy definicji nie pokrywa się z zakresem czasowym przepisu, do którego jest stosowana.\",\n    \"confidence\": 0.35\n  }\n]"
+}

@@ -1,0 +1,37 @@
+{
+ "bundle": 44,
+ "elis": [
+  "DU/2007/590",
+  "DU/2007/659",
+  "DU/2007/849",
+  "DU/2007/850",
+  "DU/2007/859",
+  "DU/2007/905",
+  "DU/2007/1019",
+  "DU/2007/1031",
+  "DU/2007/1032",
+  "DU/2007/1033",
+  "DU/2007/1170",
+  "DU/2007/1206",
+  "DU/2007/1207",
+  "DU/2007/1219",
+  "DU/2007/1237"
+ ],
+ "chars": 701880,
+ "secs": 574,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 254177,
+  "completion_tokens": 66564,
+  "total_tokens": 320741,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 64062
+  }
+ },
+ "usd": 0.0586997,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2007/1170\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 43\", \"art. 46\"],\n    \"quotes\": [\"w terminie do dnia 1 września 2007 r.\", \"Ustawa wchodzi w życie z dniem ogłoszenia\"],\n    \"why\": \"Art. 43 nakłada na centralny organ techniczny KSI obowiązek utworzenia i uruchomienia systemu do 1 września 2007 r., a art. 46 stanowi, że ustawa wchodzi w życie z dniem ogłoszenia, który nastąpił 14 września 2007 r. (przypis 9). Termin wykonania obowiązku upływa więc przed dniem wejścia w życie przepisu, który go ustanawia.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2007/1219\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 8 ust. 1\", \"art. 8 ust. 2\", \"art. 8 ust. 3\"],\n    \"quotes\": [\"1. (uchylony)\", \"uprawnienia, o których mowa w ust. 1, wykonuje wyłącznie prezydent miasta\"],\n    \"why\": \"Art. 8 ust. 1 został uchylony, a ust. 2 i ust. 3 nadal odsyłają do „uprawnień, o których mowa w ust. 1”. Odesłanie prowadzi do jednostki, która w tekście nie istnieje.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2007/905\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 42 ust. 1\", \"art. 42 ust. 4\"],\n    \"quotes\": [\"wartości niematerialnych i prawnych, o których mowa w art. 1\"],\n    \"why\": \"Art. 42 ust. 4 mówi o odpisach z tytułu zużycia środków trwałych opisanych w ust. 1, a odsyła do art. 1, który określa jedynie zakres regulacji ustawy. Odesłanie powinno wskazywać ust. 1.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/2007/1170\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 16 ust. 2 pkt 1\", \"art. 27 ust. 1 pkt 9\", \"art. 27 ust. 1 pkt 10\"],\n    \"quotes\": [\"dostępu do wykazu zarejestrowanych przypadków, o których mowa w art. 27 ust. 1 pkt 10\"],\n    \"why\": \"Rejestrowanie wszystkich przypadków dostępu do danych reguluje art. 27 ust. 1 pkt 9 (i wydane do niego rozporządzenie z art. 28), natomiast pkt 10 dotyczy współdziałania z organami w zakresie zgodności, dokładności i aktualności wpisów. Odesłanie wskazuje jednostkę o innej treści.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/2007/1170\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 44\", \"art. 25 ust. 3\", \"art. 25 ust. 11\"],\n    \"quotes\": [\"w przepisach wydanych na podstawie art. 25 ust. 3\"],\n    \"why\": \"Rozporządzenie o sposobie przeprowadzania szkoleń wydawane jest na podstawie art. 25 ust. 11. Art. 25 ust. 3 dotyczy nadawania uprawnień użytkownikowi indywidualnemu i prowadzenia ewidencji, nie zawiera upoważnienia do wydania przepisów wykonawczych.\",\n    \"confidence\": 0.65\n  },\n  {\n    \"eli\": \"DU/2007/859\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 13 ust. 1\", \"art. 13 ust. 2\", \"art. 13 ust. 3\"],\n    \"quotes\": [\"Kopie zezwolenia, o którym mowa w ust. 1\"],\n    \"why\": \"Zezwolenie wstępne jest udzielane w art. 13 ust. 2; art. 13 ust. 1 dotyczy wyłącznie właściwości Głównego Inspektora Ochrony Środowiska do spraw określonych w art. 14 rozporządzenia nr 1013/2006. W ust. 1 nie ma mowy o żadnym zezwoleniu.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/2007/905\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 28 ust. 1 pkt 4\", \"art. 44\"],\n    \"quotes\": [\"kosztów nieodebranego paliwa gazowego, o których mowa w art. 44 ust. 1\"],\n    \"why\": \"Art. 44 nie ma wyodrębnionych ustępów – składa się z jednego zdania wraz ze wzorem. Odesłanie do „art. 44 ust. 1” wskazuje jednostkę, która w tekście nie istnieje.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/2007/590\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 34 ust. 1\", \"art. 34 ust. 2\", \"art. 5\", \"art. 6\"],\n    \"quotes\": [\"Plany, o których mowa w art. 5 ust. 1 i art. 6 ust. 2\", \"map, o których mowa w art. 5 ust. 2 pkt 1 lit. a\"],\n    \"why\": \"Art. 5 oraz art. 6 (a także ich ustępy) są w niniejszym tekście oznaczone jako uchylone. Art. 34 nakłada jednak obowiązek sporządzenia planów, których te uchylone przepisy już nie regulują.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2007/1033\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 3 ust. 1 pkt 2\", \"art. 12 pkt 5\", \"art. 10 pkt 5\"],\n    \"quotes\": [\"w przepisach wydanych na podstawie art. 12 pkt 5 o dopuszczalnych rodzajach zanieczyszczeń i wartościach tych zanieczyszczeń\"],\n    \"why\": \"Art. 12 pkt 5 upoważnia do określenia typów wapna nawozowego i szczegółowych wymagań jakościowych dla tych typów (tak też art. 30 ust. 2 pkt 3), a dopuszczalne rodzaje i wartości zanieczyszczeń nawozów określa art. 10 pkt 5. Opis przedmiotu odesłania nie odpowiada treści wskazanej jednostki.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2007/905\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 11a ust. 1\", \"art. 11b ust. 1\"],\n    \"quotes\": [\"Stawki opłaty przejściowej od dnia 1 stycznia 2017 r. na miesiąc wynoszą netto:\", \"Stawki opłaty przejściowej od dnia 1 stycznia 2019 r. na miesiąc wynoszą netto:\"],\n    \"why\": \"Oba przepisy obowiązują bez daty końcowej i ustalają różne stawki dla tych samych grup odbiorców (np. 6,50 zł i 0,33 zł dla odbiorców z art. 10 ust. 1 pkt 1 lit. c). Od 1 stycznia 2019 r. jednocześnie obowiązują dwa sprzeczne zestawy stawek, a tekst nie zawiera reguły kolizyjnej.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2007/1033\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 49 ust. 1\", \"art. 18 ust. 1\"],\n    \"quotes\": [\"podmioty, o których mowa w art. 18 ust. 1, przechowują gnojówkę i gnojowicę\"],\n    \"why\": \"Art. 18 w niniejszym tekście jest w całości oznaczony jako uchylony, więc odesłanie do jego ust. 1 nie ma desygnatu. Art. 50 nadal penalizuje przechowywanie gnojówki niezgodne z art. 49.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2007/905\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 24 ust. 4\", \"art. 24 ust. 5\", \"art. 24 ust. 6 pkt 1\"],\n    \"quotes\": [\"kwotę zaliczki ogłoszoną przez Prezesa URE, o której mowa w ust. 5\", \"Obliczoną zaktualizowaną na dany rok „i” kwotę kosztów osieroconych Prezes URE ogłasza\"],\n    \"why\": \"Ust. 5 nakazuje ogłosić zaktualizowaną kwotę kosztów osieroconych, a ust. 6 pkt 1 nazywa tę samą ogłoszoną wielkość „kwotą zaliczki”. Ten sam termin oznaczony jest więc raz jako koszty osierocone, a raz jako zaliczka, bez przepisu, który by te pojęcia utożsamiał.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2007/905\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 61\", \"art. 16\"],\n    \"quotes\": [\"Informacje, o których mowa w art. 16 pkt 1 i 2\"],\n    \"why\": \"Art. 16 został w całości uchylony, a art. 61 nadal zobowiązuje operatora i płatnika do przedstawienia informacji, o których mowa w jego pkt 1 i 2. Odesłanie prowadzi do nieistniejącej jednostki.\",\n    \"confidence\": 0.45\n  }\n]"
+}

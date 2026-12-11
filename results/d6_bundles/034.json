@@ -1,0 +1,34 @@
+{
+ "bundle": 34,
+ "elis": [
+  "DU/2003/2255",
+  "DU/2003/2273",
+  "DU/2004/76",
+  "DU/2004/95",
+  "DU/2004/144",
+  "DU/2004/254",
+  "DU/2004/256",
+  "DU/2004/287",
+  "DU/2004/386",
+  "DU/2004/593",
+  "DU/2004/622",
+  "DU/2004/623"
+ ],
+ "chars": 977952,
+ "secs": 452,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 340277,
+  "completion_tokens": 40318,
+  "total_tokens": 380595,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 39703
+  }
+ },
+ "usd": 0.054186700000000004,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2004/593\",\"type\":\"pojecie\",\"units\":[\"art. 23a ust. 1\",\"art. 23a ust. 2\"],\"quotes\":[\"gromadzi się zanonimizowane informacje o:\",\"gromadzi się informacje o:\",\"1) imieniu i nazwisku;\",\"5) numerze PESEL;\"],\"why\":\"Ten sam rejestr centralny jest opisany raz jako zbiór informacji zanonimizowanych, a raz jako zbiór danych osobowych obejmujących imię, nazwisko i numer PESEL. Opisy te nie dają się pogodzić bez dodatkowej reguły rozdzielenia warstw danych.\",\"confidence\":0.87},{\"eli\":\"DU/2004/95\",\"type\":\"pojecie\",\"units\":[\"art. 19 ust. 1\",\"art. 19 ust. 2\",\"art. 16 ust. 3\"],\"quotes\":[\"okręgowa izba lekarsko-weterynaryjna wyznacza termin do usunięcia uchybień\",\"Okręgowa rada lekarsko-weterynaryjna skreśla z ewidencji\",\"Ewidencję prowadzi właściwa ze względu na siedzibę zakładu leczniczego dla zwierząt okręgowa rada lekarsko-weterynaryjna\"],\"why\":\"Ewidencję prowadzi okręgowa rada, ale art. 19 ust. 1 przyznaje wyznaczanie terminu okręgowej izbie, a ust. 2 nakazuje skreślenie radzie. W tej samej procedurze występują różne podmioty bez wskazania, który jest właściwy.\",\"confidence\":0.62},{\"eli\":\"DU/2004/622\",\"type\":\"kolizja\",\"units\":[\"art. 69 ust. 1 pkt 2 lit. c\",\"art. 69 ust. 1 pkt 4\"],\"quotes\":[\"dyrektor izby administracji skarbowej – jako:\",\"organ odwoławczy od decyzji wydanych przez ten organ w pierwszej instancji\",\"minister właściwy do spraw finansów publicznych – jako organ odwoławczy od decyzji wydanych przez ten organ w pierwszej instancji\"],\"why\":\"Przepisy wskazują dyrektora izby, a w pkt 4 ministra, jako organ odwoławczy od decyzji wydanych przez ten sam organ w pierwszej instancji. Powoduje to, że ten sam organ miałby rozpatrywać odwołanie od własnej decyzji.\",\"confidence\":0.66}]"
+}

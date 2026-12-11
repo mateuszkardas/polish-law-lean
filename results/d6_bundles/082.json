@@ -1,0 +1,37 @@
+{
+ "bundle": 82,
+ "elis": [
+  "DU/2019/1572",
+  "DU/2019/1589",
+  "DU/2019/1622",
+  "DU/2019/1631",
+  "DU/2019/1680",
+  "DU/2019/1696",
+  "DU/2019/1775",
+  "DU/2019/1818",
+  "DU/2019/1820",
+  "DU/2019/1901",
+  "DU/2019/1924",
+  "DU/2019/1967",
+  "DU/2019/2020",
+  "DU/2019/2197",
+  "DU/2019/2200"
+ ],
+ "chars": 901405,
+ "secs": 546,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 325073,
+  "completion_tokens": 54314,
+  "total_tokens": 379387,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 52787
+  }
+ },
+ "usd": 0.0596643,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2019/1572\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 21b ust. 6\"],\n    \"quotes\": [\"o których mowa w ust. 7, nie stosuje się przepisów art. 98 i art. 102\"],\n    \"why\": \"Art. 21b składa się tylko z ust. 1–6, więc odesłanie w ust. 6 do nieistniejącego ust. 7 nie może być wykonane. Z całego kontekstu (emisja skarbowych papierów wartościowych przekazanych ARP) wynika, że chodziło o ust. 1.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2019/1818\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 15\", \"art. 18\", \"art. 21 ust. 4\", \"art. 10 pkt 2-4\"],\n    \"quotes\": [\"porozumienia, o którym mowa w art. 10 pkt 2 i 3\", \"porozumienie, o którym mowa w art. 10 pkt 2 i 4\"],\n    \"why\": \"Art. 10 pkt 3 dotyczy przekazania usług przez miasto centrum (sytuacja z art. 9 ust. 3 pkt 2) i nie ustanawia żadnego porozumienia, a porozumienie ustanawia art. 10 pkt 4 (ust. 1 pkt 3). Art. 15 wskazuje „pkt 2 i 3”, natomiast art. 18 i art. 21 ust. 4 wskazują „pkt 2 i 4”, co oznacza dwa różne oznaczenia tej samej kategorii porozumienia.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/2019/2197\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 55 ust. 4\", \"art. 55 ust. 1 pkt 2 i 3\", \"rozdz. 3\", \"rozdz. 5\"],\n    \"quotes\": [\"dotyczących warunków zatrudnienia i organizacji pracy na statku rybackim, o których mowa w rozdziale 5\", \"warunków pracy i życia na statku rybackim, o których mowa w rozdziale 5\"],\n    \"why\": \"„Warunki zatrudnienia i organizacja pracy” to tytuł Rozdziału 3, a nie Rozdziału 5 („Warunki pracy i życia”). Art. 55 ust. 1 posługuje się tymi określeniami prawidłowo (pkt 2 – rozdział 3, pkt 3 – rozdział 5), a ust. 4 łączy nazwę jednej materii z numerem drugiego rozdziału.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2019/1589\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 10 ust. 5\", \"art. 10 ust. 1\"],\n    \"quotes\": [\"z wyłączeniem obowiązku zawiadamiania w drodze obwieszczenia w prasie lokalnej\", \"a także w prasie o zasięgu ogólnopolskim\"],\n    \"why\": \"Ust. 1–3, do których ust. 5 odsyła, przewidują obwieszczenie wyłącznie w prasie o zasięgu ogólnopolskim. Wyłączenie „obowiązku zawiadamiania w prasie lokalnej” odnosi się więc do obowiązku, którego w tych przepisach nie ma.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/2019/1901\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 10 ust. 4\", \"art. 10 ust. 5\"],\n    \"quotes\": [\"Negatywną opinię do wniosku o udzielenie kredytu preferencyjnego wydaje się\", \"Negatywną opinię do wniosku o umorzenie kredytu preferencyjnego wydaje się również\"],\n    \"why\": \"Cały art. 10 dotyczy opinii do wniosku o umorzenie części kredytu preferencyjnego i tak też nazywa przedmiot opinii w ust. 5 oraz w uzasadnieniu ust. 4. Ust. 4 mówi natomiast o wniosku o udzielenie kredytu, mieszając dwa różne postępowania w jednym artykule.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/2019/1820\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 19a ust. 3\", \"art. 13 ust. 2a\"],\n    \"quotes\": [\"w głosowaniu jawnym\", \"w głosowaniu tajnym w obecności co najmniej pięciu członków Komisji\"],\n    \"why\": \"Art. 19a ust. 3 nakazuje podejmowanie wszystkich uchwał w głosowaniu jawnym, a art. 13 ust. 2a wymaga głosowania tajnego przy uchwale o powołaniu zastępcy przewodniczącego. Ustawa nie zawiera reguły kolizyjnej rozstrzygającej, który tryb stosuje się do tej uchwały.\",\n    \"confidence\": 0.3\n  },\n  {\n    \"eli\": \"DU/2019/2197\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 2 pkt 5\", \"art. 1 ust. 2\"],\n    \"quotes\": [\"połowy komercyjne – rybołówstwo komercyjne w rozumieniu przepisów ustawy o rybołówstwie morskim\", \"wykonujących rybołówstwo komercyjne w rozumieniu art. 2 ust. 1 pkt 20 ustawy o rybołówstwie morskim\"],\n    \"why\": \"Ustawa definiuje „połowy komercyjne”, ale w żadnym przepisie nie posługuje się tym terminem – w art. 1 ust. 2 užívá nieokreślonego w ustawie pojęcia „rybołówstwo komercyjne”. Definicja zostaje więc zastąpiona innym określeniem.\",\n    \"confidence\": 0.3\n  }\n]"
+}

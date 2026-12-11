@@ -1,0 +1,28 @@
+{
+ "bundle": 49,
+ "elis": [
+  "DU/2009/1240",
+  "DU/2009/1241",
+  "DU/2009/1277",
+  "DU/2009/1540",
+  "DU/2009/1708",
+  "DU/2010/43"
+ ],
+ "chars": 957129,
+ "secs": 598,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 339517,
+  "completion_tokens": 65342,
+  "total_tokens": 404859,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 63714
+  }
+ },
+ "usd": 0.0666227,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2009/1540\",\"type\":\"odeslanie\",\"units\":[\"art. 15 ust. 1g\",\"art. 15 ust. 1d\"],\"quotes\":[\"zatwierdza regulamin, o którym mowa w lit. 1d\",\"1d. ... ma obowiązek wdrożyć regulamin odpowiedzialnej gry\"],\"why\":\"Przepis odsyła do „lit. 1d”, ale w art. 15 nie ma takiej jednostki; regulamin odpowiedzialnej gry jest określony w ust. 1d. To uniemożliwia jednoznaczne ustalenie podstawy zatwierdzenia regulaminu.\",\"confidence\":0.95},{\"eli\":\"DU/2009/1240\",\"type\":\"odeslanie\",\"units\":[\"art. 196 ust. 2\",\"art. 9 pkt 7\",\"art. 9 pkt 8\"],\"quotes\":[\"oraz państwowych funduszy celowych, o których mowa w art. 9 pkt 8, prowadzi Narodowy Bank Polski lub Bank Gospodarstwa Krajowego\",\"państwowe fundusze celowe;\",\"Zakład Ubezpieczeń Społecznych i zarządzane przez nie fundusze oraz Kasa Rolniczego Ubezpieczenia Społecznego i fundusze zarządzane przez Prezesa Kasy Rolniczego Ubezpieczenia Społecznego;\"],\"why\":\"Art. 196 ust. 2 mówi o państwowych funduszach celowych z art. 9 pkt 8, podczas gdy pkt 8 obejmuje ZUS/KRUS i zarządzane przez nie fundusze, a państwowe fundusze celowe są w pkt 7. Art. 78d ust. 1 odsyła w tym samym kontekście prawidłowo do pkt 7.\",\"confidence\":0.8},{\"eli\":\"DU/2009/1540\",\"type\":\"pojecie\",\"units\":[\"art. 36 pkt 4\",\"art. 35 pkt 4\"],\"quotes\":[\"Wniosek o udzielenie zezwolenia na prowadzenie salonu gry bingo pieniężne lub urządzanie zakładów wzajemnych powinien zawierać:\",\"oraz osób mających sprawować zarząd nad kasynem gry;\"],\"why\":\"Art. 36 dotyczy wniosku o salon bingo lub zakłady wzajemne, a pkt 4 wymaga danych osób mających sprawować zarząd nad kasynem gry. To element właściwy dla wniosku o koncesję na kasyno (art. 35 pkt 4), nie dla postępowania prowadzonego na podstawie art. 36.\",\"confidence\":0.65},{\"eli\":\"DU/2009/1540\",\"type\":\"pojecie\",\"units\":[\"art. 71 ust. 1\",\"art. 71 ust. 2 pkt 2\",\"art. 75 ust. 6\"],\"quotes\":[\"uczestnik turnieju gry w pokera organizowanego przez podmiot posiadający koncesję na prowadzenie kasyna gry\",\"udział w pokerze rozgrywanym w formie turnieju gry pokera\",\"Podmiot urządzający turniej gry pokera jest obowiązany jako płatnik do:\"],\"why\":\"Przedmiot opodatkowania obejmuje udział w każdym turnieju pokera, ale definicja podatnika obejmuje tylko uczestnika turnieju organizowanego przez posiadacza koncesji na kasyno. Dla turniejów poza kasynem (art. 6a ust. 2) organizator jest płatnikiem, choć nie wskazano podatnika.\",\"confidence\":0.6},{\"eli\":\"DU/2009/1540\",\"type\":\"odeslanie\",\"units\":[\"art. 6a ust. 1 pkt 2 lit. d\",\"art. 15b ust. 1\"],\"quotes\":[\"podmiot urządzający turniej gry w pokera jest obowiązany zainstalować w miejscu organizacji gry system audiowizyjny, o którym mowa w art. 15b ust. 1\",\"Podmiot prowadzący działalność w zakresie gier urządzanych w kasynie gry oraz salonie gry na automatach jest obowiązany do zainstalowania w kasynie gry oraz salonie gry na automatach audiowizyjnego systemu kontroli gier\"],\"why\":\"Art. 6a wymaga od organizatora turnieju poza kasynem systemu audiowizyjnego „o którym mowa w art. 15b ust. 1”, ale art. 15b ust. 1 nakłada ten obowiązek tylko na kasyno gry i salon gry na automatach. Odesłanie nie odpowiada więc sytuacji turnieju poza kasynem.\",\"confidence\":0.6},{\"eli\":\"DU/2009/1240\",\"type\":\"liczby\",\"units\":[\"art. 207 ust. 1\",\"art. 207 ust. 4 pkt 3\"],\"quotes\":[\"w terminie 14 dni od dnia doręczenia ostatecznej decyzji, o której mowa w ust. 9\",\"nie zwrócił środków wraz z odsetkami w terminie 14 dni od dnia upływu terminu, o którym mowa w ust. 1, lub\"],\"why\":\"To samo zobowiązanie do zwrotu środków ma dwa różne terminy 14 dni: od doręczenia decyzji (ust. 1) i od upływu tego terminu (ust. 4 pkt 3). Brak wyraźnej reguły, czy drugi termin jest karą za opóźnienie, czy dodatkowym terminem.\",\"confidence\":0.55},{\"eli\":\"DU/2010/43\",\"type\":\"pojecie\",\"units\":[\"art. 4 ust. 1\",\"art. 4 ust. 3\",\"art. 4 ust. 4\"],\"quotes\":[\"Skarb Państwa wypłaci Archidiecezji Przemysko-Warszawskiej obrządku greckokatolickiego (bizantyjsko-ukraińskiego) odszkodowanie\",\"wypłaca się w terminie 30 dni od dnia otrzymania przez ministra pisemnej akceptacji Metropolii Przemysko-Warszawskiej obrządku greckokatolickiego (bizantyjsko-ukraińskiego) dla operatów szacunkowych\",\"W przypadku odmowy przez Metropolię Przemysko-Warszawską obrządku greckokatolickiego (bizantyjsko-ukraińskiego) akceptacji operatów szacunkowych\"],\"why\":\"Odszkodowanie jest należne Archidiecezji, lecz wypłata jest uzależniona od akceptacji lub odmowy Metropolii. Ustawa nie wskazuje, że chodzi o ten sam podmiot, co powoduje niejasność co do organu uprawnionego do akceptacji operatu.\",\"confidence\":0.5}]"
+}

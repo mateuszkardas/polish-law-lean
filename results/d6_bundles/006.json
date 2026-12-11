@@ -1,0 +1,37 @@
+{
+ "bundle": 6,
+ "elis": [
+  "DU/1989/36",
+  "DU/1989/92",
+  "DU/1989/104",
+  "DU/1989/106",
+  "DU/1989/154",
+  "DU/1989/155",
+  "DU/1989/163",
+  "DU/1989/178",
+  "DU/1989/179",
+  "DU/1989/184",
+  "DU/1989/185",
+  "DU/1989/194",
+  "DU/1989/195",
+  "DU/1989/386",
+  "DU/1989/388"
+ ],
+ "chars": 837779,
+ "secs": 729,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 318181,
+  "completion_tokens": 42253,
+  "total_tokens": 360434,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 40664
+  }
+ },
+ "usd": 0.05294460000000001,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1989/92\",\"type\":\"odeslanie\",\"units\":[\"art. 12 ust. 3\"],\"quotes\":[\"wymienionych w art. 7 ust. 3 pkt 2 i 3\"],\"why\":\"Art. 7 ust. 3 pkt 2 został oznaczony jako „(uchylony)”, więc odesłanie wskazuje jednostkę, która w tym tekście nie obowiązuje. Przepis wymienia ponadto cechy ogólnopolskie, których pkt 2 nie obejmuje.\",\"confidence\":0.75},{\"eli\":\"DU/1989/92\",\"type\":\"odeslanie\",\"units\":[\"art. 3 ust. 2\"],\"quotes\":[\"art. 2 ust. 1 pkt 1, 2 i 8\",\"art. 2 ust. 1 pkt 3–7\"],\"why\":\"Art. 2 ust. 1 zawiera tylko pkt 1–6, a pkt 7 i 8 znajdują się w art. 2 ust. 6. Oba powołania wskazują zatem jednostki, których w ust. 1 nie ma.\",\"confidence\":0.7},{\"eli\":\"DU/1989/154\",\"type\":\"odeslanie\",\"units\":[\"art. 75 ust. 1\"],\"quotes\":[\"o których mowa w art. 19 ust. 2, art. 20 ust. 2, art. 21 ust. 2, art. 30 ust. 3 i art. 42 ust. 5\"],\"why\":\"Art. 20 ust. 2 oraz art. 21 ust. 2 są w tym tekście oznaczone jako „(uchylony)”, a przepis przejściowy nadal utrzymuje w mocy przepisy wykonawcze do nich.\",\"confidence\":0.7},{\"eli\":\"DU/1989/92\",\"type\":\"odeslanie\",\"units\":[\"art. 12 ust. 1\"],\"quotes\":[\"wymienione w art. 7 ust. 3 pkt 1–3\"],\"why\":\"Zakres pkt 1–3 obejmuje uchylony pkt 2 art. 7 ust. 3, a nie obejmuje pkt 4, w którym wprost wymieniono Związek Rzemiosła Polskiego. Odesłanie jest wewnętrznie niespójne.\",\"confidence\":0.6},{\"eli\":\"DU/1989/163\",\"type\":\"kolizja\",\"units\":[\"art. 12 ust. 1\",\"art. 12 ust. 1a\"],\"quotes\":[\"zgłasza prace geodezyjne przed ich rozpoczęciem\",\"może nastąpić po ich rozpoczęciu, jednak niepóźniej niż w terminie 5 dni roboczych\"],\"why\":\"Ust. 1 nakazuje zgłoszenie przed rozpoczęciem prac, a ust. 1a dopuszcza zgłoszenie już po ich rozpoczęciu, bez wyraźnego zastrzeżenia uchylającego ust. 1. Art. 48 ust. 1 pkt 1 nadal sankcjonuje naruszenie art. 12 ust. 1.\",\"confidence\":0.5},{\"eli\":\"DU/1989/36\",\"type\":\"liczby\",\"units\":[\"art. 7 ust. 1\"],\"quotes\":[\"Rada Nadzorcza -liczy od 5 do 1 osób\"],\"why\":\"Dolna granica zakresu (5) jest wyższa od górnej (1), co jest wewnętrznie niemożliwe. Prawdopodobnie błędna cyfra w tekście, ale z samego aktu wynika sprzeczny zakres.\",\"confidence\":0.5},{\"eli\":\"DU/1989/104\",\"type\":\"kolizja\",\"units\":[\"art. 9\",\"art. 12 ust. 1\"],\"quotes\":[\"oraz wybierają komitet założycielski albo władze stowarzyszenia\",\"protokołem z wyboru władz stowarzyszenia\"],\"why\":\"Art. 9 pozwala założycielom wybrać komitet założycielski zamiast władz, ale art. 12 ust. 1 wymaga do wniosku o wpis protokołu z wyboru władz. W razie wyboru komitetu wymóg ten nie może być spełniony.\",\"confidence\":0.45},{\"eli\":\"DU/1989/92\",\"type\":\"pojecie\",\"units\":[\"art. 2 ust. 1 pkt 3\",\"art. 2 ust. 6 pkt 3\"],\"quotes\":[\"z wykorzystaniem pracy własnej co najmniej jednego wspólnika\",\"z wykorzystaniem pracy własnej wszystkich wspólników będących osobami fizycznymi\"],\"why\":\"Ta sama kategoria podmiotu (spółka jawna) jest raz definiowana przez pracę własną co najmniej jednego wspólnika, a raz wszystkich wspólników. Przepisy nie zawierają reguły kolizyjnej.\",\"confidence\":0.45},{\"eli\":\"DU/1989/36\",\"type\":\"liczby\",\"units\":[\"art. 8 ust. 1\"],\"quotes\":[\"1) uchwalanie planów działalności Funduszu\",\"1) kontrola działalności Dyrektora Generalnego i Biura Funduszu.\"],\"why\":\"W jednym wyliczeniu zadań Rady Nadzorczej numer „1)” występuje dwukrotnie: po pkt 6 ponownie oznaczono punkt jako 1). Numeracja nie jest ciągła i uniemożliwia jednoznaczne odwołanie do punktów.\",\"confidence\":0.45},{\"eli\":\"DU/1989/36\",\"type\":\"liczby\",\"units\":[\"art. 3\"],\"quotes\":[\"6) inne wpływy.\"],\"why\":\"Wyliczenie dochodów Funduszu przechodzi od punktu 4 do punktu 6, bez punktu 5. W tekście brak jednostki oznaczonej jako 5.\",\"confidence\":0.4},{\"eli\":\"DU/1989/163\",\"type\":\"odeslanie\",\"units\":[\"art. 45a ust. 3\"],\"quotes\":[\"wobec osób, o których mowa w art. 44 ust. 3 i art. 44a ust. 1 pkt 3 i ust. 3\"],\"why\":\"Art. 44a ust. 1 pkt 3 określa wymagania wykształcenia i praktyki, a nie zwolnienie z egzaminu; zwolnienie wynika z art. 44a ust. 3. Przy dosłownym czytaniu egzaminu nie prowadzi się wobec wszystkich osób spełniających pkt 3, choć art. 44a ust. 2 pkt 5 wymaga od nich wykazania się znajomością przepisów.\",\"confidence\":0.4}]"
+}

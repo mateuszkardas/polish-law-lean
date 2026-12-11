@@ -1,0 +1,33 @@
+{
+ "bundle": 31,
+ "elis": [
+  "DU/2003/363",
+  "DU/2003/449",
+  "DU/2003/507",
+  "DU/2003/533",
+  "DU/2003/534",
+  "DU/2003/535",
+  "DU/2003/592",
+  "DU/2003/594",
+  "DU/2003/598",
+  "DU/2003/621",
+  "DU/2003/717"
+ ],
+ "chars": 945430,
+ "secs": 416,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 333623,
+  "completion_tokens": 42122,
+  "total_tokens": 375745,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 40829
+  }
+ },
+ "usd": 0.0544233,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2003/535\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 264 ust. 1\"],\n    \"quotes\": [\"Z zastrzeżeniem art. 296\"],\n    \"why\": \"Art. 264 ust. 1 odsyła do art. 296, którego w tekście nie ma – Tytuł VI (obejmujący art. 296) jest w całości uchylony, co potwierdza też przypis redakcyjny przy odesłaniu. Odesłanie prowadzi więc do jednostki nieistniejącej.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2003/535\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 241 ust. 1\"],\n    \"quotes\": [\"wymaganiom określonym w art. 239 i art. 240\"],\n    \"why\": \"Art. 239 w tekście aktu jest oznaczony jako „(uchylony)”, co potwierdza przypis redakcyjny przy odesłaniu. Przepis nakazuje stosować wymagania jednostki, która nie istnieje, obok art. 240.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2003/535\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 206 ust. 2\"],\n    \"quotes\": [\"Jeżeli czynność, o której mowa w ust. 1 i 1[1], musi być dokonana niezwłocznie\"],\n    \"why\": \"Art. 206 ust. 1[1] jest oznaczony jako „(uchylony)” (potwierdza to przypis przy odesłaniu), więc część odesłania nie ma odpowiednika w tekście. Odesłanie pozostało po uchyleniu jednostki, do której kierowało.\",\n    \"confidence\": 0.82\n  },\n  {\n    \"eli\": \"DU/2003/535\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 176 ust. 1\", \"art. 220 ust. 5\"],\n    \"quotes\": [\"Do zawiadomienia syndyk załącza pouczenie o treści art. 220 ust. 2, 5 i 6\", \"5. (uchylony)\"],\n    \"why\": \"Art. 176 ust. 1 nakazuje pouczać wierzycieli o treści art. 220 ust. 5, który w tym samym akcie jest oznaczony jako „(uchylony)”. Pouczenie o nieistniejącej treści jest wewnętrznie niespójne.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2003/592\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 19\"],\n    \"quotes\": [\"z wyjątkiem art. 7 ust. 3, który wchodzi w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej\"],\n    \"why\": \"Art. 19 uzależnia wejście w życie art. 7 ust. 3 od innego terminu, a tymczasem art. 7 ust. 3 w tekście jednolitym jest oznaczony jako „(uchylony)”. Odesłanie dotyczy zatem jednostki, która nie istnieje.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2003/535\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 370a ust. 2\", \"art. 370a ust. 3\"],\n    \"quotes\": [\"plan spłaty wierzycieli nie może być ustalony na okres krótszy niż trzydzieści sześć miesięcy ani dłuższy niż osiemdziesiąt cztery miesiące\", \"plan spłaty wierzycieli nie może zostać ustalony na okres dłuższy niż rok\"],\n    \"why\": \"Ust. 2 nakazuje ustalić plan spłaty na co najmniej 36 miesięcy, gdy upadły umyślnie doprowadził do niewypłacalności, a ust. 3 zakazuje ustalenia go na więcej niż rok przy spłacie 70 % zobowiązań. Obie przesłanki mogą wystąpić jednocześnie, a ustawa nie zawiera reguły kolizyjnej.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/2003/535\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 167 ust. 4\", \"art. 166 ust. 5\"],\n    \"quotes\": [\"Jeżeli przyznana syndykowi część wynagrodzenia ostatecznego przekracza wartość pobranych zaliczek, przepis art. 166 ust. 5 stosuje się odpowiednio\", \"syndyk jest obowiązany zwrócić do masy upadłości różnicę między sumą pobranych zaliczek a wynagrodzeniem ostatecznym\"],\n    \"why\": \"Art. 166 ust. 5 reguluje obowiązek zwrotu w sytuacji odwrotnej – gdy wynagrodzenie ostateczne jest niższe niż zaliczki. Odesłanie do niego przy wynagrodzeniu wyższym od zaliczek nie daje podstawy do wypłaty różnicy, lecz mechanicznie nakazuje „zwrot” kwoty, której syndyk nie posiada.\",\n    \"confidence\": 0.35\n  }\n]"
+}

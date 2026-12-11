@@ -1,0 +1,37 @@
+{
+ "bundle": 11,
+ "elis": [
+  "DU/1991/464",
+  "DU/1991/493",
+  "DU/1992/254",
+  "DU/1992/428",
+  "DU/1992/450",
+  "DU/1992/451",
+  "DU/1992/462",
+  "DU/1993/34",
+  "DU/1993/78",
+  "DU/1993/82",
+  "DU/1993/154",
+  "DU/1993/200",
+  "DU/1993/211",
+  "DU/1993/226",
+  "DU/1993/648"
+ ],
+ "chars": 617684,
+ "secs": 716,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 221922,
+  "completion_tokens": 25578,
+  "total_tokens": 247500,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 24182
+  }
+ },
+ "usd": 0.0349812,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1993/154\",\"type\":\"odeslanie\",\"units\":[\"art. 14 ust. 2\",\"art. 14 ust. 3\",\"załącznik nr 4a\",\"załącznik nr 5a\"],\"quotes\":[\"Wzór strony głównej płata sztandaru zawierają załączniki nr 4 i 4a.\",\"Wzór strony odwrotnej płata sztandaru zawierają załączniki nr 5 i 5a.\",\"Załącznik nr 4a SZTANDAR JEDNOSTKI WOJSKOWEJ strona odwrotna\",\"Załącznik nr 5a SZTANDAR JEDNOSTKI WOJSKOWEJ strona główna\"],\"why\":\"Art. 14 ust. 2 zalicza załączniki 4 i 4a do strony głównej, a ust. 3 załączniki 5 i 5a do strony odwrotnej. Nagłówki załączników 4a i 5a wskazują jednak odwrotnie.\",\"confidence\":0.97},{\"eli\":\"DU/1993/78\",\"type\":\"odeslanie\",\"units\":[\"art. 4a ust. 2\",\"art. 4a ust. 3\",\"art. 4a ust. 5\",\"art. 4a ust. 6\"],\"quotes\":[\"2) (utracił moc)\",\"4) (utracił moc)\",\"W przypadkach określonych w ust. 1 pkt 2 przerwanie ciąży jest dopuszczalne do chwili osiągnięcia przez płód zdolności do samodzielnego życia poza organizmem kobiety ciężarnej; w przypadku określonym w ust. 1 pkt 3 lub 4, jeżeli od początku ciąży nie upłynęło więcej niż 12 tygodni.\",\"W przypadkach, o których mowa w ust. 1 pkt 1 i 2, przerwania ciąży dokonuje lekarz w szpitalu.\",\"Wystąpienie okoliczności, o których mowa w ust. 1 pkt 1 i 2, stwierdza inny lekarz niż dokonujący przerwania ciąży, chyba że ciąża zagraża bezpośrednio życiu kobiety.\",\"W przypadku, o którym mowa w ust. 1 pkt 4, kobieta składa pisemne oświadczenie\"],\"why\":\"Art. 4a ust. 1 pkt 2 i 4 są oznaczone jako '(utracił moc)', a ust. 2, 3, 5 i 6 nadal się do nich odwołują. Odesłania dotyczą zatem jednostek, które w tym tekście nie obowiązują.\",\"confidence\":0.95},{\"eli\":\"DU/1993/82\",\"type\":\"odeslanie\",\"units\":[\"art. 28\",\"art. 24 ust. 3\"],\"quotes\":[\"Art. 28. Do postępowania sądowego dotyczącego rozwiązania ugody bankowej mają zastosowanie przepisy art. 23 ust. 2 oraz art. 24 ust. 2 i 3.\",\"3. (utracił moc)\"],\"why\":\"Art. 28 nakazuje stosować art. 24 ust. 3, który w tym samym tekście jest oznaczony jako '(utracił moc)'. Odesłanie prowadzi więc do jednostki nieobowiązującej.\",\"confidence\":0.94},{\"eli\":\"DU/1991/464\",\"type\":\"odeslanie\",\"units\":[\"art. 19 ust. 1\",\"art. 17\"],\"quotes\":[\"Z przekazania mienia, o którym mowa w art. 14 ust. 3, art. 16, art. 17, 17a, 17b i art. 18, podmiot przekazujący i Krajowy Ośrodek sporządzają protokół zdawczo-odbiorczy.\",\"Art. 17. (uchylony)\"],\"why\":\"Art. 19 ust. 1 wymienia art. 17 wśród podstaw przekazania mienia, choć art. 17 jest w tym tekście uchylony.\",\"confidence\":0.9},{\"eli\":\"DU/1991/493\",\"type\":\"odeslanie\",\"units\":[\"art. 21b ust. 2\",\"art. 14 ust. 4\"],\"quotes\":[\"zwolnienie nie dotyczy obiektów wpisanych do rejestru, o którym mowa w art. 14 ust. 4.\",\"Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego określi, w drodze rozporządzenia, sposób prowadzenia i udostępniania rejestru instytucji kultury\"],\"why\":\"Art. 21b ust. 2 odsyła do rejestru z art. 14 ust. 4, ale art. 14 ust. 4 reguluje rejestr instytucji kultury, a nie rejestr obiektów. Odniesienie do 'obiektów wpisanych do rejestru' nie odpowiada treści tego przepisu.\",\"confidence\":0.82},{\"eli\":\"DU/1993/34\",\"type\":\"kolizja\",\"units\":[\"art. 16a ust. 2\",\"art. 16a ust. 2a\"],\"quotes\":[\"W transmisjach zawodów sportowych zawierających przerwy wynikające z przepisów ich rozgrywania oraz w transmisjach innych wydarzeń zawierających przerwy, reklamy lub telesprzedaż mogą być nadawane wyłącznie w tych przerwach.\",\"Dozwolone jest przerywanie transmisji zawodów sportowych w celu nadania pojedynczej reklamy.\"],\"why\":\"Ust. 2 dopuszcza reklamy w transmisji sportowej wyłącznie w przerwach, a ust. 2a pozwala przerywać transmisję dla pojedynczej reklamy. Brak reguły kolizyjnej rozstrzygającej te dwa skutki.\",\"confidence\":0.7}]"
+}

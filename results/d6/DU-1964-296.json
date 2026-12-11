@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1964/296",
+ "effort": "high",
+ "chars": 1168761,
+ "secs": 656,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 411847,
+  "completion_tokens": 71107,
+  "total_tokens": 482954,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 70084
+  }
+ },
+ "usd": 0.0767382,
+ "reasoning_chars": 278914,
+ "content": "[{\"type\": \"odeslanie\", \"units\": [\"art. 598[5] § 3\", \"art. 328\"], \"quotes\": [\"Przepisu art. 328 § 1[1] nie stosuje się.\", \"§ 1. Pisemne uzasadnienie wyroku sporządza się na wniosek strony o doręczenie wyroku z uzasadnieniem\"], \"why\": \"Art. 328 ma w niniejszym tekście wyłącznie § 1–4 – nie zawiera § 1[1], więc odesłanie wskazuje jednostkę redakcyjną, której w tekście nie ma.\", \"confidence\": 0.7}, {\"type\": \"liczby\", \"units\": [\"art. 754\", \"art. 733 § 1\"], \"quotes\": [\"W sprawach tych termin do wytoczenia powództwa wynosi trzy miesiące od dnia urodzenia się dziecka.\", \"Przepisy art. 733 § 1 i art. 753[2] stosuje się odpowiednio.\", \"Termin ten nie może przekraczać dwóch tygodni.\"], \"why\": \"Dla tego samego zabezpieczenia przed urodzeniem dziecka termin do wytoczenia powództwa oznaczono raz na trzy miesiące od urodzenia, a raz przez odesłanie do art. 733 § 1, który ogranicza termin wyznaczany przez sąd do dwóch tygodni – bez reguły kolizyjnej.\", \"confidence\": 0.45}, {\"type\": \"liczby\", \"units\": [\"art. 125[2] § 1\", \"art. 128 § 4\"], \"quotes\": [\"w terminie 3 dni od dnia wniesienia pisma procesowego\", \"w terminie 3 dni roboczych od dnia wniesienia pisma procesowego\"], \"why\": \"Oba przepisy regulują tę samą sytuację – złożenie papierowego dokumentu sądowi po wniesieniu pisma w postaci elektronicznej – i przewidują różne terminy: 3 dni kalendarzowe oraz 3 dni robocze.\", \"confidence\": 0.4}, {\"type\": \"odeslanie\", \"units\": [\"art. 960\", \"art. 959\", \"art. 957\"], \"quotes\": [\"na podstawie trzech artykułów poprzedzających\", \"w myśl dwóch artykułów poprzedzających\", \"Art. 957. (uchylony)\"], \"why\": \"Odesłania w art. 959 i 960 wskazują na artykuły poprzedzające, a wśród nich art. 957, który w niniejszym tekście jest w całości uchylony, więc obejmują jednostkę bez normy.\", \"confidence\": 0.4}, {\"type\": \"kolizja\", \"units\": [\"art. 398[22] § 3\", \"art. 518[1] § 3\", \"art. 767[3a] § 1\"], \"quotes\": [\"W przypadku wniesienia skargi orzeczenie referendarza sądowego traci moc.\", \"W razie wniesienia skargi na wpis w księdze wieczystej wpis nie traci mocy.\", \"Wniesienie skargi na postanowienie referendarza sądowego nie powoduje utraty mocy zaskarżonego postanowienia.\"], \"why\": \"Ta sama skarga na orzeczenie referendarza raz powoduje utratę mocy orzeczenia, a raz nie – różne skutki tej samej czynności bez przepisu rozstrzygającego, który skutek ma pierwszeństwo.\", \"confidence\": 0.35}, {\"type\": \"liczby\", \"units\": [\"art. 458[5] § 2\", \"art. 458[15] § 3\"], \"quotes\": [\"w wyznaczonym terminie, niekrótszym niż tydzień, powołała wszystkie twierdzenia i dowody\", \"aby w wyznaczonym terminie, niekrótszym niż dwa tygodnie, powołała wszystkie twierdzenia i dowody\"], \"why\": \"Równoległe przepisy o tym samym wezwaniu strony do powołania twierdzeń i dowodów wyznaczają różne terminy minimalne (tydzień i dwa tygodnie) bez wyraźnego wyjątku.\", \"confidence\": 0.3}]"
+}

@@ -1,0 +1,29 @@
+{
+ "bundle": 24,
+ "elis": [
+  "DU/2000/1188",
+  "DU/2000/1250",
+  "DU/2000/1252",
+  "DU/2000/1310",
+  "DU/2000/1321",
+  "DU/2001/18",
+  "DU/2001/24"
+ ],
+ "chars": 983993,
+ "secs": 424,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 341678,
+  "completion_tokens": 42106,
+  "total_tokens": 383784,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 41123
+  }
+ },
+ "usd": 0.0552208,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2001/18\",\"type\":\"odeslanie\",\"units\":[\"art. 81\",\"art. 92 ust. 3\"],\"quotes\":[\"W przypadku zdarzenia radiacyjnego informowanie ludności następuje w trybie określonym w art. 92 ust. 3 i 4.\",\"3. (uchylony)\"],\"why\":\"Art. 81 odsyła do art. 92 ust. 3 i 4 jako trybu informowania ludności, ale art. 92 ust. 3 jest uchylony, a ust. 4 jest jedynie upoważnieniem do wydania rozporządzenia, a nie trybem informowania.\",\"confidence\":0.96},{\"eli\":\"DU/2000/1250\",\"type\":\"odeslanie\",\"units\":[\"art. 9 ust. 2 pkt 5 lit. c\",\"art. 24a ust. 2 pkt 1 lit. i\"],\"quotes\":[\"kategorię uzbrojenia określoną w przepisach wydanych na podstawie art. 27b – jeżeli towar taką kategorię posiada\"],\"why\":\"Oba przepisy odsyłają do art. 27b po kategorię uzbrojenia, tymczasem art. 27b upoważnia ministra właściwego do spraw zagranicznych do określenia wzoru raportu rocznego, a nie kategorii uzbrojenia.\",\"confidence\":0.96},{\"eli\":\"DU/2001/18\",\"type\":\"odeslanie\",\"units\":[\"art. 71 ust. 12 pkt 3\"],\"quotes\":[\"sposób pracy składów egzaminacyjnych komisji egzaminacyjnej, o której mowa w ust. 1\"],\"why\":\"Rozporządzenie z ust. 12 dotyczy uprawnień z art. 7 ust. 5 i komisji powoływanej przez Głównego Inspektora Sanitarnego w ust. 2, a nie komisji z ust. 1.\",\"confidence\":0.92},{\"eli\":\"DU/2000/1321\",\"type\":\"kolizja\",\"units\":[\"art. 7 ust. 2\",\"art. 7 ust. 2a\"],\"quotes\":[\"organem wyższego stopnia – minister właściwy do spraw gospodarki\",\"organem wyższego stopnia – minister właściwy do spraw gospodarki surowcami energetycznymi\"],\"why\":\"Dla spraw należących do zakresu działania UDT ust. 2 wskazuje jako organ wyższego stopnia ministra gospodarki, a ust. 2a dla spraw dotyczących urządzeń technicznych lub urządzeń w elektrowniach jądrowych wskazuje innego ministra, bez reguły kolizyjnej.\",\"confidence\":0.9},{\"eli\":\"DU/2000/1310\",\"type\":\"liczby\",\"units\":[\"art. 5 ust. 3\"],\"quotes\":[\"w wysokości do 3% wyegzekwowanej kwoty, nie może ono być jednak niższe od rzeczywistych kosztów uzasadnionych działań windykacyjnych\"],\"why\":\"Przepis jednocześnie ustala górny limit wynagrodzenia na 3% wyegzekwowanej kwoty i dolny limit na poziomie rzeczywistych kosztów; gdy koszty przekraczają 3%, oba wymagania nie mogą być spełnione jednocześnie.\",\"confidence\":0.72},{\"eli\":\"DU/2000/1250\",\"type\":\"kolizja\",\"units\":[\"art. 6 ust. 1\",\"art. 6 ust. 6\"],\"quotes\":[\"jest wymagane zezwolenie indywidualne albo zezwolenie globalne\",\"wywóz ten jest dokonywany odpowiednio na podstawie generalnego unijnego zezwolenia na wywóz albo krajowego zezwolenia generalnego\"],\"why\":\"Ten sam wywóz produktów z załącznika I może według ust. 1 wymagać zezwolenia indywidualnego albo globalnego, a według ust. 6 być dokonywany na podstawie zezwolenia generalnego; brak wyraźnej reguły pierwszeństwa dla generalnego unijnego zezwolenia.\",\"confidence\":0.62}]"
+}

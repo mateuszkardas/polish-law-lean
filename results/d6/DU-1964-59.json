@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1964/59",
+ "effort": "high",
+ "chars": 122255,
+ "secs": 255,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 43172,
+  "completion_tokens": 28530,
+  "total_tokens": 71702,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 27667
+  }
+ },
+ "usd": 0.0185822,
+ "reasoning_chars": 138058,
+ "content": "[{\"type\":\"odeslanie\",\"units\":[\"art. 9 § 2\",\"art. 8 § 3\"],\"quotes\":[\"Przepisy art. 1 § 3 oraz art. 2 i art. 8 § 2 i 3 stosuje się odpowiednio.\",\"Zaświadczenie, o którym mowa w § 2, wraz z zaświadczeniem sporządzonym przez kierownika urzędu stanu cywilnego na podstawie art. 41 § 1, duchowny przekazuje do urzędu stanu cywilnego przed upływem pięciu dni od dnia zawarcia małżeństwa\"],\"why\":\"Art. 9 § 2 pozwala na złożenie oświadczeń przed duchownym bez zaświadczenia kierownika USC, ale jednocześnie nakazuje odpowiednie stosowanie art. 8 § 3, który wymaga przekazania właśnie tego zaświadczenia. Odesłanie prowadzi do obowiązku dotyczącego dokumentu, którego w tym trybie nie ma.\",\"confidence\":0.72},{\"type\":\"kolizja\",\"units\":[\"art. 4\",\"art. 9 § 1\"],\"quotes\":[\"Małżeństwo przed kierownikiem urzędu stanu cywilnego nie może być zawarte przed upływem miesiąca od dnia, kiedy osoby, które zamierzają je zawrzeć, złożyły kierownikowi urzędu stanu cywilnego pisemne zapewnienie, że nie wiedzą o istnieniu okoliczności wyłączających zawarcie tego małżeństwa.\",\"oświadczenia o wstąpieniu w związek małżeński mogą być złożone niezwłocznie przed kierownikiem urzędu stanu cywilnego bez złożenia lub przedstawienia dokumentów niezbędnych do zawarcia małżeństwa. Jednakże i w tym wypadku strony są obowiązane złożyć zapewnienie, że nie wiedzą o istnieniu okoliczności wyłączających zawarcie małżeństwa.\"],\"why\":\"Art. 4 zakazuje zawarcia małżeństwa przed upływem miesiąca od zapewnienia, chyba że kierownik USC zezwoli na wcześniejsze zawarcie. Art. 9 § 1 w razie bezpośredniego niebezpieczeństwa dla życia pozwala złożyć oświadczenia niezwłocznie, ale nadal wymaga zapewnienia i nie uchyla wyraźnie terminu z art. 4.\",\"confidence\":0.58},{\"type\":\"liczby\",\"units\":[\"art. 63\",\"art. 64 § 1\"],\"quotes\":[\"Mąż matki może wytoczyć powództwo o zaprzeczenie ojcostwa w ciągu roku od dnia, w którym dowiedział się, że dziecko od niego nie pochodzi, niepóźniej jednak niż do dnia osiągnięcia przez dziecko pełnoletności.\",\"Termin do wytoczenia powództwa wynosi w tym wypadku rok od dnia ustanowienia przedstawiciela ustawowego, a jeżeli przedstawiciel ustawowy dowiedział się, że dziecko nie pochodzi od męża matki, po upływie tego terminu – rok od dnia, w którym dowiedział się o tej okoliczności.\"],\"why\":\"Art. 63 dla powództwa męża matki o zaprzeczenie ojcostwa przewiduje termin roczny z zewnętrznym ograniczeniem do osiągnięcia przez dziecko pełnoletności. Art. 64 § 1 w wypadku ubezwłasnowolnienia męża ustanawia nowy termin roczny liczony od ustanowienia przedstawiciela lub od późniejszej informacji, bez powtórzenia tego ograniczenia wiekowego.\",\"confidence\":0.52}]"
+}

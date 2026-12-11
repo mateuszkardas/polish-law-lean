@@ -1,0 +1,35 @@
+{
+ "bundle": 84,
+ "elis": [
+  "DU/2020/424",
+  "DU/2020/425",
+  "DU/2020/694",
+  "DU/2020/695",
+  "DU/2020/1068",
+  "DU/2020/1086",
+  "DU/2020/1262",
+  "DU/2020/1298",
+  "DU/2020/1339",
+  "DU/2020/1422",
+  "DU/2020/1428",
+  "DU/2020/1454",
+  "DU/2020/1610"
+ ],
+ "chars": 981612,
+ "secs": 743,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 350148,
+  "completion_tokens": 72695,
+  "total_tokens": 422843,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 71319
+  }
+ },
+ "usd": 0.0713623,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2020/695\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 10 ust. 4\", \"art. 10 ust. 5\"],\n    \"quotes\": [\"instytucje, o których mowa w ust. 5\", \"5. (uchylony)\"],\n    \"why\": \"Art. 10 ust. 4 nakazuje przedsiębiorcy wyrażenie zgody na pozyskanie danych od instytucji wskazanych w ust. 5, ale art. 10 ust. 5 (i 6) został uchylony, więc odesłanie nie ma już treści normatywnej i nie wiadomo, o jakie instytucje chodzi.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2020/1298\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 24 ust. 1 pkt 1 lit. a\", \"art. 29 ust. 6\"],\n    \"quotes\": [\n      \"plan restrukturyzacji, o którym mowa w art. 29 ust. 6\",\n      \"Do wniosku o tymczasowe wsparcie restrukturyzacyjne załącza się uproszczony plan restrukturyzacji\",\n      \"planu restrukturyzacji, o którym mowa w art. 42 ust. 6\"\n    ],\n    \"why\": \"Art. 24 ust. 1 pkt 1 lit. a odsyła do art. 29 ust. 6, który reguluje uproszczony plan restrukturyzacji składany z wnioskiem o tymczasowe wsparcie restrukturyzacyjne, a nie plan restrukturyzacji. Plan restrukturyzacji jest załącznikiem do wniosku o pomoc na restrukturyzację zgodnie z art. 42 ust. 6, co potwierdza art. 43 ust. 1.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2020/1298\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 30 ust. 3 pkt 1 lit. a\", \"art. 42 ust. 2\"],\n    \"quotes\": [\n      \"plan restrukturyzacji, o którym mowa w art. 42 ust. 2\",\n      \"wniosek o pomoc na restrukturyzację zawiera oznaczenie podmiotów należących do grupy kapitałowej\"\n    ],\n    \"why\": \"Odesłanie prowadzi do art. 42 ust. 2, który dotyczy wyłącznie oznaczania podmiotów grupy kapitałowej w wniosku o pomoc na restrukturyzację, a nie planu restrukturyzacji. Właściwą jednostką jest art. 42 ust. 6 („Do wniosku o pomoc na restrukturyzację załącza się plan restrukturyzacji”).\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/2020/424\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 46 ust. 5\"],\n    \"quotes\": [\n      \"o wyrażenie zgody, o której mowa w art. 60 ust. 1 lit. b rozporządzenia 2031/2016\",\n      \"zwanym dalej „rozporządzeniem 2016/2031”\"\n    ],\n    \"why\": \"Ustawa definiuje i konsekwentnie używa określenia „rozporządzenie 2016/2031”, a w art. 46 ust. 5 numer aktu zapisano odwrotnie („2031/2016”), co jest niespójnością terminologiczną utrudniającą identyfikację właściwego aktu.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2020/1086\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 2 ust. 5\"],\n    \"quotes\": [\n      \"[5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział banku zagranicznego\",\n      \"<5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział z państwa trzeciego\"\n    ],\n    \"why\": \"W tekście występują dwa przepisy oznaczone jako art. 2 ust. 5, definiujące „bank” odmiennie: pierwszy odwołuje się do oddziału banku zagranicznego (art. 4 ust. 1 pkt 20 Prawa bankowego), drugi do oddziału z państwa trzeciego (pkt 20a). Podwójne oznaczenie tej samej jednostki redakcyjnej z różną treścią jest wadą wewnętrzną tekstu.\",\n    \"confidence\": 0.4\n  },\n  {\n    \"eli\": \"DU/2020/1298\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 5 ust. 1 pkt 2\", \"art. 5 ust. 1 pkt 3\"],\n    \"quotes\": [\n      \"od dnia otrzymania pomocy upłynęło co najmniej 10 lat\",\n      \"od dnia otrzymania pomocy nie upłynęło co najmniej 10 lat\"\n    ],\n    \"why\": \"Punkty 2 i 3 są wzajemnymi negacjami – nie mogą być spełnione łącznie, a ujęte jako jeden warunek („Pomoc może być udzielana, jeżeli”) sprawiają, że przesłanka jest zawsze spełniona. Dopiero art. 5 ust. 3 doprecyzowuje przypadek z pkt 3, co wskazuje na wadę redakcyjną w ust. 1.\",\n    \"confidence\": 0.35\n  }\n]"
+}

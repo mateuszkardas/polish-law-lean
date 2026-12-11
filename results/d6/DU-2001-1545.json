@@ -1,0 +1,21 @@
+{
+ "eli": "DU/2001/1545",
+ "effort": "high",
+ "chars": 219870,
+ "secs": 1408,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 77381,
+  "completion_tokens": 68302,
+  "total_tokens": 145683,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 67235
+  }
+ },
+ "usd": 0.0418891,
+ "reasoning_chars": 258432,
+ "content": "[{\"type\":\"kolizja\",\"units\":[\"art. 195\",\"art. 244 § 1\"],\"quotes\":[\"Resztę wynagrodzenia dzieli się w równych częściach pomiędzy armatora i czarterującego.\",\"Wynagrodzenie należne statkowi z tytułu ratownictwa morskiego dzieli się po połowie pomiędzy armatora i załogę po odliczeniu szkód poniesionych przez statek oraz wydatków i strat armatora i załogi spowodowanych ratownictwem.\"],\"why\":\"Art. 195 dzieli wynagrodzenie ratownicze należne statkowi w czarterze na czas między armatora i czarterującego, a art. 244 § 1 dzieli to samo wynagrodzenie między armatora i załogę; brak reguły kolizyjnej.\",\"confidence\":0.92},{\"type\":\"kolizja\",\"units\":[\"art. 97 § 2\",\"art. 97 § 3\"],\"quotes\":[\"dłużnik odpowiada tylko do tej niższej granicy\",\"Uprawnienie do ograniczenia odpowiedzialności na podstawie § 1 nie przysługuje dłużnikowi zagranicznemu, który w chwili powoływania się na nie ma stałe miejsce zamieszkania lub główną siedzibę w państwie, którego prawo nie przewiduje ograniczenia odpowiedzialności dla tego rodzaju roszczenia; jeżeli prawo to przewiduje granicę odpowiedzialności wyższą od określonej zgodnie z Konwencją o ograniczeniu odpowiedzialności, stosuje się tę wyższą granicę.\"],\"why\":\"Gdy wierzyciel pochodzi z państwa z niższym limitem, a dłużnik z państwa bez ograniczenia lub z wyższym limitem, § 2 każe ograniczyć odpowiedzialność do niższej granicy, a § 3 odmawia ograniczenia albo każe zastosować wyższą granicę.\",\"confidence\":0.88},{\"type\":\"liczby\",\"units\":[\"art. 32\"],\"quotes\":[\"Okres wymagany do uznania statku za zaginiony nie może być krótszy niż miesiąc ani dłuższy niż 3 miesiące\",\"a jeżeli brak wiadomości o statku pozostaje w związku z działaniami wojennymi – krótszy niż 6 miesięcy\"],\"why\":\"Dla braku wiadomości w związku z działaniami wojennymi przepis wymaga okresu co najmniej 6 miesięcy, podczas gdy ogólny limit to maksymalnie 3 miesiące; nie ma reguły kolizyjnej.\",\"confidence\":0.78},{\"type\":\"kolizja\",\"units\":[\"art. 25 pkt 2\",\"art. 29 § 2\",\"art. 76 § 1\"],\"quotes\":[\"które uzyskały czasową polską przynależność (rejestr tymczasowy)\",\"W rejestrze tymczasowym, oprócz danych wymienionych w § 1 pkt 1–8, 10 i 12, wpisuje się:\",\"Na statku wpisanym do rejestru okrętowego można ustanowić zastaw wpisany do tego rejestru (hipotekę morską).\"],\"why\":\"Rejestr tymczasowy jest częścią rejestru okrętowego, a hipoteka morska może być ustanowiona na statku wpisanym do tego rejestru, ale art. 29 § 2 nie przewiduje wpisu hipoteki (pkt 9) w rejestrze tymczasowym.\",\"confidence\":0.62},{\"type\":\"liczby\",\"units\":[\"art. 315 § 2\",\"art. 317 § 1\"],\"quotes\":[\"Prawo to ubezpieczyciel może wykonać w terminie 7 dni od dnia, w którym dowiedział się o tym, że ubezpieczający dopuścił się zwłoki.\",\"powinien zawiadomić ubezpieczającego o swojej decyzji w ciągu trzech dni od dnia, w którym dowiedział się o zmianie niebezpieczeństwa\"],\"why\":\"W sytuacji zmiany niebezpieczeństwa połączonej ze zwłoką w zawiadomieniu oba przepisy określają termin wykonania odstąpienia: 7 dni (art. 315 § 2) i 3 dni (art. 317 § 1), bez reguły pierwszeństwa.\",\"confidence\":0.55}]"
+}

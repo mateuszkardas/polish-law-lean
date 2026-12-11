@@ -1,0 +1,34 @@
+{
+ "bundle": 40,
+ "elis": [
+  "DU/2006/379",
+  "DU/2006/546",
+  "DU/2006/550",
+  "DU/2006/648",
+  "DU/2006/649",
+  "DU/2006/650",
+  "DU/2006/651",
+  "DU/2006/708",
+  "DU/2006/709",
+  "DU/2006/710",
+  "DU/2006/711",
+  "DU/2006/1043"
+ ],
+ "chars": 925007,
+ "secs": 304,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 331221,
+  "completion_tokens": 20187,
+  "total_tokens": 351408,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 18999
+  }
+ },
+ "usd": 0.0432156,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2006/708\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 14ac\"],\n    \"quotes\": [\"a także wzory protokołów, o których mowa w art. 14aa ust. 9 i art. 14ab ust. 9\"],\n    \"why\": \"Art. 14aa ust. 9 i art. 14ab ust. 9 dotyczą pouczenia osoby kontrolowanej, a nie protokołu. Protokoły z tych czynności regulują art. 14aa ust. 10 i art. 14ab ust. 10, więc odesłanie wskazuje jednostki o innej treści.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/2006/709\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 10 ust. 1b\"],\n    \"quotes\": [\"Żołnierzom tym przysługują uprawnienia, o których mowa w art. 26, art. 28 i art. 30.\"],\n    \"why\": \"Przepis dotyczy żołnierzy wchodzących w skład zespołów zadaniowych tworzonych w SWW, a art. 30 reguluje użycie środków przymusu bezpośredniego przez funkcjonariuszy SKW. Dla SWW właściwy jest art. 30a.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2006/651\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 19 ust. 1\", \"art. 19 ust. 3\"],\n    \"quotes\": [\"w pozostałej części przekazuje się na Fundusz Pracy\", \"walne zgromadzenie może podjąć uchwałę o przekazaniu środków określonych w ust. 1 na rzecz organizacji pozarządowych\"],\n    \"why\": \"Art. 19 ust. 1 nakazuje przekazanie pozostałych środków na Fundusz Pracy, a ust. 3 pozwala walnemu zgromadzeniu przekazać te same środki innym podmiotom. Brak reguły kolizyjnej rozstrzygającej, który tryb ma pierwszeństwo.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2006/651\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 15 ust. 5 pkt 3\", \"art. 15 ust. 5 pkt 4\"],\n    \"quotes\": [\n      \"organ jednostki samorządu terytorialnego właściwej ze względu na miejsce udzielenia pomocy – w przypadkach, o których mowa w ust. 1 pkt 1, 4 i 5 oraz w art. 5a ust. 5 i 6;\",\n      \"minister właściwy do spraw zabezpieczenia społecznego lub działające na jego zlecenie podmioty – w przypadkach, o których mowa w ust. 1 pkt 1 i 5.\"\n    ],\n    \"why\": \"Dla wsparcia z art. 15 ust. 1 pkt 1 i 5 zaświadczenie ma wydawać jednocześnie organ samorządu terytorialnego i minister albo jego podmiot. Przepisy nie określają, który organ jest właściwy.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2006/708\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 99b ust. 1 pkt 1\", \"art. 99b ust. 1 pkt 2\"],\n    \"quotes\": [\n      \"25 lat służby, ale nie więcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie albo\",\n      \"28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie.\"\n    ],\n    \"why\": \"Przy dokładnie 28 latach i 6 miesiącach służby spełnione są jednocześnie przesłanki z pkt 1 i pkt 2, którym przypisano różne kwoty świadczenia. Brak reguły rozstrzygającej ten zbieg.\",\n    \"confidence\": 0.6\n  },\n  {\n    \"eli\": \"DU/2006/710\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 83b ust. 1 pkt 1\", \"art. 83b ust. 1 pkt 2\"],\n    \"quotes\": [\n      \"25 lat służby, ale nie więcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie albo\",\n      \"28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie.\"\n    ],\n    \"why\": \"Przy dokładnie 28 latach i 6 miesiącach służby spełnione są jednocześnie oba progi, z różnymi kwotami. Brak reguły pierwszeństwa lub wyłączenia.\",\n    \"confidence\": 0.6\n  }\n]"
+}

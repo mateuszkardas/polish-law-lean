@@ -1,0 +1,29 @@
+{
+ "bundle": 41,
+ "elis": [
+  "DU/2006/1045",
+  "DU/2006/1076",
+  "DU/2006/1077",
+  "DU/2006/1119",
+  "DU/2006/1121",
+  "DU/2006/1199",
+  "DU/2006/1200"
+ ],
+ "chars": 892233,
+ "secs": 391,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 321946,
+  "completion_tokens": 36872,
+  "total_tokens": 358818,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35228
+  }
+ },
+ "usd": 0.050630600000000005,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2006/1045\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 15 ust. 3\", \"art. 15 ust. 1 pkt 2\"],\n    \"quotes\": [\"o którym mowa w ust. 1 pkt 2 lit. a.\", \"pasz zawierających substancję lub produkt, z wyłączeniem czynników patogennych obecnych w paszy lub na jej powierzchni\"],\n    \"why\": \"Art. 15 ust. 3 odsyła do art. 15 ust. 1 pkt 2 lit. a, ale pkt 2 nie ma wyodrębnionej litery a) – zawiera jedną całą treść bez literowania.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/2006/1045\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 37 ust. 4 pkt 2\", \"art. 37 ust. 3\"],\n    \"quotes\": [\"w ust. 2 lub 3.\", \"3. (uchylony)\"],\n    \"why\": \"Organ ma odmówić wpisu, gdy wniosek nie spełnia wymagań z ust. 2 lub 3, lecz ust. 3 jest w tym tekście uchylony, więc odesłanie prowadzi do nieistniejącej normy.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/2006/1076\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 10a\", \"art. 5 ust. 10\"],\n    \"quotes\": [\"Przepisy art. 5 ust. 2–9 i 10 oraz art. 6, 7 i 9 stosuje się\", \"10. (uchylony).\"],\n    \"why\": \"Art. 10a nakazuje stosować art. 5 ust. 10, ale ust. 10 jest uchylony w tym samym akcie.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2006/1076\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 10d ust. 3\", \"art. 5 ust. 10\"],\n    \"quotes\": [\"stosuje się przepisy art. 5 ust. 1a–10 oraz art. 5a–7\", \"10. (uchylony).\"],\n    \"why\": \"Zakres stosowania obejmuje art. 5 ust. 10, który został uchylony, więc odesłanie obejmuje jednostkę bez treści normatywnej.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2006/1076\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 10g ust. 3\", \"art. 5 ust. 10\"],\n    \"quotes\": [\"stosuje się przepisy art. 5 ust. 1a–10.\", \"10. (uchylony).\"],\n    \"why\": \"Podobnie jak w art. 10d ust. 3, odesłanie do art. 5 ust. 1a–10 obejmuje uchylony ust. 10.\",\n    \"confidence\": 0.9\n  },\n  {\n    \"eli\": \"DU/2006/1121\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 46 ust. 3 pkt 1\", \"art. 31 ust. 2\"],\n    \"quotes\": [\"o którym mowa w art. 31 ust. 2 niniejszej ustawy\", \"Marszałkowie województw sporządzają corocznie, w terminach określonych przez dysponenta Funduszu, wkłady do planów finansowych.\"],\n    \"why\": \"Przepis wskazuje art. 31 ust. 2 jako podstawę umocowania Dyrektora Krajowego Biura, ale art. 31 ust. 2 dotyczy zupełnie innej materii – wkładów do planów finansowych sporządzanych przez marszałków województw.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/2006/1121\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 46 ust. 3 pkt 2\", \"art. 31 ust. 3\"],\n    \"quotes\": [\"o których mowa w art. 31 ust. 3 niniejszej ustawy\", \"Środki na wynagrodzenia pracowników wykonujących zadania w zakresie ochrony roszczeń pracowniczych oraz na pozostałe koszty obsługi marszałkowie województw otrzymują\"],\n    \"why\": \"Art. 46 ust. 3 pkt 2 odsyła do art. 31 ust. 3 w sprawie kierowników Biur Terenowych, ale art. 31 ust. 3 reguluje finansowanie wynagrodzeń i kosztów obsługi po stronie marszałków województw.\",\n    \"confidence\": 0.95\n  },\n  {\n    \"eli\": \"DU/2006/1199\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 23 ust. 1g\", \"art. 35c\"],\n    \"quotes\": [\"Wysokość Narodowego Celu Wskaźnikowego wynosi 14,9 %.\", \"1) 9,2 % – w roku 2025; 2) 10 % – w roku 2026; 3) 10 % – w roku 2027; 4) 10 % – w roku 2028; 5) 10 % – w roku 2029.\"],\n    \"why\": \"Ten sam Narodowy Cel Wskaźnikowy jest raz ustalony na 14,9 %, a w art. 35c na 9,2 % lub 10 % dla lat 2025–2029; art. 23 ust. 1g nie zawiera wyraźnego zastrzeżenia do art. 35c.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2006/1199\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 33 ust. 1 pkt 1d\", \"art. 33 ust. 9\"],\n    \"quotes\": [\"nie przekazał w terminie organowi rejestrowemu informacji, o której mowa w art. 28p ust. 2\", \"w zakresie pkt 1–2, 3–3b, 8, 8b, 8f i 9 – Dyrektor Generalny Krajowego Ośrodka Wsparcia Rolnictwa\"],\n    \"why\": \"Art. 33 ust. 1 pkt 1d przewiduje karę pieniężną, ale wyliczenie organów właściwych w art. 33 ust. 9 nie obejmuje pkt 1d, więc kara pozostaje bez wskazanego organu wymierzającego.\",\n    \"confidence\": 0.75\n  }\n]"
+}

@@ -1,0 +1,21 @@
+{
+ "eli": "DU/2018/1668",
+ "effort": "high",
+ "chars": 561026,
+ "secs": 974,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 197653,
+  "completion_tokens": 57164,
+  "total_tokens": 254817,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 56212
+  }
+ },
+ "usd": 0.0483473,
+ "reasoning_chars": 276562,
+ "content": "[{\"type\":\"liczby\",\"units\":[\"art. 284 ust. 3\",\"art. 300 ust. 1 pkt 1\"],\"quotes\":[\"Karę upomnienia uważa się za niebyłą po roku od dnia doręczenia zawiadomienia o ukaraniu.\",\"pkt 1–3 – ulegają zatarciu po upływie 3 lat\"],\"why\":\"Upomnienie jest karą z art. 276 ust. 1 pkt 1; jeden przepis uznaje ją za niebyłą po roku, a drugi każe zacierać kary pkt 1–3 dopiero po 3 latach.\",\"confidence\":0.9},{\"type\":\"liczby\",\"units\":[\"art. 396 ust. 5\",\"art. 397 ust. 2\",\"art. 399 ust. 1\"],\"quotes\":[\"Środki finansowe są wypłacane przez okres 4 lat.\",\"w okresie 3 lat\",\"W ostatnim roku okresu, o którym mowa w art. 396 ust. 5, dokonuje się końcowej ewaluacji realizacji planu.\"],\"why\":\"Plan w konkursie regionalnym obejmuje 3 lata, ale finansowanie i końcowa ewaluacja są odniesione do okresu 4 lat.\",\"confidence\":0.9},{\"type\":\"odeslanie\",\"units\":[\"art. 45 ust. 4 pkt 4\",\"art. 36 ust. 11\"],\"quotes\":[\"uczelnia nie nadaje stopni naukowych i stopni w zakresie sztuki; przepis art. 36 ust. 11 stosuje się odpowiednio\",\"Likwidator zapewnia studentom oraz doktorantom możliwość kontynuowania kształcenia; przepisy art. 82 i art. 206 stosuje się odpowiednio.\"],\"why\":\"W kontekście zaprzestania nadawania stopni odesłano do przepisu o kontynuowaniu kształcenia, który powtarza art. 45 ust. 2; sprawy niezakończonych postępowań reguluje art. 36 ust. 12.\",\"confidence\":0.85},{\"type\":\"kolizja\",\"units\":[\"art. 149 ust. 1\",\"art. 150 ust. 1\",\"art. 150a\"],\"quotes\":[\"może tworzyć wyłącznie jednoosobowe spółki kapitałowe, z zastrzeżeniem art. 150 ust. 1, zwane dalej „spółkami celowymi”\",\"Wspólnikami lub akcjonariuszami spółki celowej mogą być wyłącznie uczelnie.\",\"mogą tworzyć spółki celowe, w których udziałowcami lub wspólnikami mogą być instytuty badawcze, instytuty Sieci Łukasiewicz lub instytuty PAN.\"],\"why\":\"Ten sam termin „spółka celowa” raz jest ograniczony do jednoosobowej spółki uczelni (lub kilku uczelni), a raz dopuszcza jako wspólników instytuty.\",\"confidence\":0.8},{\"type\":\"kolizja\",\"units\":[\"art. 343a ust. 3\",\"art. 343a ust. 4\"],\"quotes\":[\"Dostęp do danych zawartych w wykazie cudzoziemców przysługuje:\",\"Danych osobowych objętych wykazem cudzoziemców nie udostępnia się.\"],\"why\":\"Ust. 3 przyznaje dostęp do danych wykazu cudzoziemców wskazanym podmiotom, a ust. 4 mówi, że danych tych nie udostępnia się.\",\"confidence\":0.6},{\"type\":\"kolizja\",\"units\":[\"art. 344 ust. 3\",\"art. 344 ust. 4\"],\"quotes\":[\"Dostęp do danych zawartych w wykazie przysługuje:\",\"Danych osobowych objętych wykazem nie udostępnia się.\"],\"why\":\"Analogicznie: ust. 3 określa podmioty uprawnione do dostępu, a ust. 4 zakazuje udostępniania danych osobowych wykazu.\",\"confidence\":0.6}]"
+}

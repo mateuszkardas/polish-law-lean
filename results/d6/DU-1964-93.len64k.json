@@ -1,0 +1,21 @@
+{
+ "eli": "DU/1964/93",
+ "effort": "high",
+ "chars": 477753,
+ "secs": 628,
+ "finish": "length",
+ "usage": {
+  "prompt_tokens": 166136,
+  "completion_tokens": 64000,
+  "total_tokens": 230136,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 64000
+  }
+ },
+ "usd": 0.04861360000000001,
+ "reasoning_chars": 289418,
+ "content": ""
+}

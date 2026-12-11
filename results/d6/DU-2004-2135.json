@@ -1,0 +1,21 @@
+{
+ "eli": "DU/2004/2135",
+ "effort": "high",
+ "chars": 836249,
+ "secs": 1440,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 288851,
+  "completion_tokens": 79665,
+  "total_tokens": 368516,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 78523
+  }
+ },
+ "usd": 0.0687176,
+ "reasoning_chars": 345026,
+ "content": "[{\"type\":\"odeslanie\",\"units\":[\"art. 106 ust. 10 pkt 5\",\"art. 21\"],\"quotes\":[\"obowiązków, o których mowa w art. 20 i art. 21\",\"Art. 21. (uchylony)\"],\"why\":\"Art. 106 ust. 10 pkt 5 odsyła do obowiązków z art. 20 i art. 21, ale art. 21 jest w tym tekście uchylony, więc odesłanie prowadzi do jednostki bez treści normatywnej.\",\"confidence\":0.98},{\"type\":\"odeslanie\",\"units\":[\"art. 19a ust. 2 pkt 1 lit. c\",\"art. 20 ust. 1a\"],\"quotes\":[\"termin udzielenia świadczenia wynikający z listy oczekujących na udzielenie świadczenia, o której mowa w art. 20 ust. 1a\",\"Na liście oczekujących na udzielenie świadczenia nie umieszcza się świadczeniobiorców kontynuujących leczenie u danego świadczeniodawcy.\"],\"why\":\"Art. 20 ust. 1a nie tworzy listy oczekujących, lecz wyłącza z niej świadczeniobiorców kontynuujących leczenie; listy oczekujących dotyczą art. 20 ust. 2 i ust. 12.\",\"confidence\":0.95},{\"type\":\"odeslanie\",\"units\":[\"art. 252 pkt 1\",\"art. 196–228\"],\"quotes\":[\"art. 201, który wchodzi w życie z dniem 1 stycznia 2005 r.\",\"Art. 196–228. (pominięte)\"],\"why\":\"Art. 252 pkt 1 odsyła do art. 201, ale art. 201 należy do działu X oznaczonego jako pominięty, więc tej jednostki nie ma w przedstawionym tekście.\",\"confidence\":0.95},{\"type\":\"odeslanie\",\"units\":[\"art. 97 ust. 3 pkt 10\",\"art. 102 ust. 5 pkt 29\"],\"quotes\":[\"wyliczanie kwot, o których mowa w art. 4 i art. 34 ustawy o refundacji oraz w art. 102 ust. 5 pkt 29\",\"gromadzenie i przetwarzanie informacji dotyczących umów, o których mowa w art. 41 ustawy o refundacji\"],\"why\":\"Art. 97 ust. 3 pkt 10 wskazuje art. 102 ust. 5 pkt 29 jako źródło kwot, a ten punkt dotyczy gromadzenia informacji o umowach, a nie wyliczania kwot.\",\"confidence\":0.9},{\"type\":\"liczby\",\"units\":[\"art. 67 ust. 4\",\"art. 67 ust. 5\"],\"quotes\":[\"ustaje po upływie 30 dni od dnia wygaśnięcia obowiązku ubezpieczenia zdrowotnego\",\"wygasa po upływie 6 miesięcy od dnia zakończenia nauki\",\"wygasa po upływie 4 miesięcy od ich ukończenia\"],\"why\":\"Dla osoby kończącej szkołę albo studia ust. 4 przewiduje 30 dni, a ust. 5 odpowiednio 6 albo 4 miesiące; nie ma wyraźnej reguły pierwszeństwa.\",\"confidence\":0.8},{\"type\":\"liczby\",\"units\":[\"art. 86 ust. 2b\",\"art. 84a\"],\"quotes\":[\"Kasa Rolniczego Ubezpieczenia Społecznego przekazuje do Funduszu miesięcznie 155 167 tys. zł.\",\"Kwota przekazywana Funduszowi w danym miesiącu obejmuje składki na ubezpieczenie zdrowotne pobrane od rolników na podstawie art. 84a w poprzednim miesiącu wraz z pobranymi odsetkami.\"],\"why\":\"Pierwsze zdanie ustala sztywną kwotę miesięczną, a drugie opisuje tę samą kwotę jako sumę faktycznie pobranych składek i odsetek; przy różnicy nie wskazano, która wartość ma pierwszeństwo.\",\"confidence\":0.75},{\"type\":\"kolizja\",\"units\":[\"art. 18 ust. 2\"],\"quotes\":[\"z tym że opłata nie może być wyższa niż kwota odpowiadająca 70 % miesięcznego dochodu na osobę w rodzinie\",\"opłata ta wynosi nie mniej niż 200 % najniższej emerytury\"],\"why\":\"Dla dziecka umieszczonego przez sąd ust. 2 jednocześnie ogranicza opłatę do 70 % dochodu i nakazuje minimum 200 % najniższej emerytury; gdy 70 % dochodu jest niższe, przepis daje dwa różne skutki bez reguły kolizyjnej.\",\"confidence\":0.75}]"
+}

@@ -1,0 +1,37 @@
+{
+ "bundle": 48,
+ "elis": [
+  "DU/2009/417",
+  "DU/2009/419",
+  "DU/2009/504",
+  "DU/2009/556",
+  "DU/2009/619",
+  "DU/2009/641",
+  "DU/2009/666",
+  "DU/2009/700",
+  "DU/2009/740",
+  "DU/2009/741",
+  "DU/2009/799",
+  "DU/2009/800",
+  "DU/2009/964",
+  "DU/2009/1052",
+  "DU/2009/1070"
+ ],
+ "chars": 859922,
+ "secs": 682,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 305575,
+  "completion_tokens": 50623,
+  "total_tokens": 356198,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 49520
+  }
+ },
+ "usd": 0.055869,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2009/419\",\"type\":\"odeslanie\",\"units\":[\"art. 8a ust. 2\"],\"quotes\":[\"Przepisy ust. 8b stosuje się odpowiednio.\"],\"why\":\"Art. 8a ma tylko ust. 1 i 2, więc wskazany „ust. 8b” nie istnieje. Odesłanie prowadzi do nieistniejącej jednostki wewnątrz tego samego artykułu.\",\"confidence\":0.97},{\"eli\":\"DU/2009/619\",\"type\":\"odeslanie\",\"units\":[\"art. 27 ust. 2 pkt 2\"],\"quotes\":[\"w umowie o dofinansowanie lub w decyzji, o której mowa w art. 9 pkt 4 lit. b\"],\"why\":\"W art. 9 pkt 4 lit. a jest mowa o decyzji, a lit. b o umowie o dofinansowanie. Przepis odsyła więc do „decyzji” w jednostce, która decyzji nie reguluje.\",\"confidence\":0.95},{\"eli\":\"DU/2009/799\",\"type\":\"kolizja\",\"units\":[\"art. 7 ust. 2 pkt 1\",\"art. 3 ust. 2a\"],\"quotes\":[\"wpłaty, o których mowa w art. 3 ust. 1, 2 i 6a\",\"Wpłaty na fundusz promocji, o którym mowa w art. 2 ust. 1 pkt 10, są naliczane w wysokości 0,2 % wartości netto od roślin oleistych\"],\"why\":\"Art. 3 ust. 2a ustanawia wpłaty na Fundusz Promocji Roślin Oleistych, ale art. 7 ust. 2 pkt 1 wymienia tylko wpłaty z art. 3 ust. 1, 2 i 6a. Główne wpłaty na jeden z funduszy nie zostały więc ujęte w katalogu jego dochodów.\",\"confidence\":0.88},{\"eli\":\"DU/2009/666\",\"type\":\"liczby\",\"units\":[\"art. 8 ust. 1\",\"art. 9 ust. 2 pkt 2\"],\"quotes\":[\"Wprowadzane do obrotu baterie i akumulatory, w tym baterie i akumulatory zamontowane w sprzęcie, nie mogą zawierać więcej niż 0,0005 % wagowo rtęci.\",\"ogniwa guzikowe powinny być oznakowane symbolem chemicznym Hg, jeżeli zawierają powyżej 0,0005 % wagowo rtęci\"],\"why\":\"Ten sam próg zawartości rtęci jest zarazem maksymalnym dopuszczalnym stężeniem i progiem obowiązkowego oznakowania Hg. Bateria wymagająca oznaczenia Hg przekraczałaby limit z art. 8 ust. 1, a przy dokładnie 0,0005 % oznaczenie nie byłoby wymagane.\",\"confidence\":0.86},{\"eli\":\"DU/2009/740\",\"type\":\"pojecie\",\"units\":[\"art. 29 ust. 1\",\"art. 29 ust. 3\"],\"quotes\":[\"dyrektorowi okręgowego urzędu miar właściwego ze względu na siedzibę albo miejsce zamieszkania importera\",\"dyrektora okręgowego urzędu miar właściwego ze względu na siedzibę albo miejsce zamieszkania producenta\"],\"why\":\"Dla importera butelek miarowych właściwość organu określa się raz według siedziby lub miejsca zamieszkania importera, a przy zmianach danych z ust. 2 według siedziby lub miejsca zamieszkania producenta. Dane z ust. 2 dotyczą importera, nie producenta, więc ten sam podmiot kierowany jest do dwóch różnych organów.\",\"confidence\":0.85},{\"eli\":\"DU/2009/419\",\"type\":\"pojecie\",\"units\":[\"art. 8f\"],\"quotes\":[\"pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań\",\"Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.\",\"Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.\"],\"why\":\"Ten sam dokument jest opisany raz jako oświadczenie obarczone odpowiedzialnością za fałszywe zeznania, a raz za fałszywe oświadczenie. Klauzula dotyczy oświadczenia, choć ma zastępować pouczenie o zeznaniach – są to różne pojęcia prawne.\",\"confidence\":0.7}]"
+}

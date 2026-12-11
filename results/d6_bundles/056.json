@@ -1,0 +1,31 @@
+{
+ "bundle": 56,
+ "elis": [
+  "DU/2011/1038",
+  "DU/2011/1039",
+  "DU/2011/1060",
+  "DU/2011/1092",
+  "DU/2011/1096",
+  "DU/2011/1133",
+  "DU/2011/1175",
+  "DU/2011/1203",
+  "DU/2011/1240"
+ ],
+ "chars": 999014,
+ "secs": 251,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 350616,
+  "completion_tokens": 28209,
+  "total_tokens": 378825,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 27561
+  }
+ },
+ "usd": 0.0491661,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2011/1039\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 43 ust. 5\", \"art. 48 ust. 2\"],\n    \"quotes\": [\n      \"Dane pielęgniarek i położnych, których prawo wykonywania zawodu wygasło, są usuwane z rejestrów, o których mowa w ust. 3 i 4, po upływie 15 lat od dnia wygaśnięcia prawa wykonywania zawodu.\",\n      \"Dane zawarte w rejestrach nie mogą być z nich usunięte.\"\n    ],\n    \"why\": \"Art. 43 ust. 5 nakazuje usunięcie danych po 15 latach z rejestrów obejmujących także rejestry prowadzone przez okręgowe rady, a art. 48 ust. 2 zakazuje usuwania danych z tych rejestrów. Brak reguły kolizyjnej rozstrzygającej tę sprzeczność.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2011/1038\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 48 ust. 6\", \"art. 48 ust. 8\"],\n    \"quotes\": [\n      \"Jeżeli Naczelny Rzecznik nie przychyli się do zażalenia, kieruje je do okręgowego sądu.\",\n      \"Naczelny Sąd rozpoznaje zażalenie oraz orzeka w składzie trzyosobowym.\"\n    ],\n    \"why\": \"Art. 48 ust. 6 kieruje zażalenie do okręgowego sądu, natomiast art. 48 ust. 8 stanowi, że rozpoznaje je Naczelny Sąd. Tekst nie wskazuje, że ust. 8 dotyczy wyłącznie zażalenia z ust. 7.\",\n    \"confidence\": 0.62\n  },\n  {\n    \"eli\": \"DU/2011/1240\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 27 ust. 4\", \"art. 23\"],\n    \"quotes\": [\n      \"Przepis art. 23 stosuje się odpowiednio.\",\n      \"Nadzór nad ratownictwem wodnym sprawuje minister właściwy do spraw wewnętrznych.\"\n    ],\n    \"why\": \"W przepisie o ponownym przekazaniu protokołu kontroli do podpisania odesłano do art. 23, który reguluje nadzór nad ratownictwem wodnym, a nie procedurę podpisywania protokołu lub zastrzeżeń. Odesłanie prowadzi więc do jednostki o oczywiście innej treści.\",\n    \"confidence\": 0.6\n  }\n]"
+}

@@ -1,0 +1,23 @@
+{
+ "bundle": 98,
+ "elis": [
+  "DU/2026/62"
+ ],
+ "chars": 1482797,
+ "secs": 251,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 645755,
+  "completion_tokens": 10270,
+  "total_tokens": 656025,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10267
+  }
+ },
+ "usd": 0.0697105,
+ "estimated": false,
+ "content": "[]"
+}

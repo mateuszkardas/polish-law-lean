@@ -1,0 +1,35 @@
+{
+ "bundle": 73,
+ "elis": [
+  "DU/2017/1051",
+  "DU/2017/1086",
+  "DU/2017/1089",
+  "DU/2017/1132",
+  "DU/2017/1473",
+  "DU/2017/1491",
+  "DU/2017/1529",
+  "DU/2017/1530",
+  "DU/2017/1774",
+  "DU/2017/1909",
+  "DU/2017/1971",
+  "DU/2017/2111",
+  "DU/2017/2184"
+ ],
+ "chars": 854987,
+ "secs": 496,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 299792,
+  "completion_tokens": 48605,
+  "total_tokens": 348397,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 47326
+  }
+ },
+ "usd": 0.054281699999999995,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2017/1089\",\"type\":\"liczby\",\"units\":[\"art. 162 ust. 2 pkt 2\",\"art. 159 ust. 5a\"],\"quotes\":[\"przy karach pieniężnych łączna kara pieniężna nie może przekraczać sumy tych kar i kwoty 250 000 zł ani nie może być niższa od najwyższej z orzeczonych kar pieniężnych\",\"karę, o której mowa w ust. 1 pkt 2, wymierza się do kwoty 500 000 zł\"],\"why\":\"Kara łączna jest ograniczona do 250 000 zł, ale jednocześnie nie może być niższa od najwyższej kary jednostkowej. W przypadkach z art. 159 ust. 5a kara jednostkowa może wynieść 500 000 zł, co czyni oba wymagania niemożliwymi do jednoczesnego spełnienia.\",\"confidence\":0.95},{\"eli\":\"DU/2017/1530\",\"type\":\"odeslanie\",\"units\":[\"art. 46\",\"art. 10 ust. 1 pkt 3–10\"],\"quotes\":[\"Podmioty, o których mowa w art. 10 ust. 1 pkt 3–10\",\"9) przedstawiciel Rady Głównej Nauki i Szkolnictwa Wyższego.\"],\"why\":\"Art. 10 ust. 1 kończy wyliczenie na pkt 9, więc odesłanie w art. 46 do pkt 3–10 obejmuje nieistniejący pkt 10.\",\"confidence\":0.85},{\"eli\":\"DU/2017/1051\",\"type\":\"odeslanie\",\"units\":[\"art. 58 ust. 2\",\"art. 12 pkt 5\"],\"quotes\":[\"Członków pierwszego składu Panelu minister właściwy do spraw kultury fizycznej powołuje bez uprzedniego zasięgania opinii, o której mowa w art. 12 pkt 5.\",\"5) (uchylony)\"],\"why\":\"Przepis nakazuje pominąć opinię wskazaną w art. 12 pkt 5, ale ten punkt jest w tekście uchylony. Odesłanie nie prowadzi do żadnej istniejącej treści normatywnej.\",\"confidence\":0.8},{\"eli\":\"DU/2017/1089\",\"type\":\"odeslanie\",\"units\":[\"art. 291\",\"art. 107\",\"art. 108 ust. 5\"],\"quotes\":[\"Stawkę dodatku ustala się na zasadach określonych w art. 108 ust. 5. Pierwsza ocena, o której mowa w art. 107, jest przeprowadzana po upływie 6 miesięcy od dnia wejścia w życie niniejszej ustawy.\",\"Art. 107. (uchylony)\",\"Art. 108. (uchylony)\"],\"why\":\"Art. 291 odsyła do art. 108 ust. 5 i art. 107, podczas gdy oba artykuły są w tym samym tekście oznaczone jako uchylone.\",\"confidence\":0.8},{\"eli\":\"DU/2017/1089\",\"type\":\"odeslanie\",\"units\":[\"art. 285 ust. 1 i 2\",\"art. 136\"],\"quotes\":[\"Przepis art. 136 stosuje się do badań ustawowych sprawozdań finansowych jednostek zainteresowania publicznego sporządzonych za lata obrotowe rozpoczynające się po dniu 31 grudnia 2017 r.\",\"Usługi zabronione, o których mowa w art. 136\",\"Art. 136. (uchylony)\"],\"why\":\"Przepis przejściowy nakazuje stosowanie art. 136 oraz odwołuje się do usług w nim określonych, ale art. 136 jest w tekście uchylony.\",\"confidence\":0.8},{\"eli\":\"DU/2017/1089\",\"type\":\"odeslanie\",\"units\":[\"art. 284 ust. 2\",\"art. 134 ust. 1\"],\"quotes\":[\"Przepis art. 134 ust. 1 stosuje się do badań sprawozdań finansowych sporządzonych za lata obrotowe rozpoczynające się po dniu 31 grudnia 2017 r.\",\"1. (uchylony)\"],\"why\":\"Art. 284 ust. 2 nakazuje stosować art. 134 ust. 1, który w tym samym akcie jest uchylony, więc odesłanie jest puste.\",\"confidence\":0.8},{\"eli\":\"DU/2017/1086\",\"type\":\"kolizja\",\"units\":[\"art. 28 ust. 1\",\"art. 28 ust. 2 i 3\"],\"quotes\":[\"Roszczenie, o którym mowa w art. 26 ust. 1, nie ulega przedawnieniu.\",\"roszczenie, o którym mowa w art. 26 ust. 1, wygasa po upływie 3 lat\"],\"why\":\"Ust. 1 wyłącza przedawnienie roszczenia z art. 26 ust. 1, a ust. 2 i 3 przewidują jego wygaśnięcie po 3 latach (maksymalnie po 75 lub 30 latach) dla wskazanych dóbr kultury. Brak wyraźnej reguły kolizyjnej między brakiem przedawnienia a terminami wygaśnięcia.\",\"confidence\":0.6}]"
+}

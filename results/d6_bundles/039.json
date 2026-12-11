@@ -1,0 +1,36 @@
+{
+ "bundle": 39,
+ "elis": [
+  "DU/2005/1414",
+  "DU/2005/1415",
+  "DU/2005/1418",
+  "DU/2005/1459",
+  "DU/2005/1485",
+  "DU/2005/1493",
+  "DU/2005/1537",
+  "DU/2005/1539",
+  "DU/2005/2251",
+  "DU/2005/2258",
+  "DU/2005/2259",
+  "DU/2006/61",
+  "DU/2006/127",
+  "DU/2006/319"
+ ],
+ "chars": 980860,
+ "secs": 599,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 347155,
+  "completion_tokens": 61131,
+  "total_tokens": 408286,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 60060
+  }
+ },
+ "usd": 0.065281,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2006/61\",\n    \"type\": \"odesłanie\",\n    \"units\": [\"art. 12 pkt 4\"],\n    \"quotes\": [\"4) zasady udzielania finansowania, o którym mowa w art. 7 ust. 6.\", \"6. (uchylony).\"],\n    \"why\": \"Art. 12 pkt 4 nakazuje ministrowi transportu uregulować w umowie z BGK zasady udzielania finansowania „o którym mowa w art. 7 ust. 6”, tymczasem art. 7 ust. 6 w tym samym tekście jest oznaczony jako „(uchylony)” – odesłanie prowadzi do nieistniejącej normy.\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2005/1493\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 9c ust. 5\", \"art. 9e ust. 4\"],\n    \"quotes\": [\"Osoby, o których mowa w ust. 1 pkt 3, mają dostęp do dokumentacji, z wyłączeniem dostępu do dokumentacji zawierającej dane osób doznających przemocy domowej\", \"Osoby, o których mowa w art. 9c ust. 1 pkt 3, mają dostęp do dokumentacji, z wyłączeniem dostępu do dokumentacji zawierającej dane osób doznających przemocy domowej\"],\n    \"why\": \"Dwa przepisy regulują ten sam dostęp osób stosujących przemoc do dokumentacji, ale odmiennie: art. 9c ust. 5 pkt 2–3 mówi o „grupach roboczych” i wyłącza dokumenty dotyczące także osób podejrzanych o stosowanie przemocy, a art. 9e ust. 4 pkt 2–3 mówi o „grupach diagnostyczno-pomocowych” i wyłącza tylko dokumenty dotyczące osób stosujących przemoc. Brak reguły kolizyjnej („z zastrzeżeniem”, „stosuje się odpowiednio”), a termin „grupa robocza” nie występuje poza art. 9c ust. 5.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/2005/1493\",\n    \"type\": \"odesłanie\",\n    \"units\": [\"art. 6 ust. 4a\"],\n    \"quotes\": [\"o których mowa w ust. 2 pkt 3, ust. 3 pkt 4 oraz w art. 3 pkt 4\"],\n    \"why\": \"Art. 3 nie zawiera jednostki redakcyjnej „pkt 4” na tym poziomie – właściwym przepisem o schronieniu w specjalistycznym ośrodku wsparcia jest art. 3 ust. 1 pkt 4. Odesłanie wskazuje zatem jednostkę, która w tekście nie istnieje.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2006/127\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 25 ust. 1 pkt 3\", \"art. 26 ust. 1 pkt 21\", \"art. 26 ust. 1 pkt 22\"],\n    \"quotes\": [\"wprowadza na rynek produkty pochodzenia zwierzęcego pozyskane ze zwierząt lub od zwierząt, którym podawano produkty lecznicze, lub produkty pochodzenia zwierzęcego będące zwierzętami, którym podawano produkty lecznicze, i te produkty pochodzenia zwierzęcego pozyskano przed upływem okresu karencji\", \"wprowadza na rynek produkty pochodzenia zwierzęcego pozyskane ze zwierząt lub od zwierząt, którym podawano produkty lecznicze, jeżeli te produkty pochodzenia zwierzęcego pozyskano przed upływem okresu karencji określonego dla danego produktu leczniczego\"],\n    \"why\": \"Ten sam czyn (wprowadzenie na rynek produktów pozyskanych przed upływem okresu karencji) jest jednocześnie zagrożony karą kryminalną w art. 25 ust. 1 pkt 3 (grzywna, ograniczenie wolności albo pozbawienie wolności do lat 3) i karą pieniężną w art. 26 ust. 1 pkt 21–22, przy braku reguły kolizyjnej wskazującej, który reżim odpowiedzialności stosuje się.\",\n    \"confidence\": 0.4\n  }\n]"
+}

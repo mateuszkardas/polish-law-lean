@@ -1,0 +1,37 @@
+{
+ "bundle": 9,
+ "elis": [
+  "DU/1991/75",
+  "DU/1991/91",
+  "DU/1991/92",
+  "DU/1991/131",
+  "DU/1991/149",
+  "DU/1991/179",
+  "DU/1991/234",
+  "DU/1991/235",
+  "DU/1991/236",
+  "DU/1991/259",
+  "DU/1991/266",
+  "DU/1991/287",
+  "DU/1991/335",
+  "DU/1991/351",
+  "DU/1991/373"
+ ],
+ "chars": 832619,
+ "secs": 445,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 298399,
+  "completion_tokens": 47680,
+  "total_tokens": 346079,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 47677
+  }
+ },
+ "usd": 0.0536799,
+ "estimated": false,
+ "content": "[]"
+}

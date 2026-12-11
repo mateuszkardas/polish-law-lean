@@ -1,0 +1,28 @@
+{
+ "bundle": 78,
+ "elis": [
+  "DU/2018/1432",
+  "DU/2018/1480",
+  "DU/2018/1540",
+  "DU/2018/1546",
+  "DU/2018/1560",
+  "DU/2018/1629"
+ ],
+ "chars": 625971,
+ "secs": 519,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 222989,
+  "completion_tokens": 51277,
+  "total_tokens": 274266,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 50078
+  }
+ },
+ "usd": 0.0479374,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2018/1480\",\"type\":\"odeslanie\",\"units\":[\"art. 44 ust. 4\",\"art. 44 ust. 3 pkt 1 lit. f\"],\"quotes\":[\"Składający oświadczenia, o których mowa w ust. 3 pkt 1 lit. d–f oraz pkt 2\",\"f) (uchylona)\"],\"why\":\"Art. 44 ust. 4 nakłada obowiązek klauzuli na składających oświadczenia z lit. f, ale lit. f została uchylona, więc odesłanie wskazuje nieistniejącą jednostkę.\",\"confidence\":0.97},{\"eli\":\"DU/2018/1560\",\"type\":\"odeslanie\",\"units\":[\"art. 67j ust. 2\",\"art. 67f\"],\"quotes\":[\"oraz art. 67f ust. 1\",\"Art. 67f. Minister właściwy do spraw informatyzacji publikuje\"],\"why\":\"Art. 67j ust. 2 odsyła do art. 67f ust. 1, ale art. 67f nie jest podzielony na ustępy – zawiera tylko jedno zdanie, więc wskazana jednostka nie istnieje.\",\"confidence\":0.95},{\"eli\":\"DU/2018/1629\",\"type\":\"odeslanie\",\"units\":[\"art. 59 ust. 3\",\"art. 59 ust. 1 pkt 6\"],\"quotes\":[\"w przypadku uchylenia lub zmiany postanowienia, aktu poświadczenia dziedziczenia albo wydania europejskiego poświadczenia spadkowego, o których mowa odpowiednio w ust. 1 pkt 2 i 6\",\"dniem dokonania działu spadku obejmującego przedsiębiorstwo w spadku\"],\"why\":\"Art. 59 ust. 3 odsyła do ust. 1 pkt 6 tak, jakby dotyczył postanowienia, aktu poświadczenia dziedziczenia albo europejskiego poświadczenia spadkowego, tymczasem pkt 6 określa dzień dokonania działu spadku.\",\"confidence\":0.8},{\"eli\":\"DU/2018/1560\",\"type\":\"pojecie\",\"units\":[\"art. 93 ust. 11 pkt 1\"],\"quotes\":[\"pod kątem uznania ich za operatora usługi kluczowej lub niespełniania warunków kwalifikujących podmiot jako operatora usługi kluczowej\"],\"why\":\"Przepis używa pojęcia „operator usługi kluczowej”, podczas gdy ustawa posługuje się pojęciami „podmiot kluczowy” i „podmiot ważny”; pojęcie to nie zostało w ustawie zdefiniowane.\",\"confidence\":0.75},{\"eli\":\"DU/2018/1480\",\"type\":\"liczby\",\"units\":[\"art. 31\",\"art. 28 ust. 3 pkt 2\",\"art. 32 ust. 1\",\"art. 32 ust. 3\"],\"quotes\":[\"Technik warsztatu składa i przekazuje do Prezesa GUM oświadczenia, o których mowa w art. 28 ust. 3 pkt 1 i 2:\",\"co najmniej raz na 2 lata\",\"co najmniej raz na 4 lata\",\"w okresie 4 lat od dnia ukończenia podstawowego szkolenia lub ostatniego okresowego szkolenia, w którym uczestniczył, Prezes GUM zawiesza, w drodze decyzji, certyfikat technika warsztatu\"],\"why\":\"Art. 31 traktuje zaświadczenie o ukończeniu szkolenia z art. 28 ust. 3 pkt 2 jako oświadczenie i każe je składać co 2 lata, podczas gdy art. 32 ust. 1 wymaga szkoleń okresowych co 4 lata, a ust. 3 wiąże zawieszenie certyfikatu z upływem 4 lat.\",\"confidence\":0.65},{\"eli\":\"DU/2018/1629\",\"type\":\"liczby\",\"units\":[\"art. 41 ust. 2\",\"art. 43 ust. 1\"],\"quotes\":[\"z upływem trzech miesięcy od dnia, w którym poprzedni zarządca sukcesyjny został wykreślony z CEIDG, decyzja związana z przedsiębiorstwem wygasa\",\"Decyzja związana z przedsiębiorstwem wygasa z upływem sześciu miesięcy od dnia wygaśnięcia zarządu sukcesyjnego, chyba że przed tym dniem został złożony wniosek, o którym mowa w art. 42 ust. 1 albo 5\"],\"why\":\"Dla decyzji związanej z przedsiębiorstwem po wykreśleniu zarządcy z CEIDG art. 41 ust. 2 przewiduje wygaśnięcie po 3 miesiącach, a art. 43 ust. 1 po 6 miesiącach od wygaśnięcia zarządu, które następuje później; brak reguły kolizyjnej.\",\"confidence\":0.6}]"
+}

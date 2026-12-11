@@ -1,0 +1,37 @@
+{
+ "bundle": 38,
+ "elis": [
+  "DU/2005/684",
+  "DU/2005/719",
+  "DU/2005/728",
+  "DU/2005/755",
+  "DU/2005/759",
+  "DU/2005/784",
+  "DU/2005/852",
+  "DU/2005/1022",
+  "DU/2005/1111",
+  "DU/2005/1198",
+  "DU/2005/1200",
+  "DU/2005/1249",
+  "DU/2005/1398",
+  "DU/2005/1399",
+  "DU/2005/1411"
+ ],
+ "chars": 582549,
+ "secs": 595,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 209849,
+  "completion_tokens": 60672,
+  "total_tokens": 270521,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 59812
+  }
+ },
+ "usd": 0.0513209,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2005/1399\",\"type\":\"odeslanie\",\"units\":[\"art. 42 ust. 1\"],\"quotes\":[\"po potwierdzeniu, zgodnie z art. 36 ust. 2, spełnienia przez obszar warunków niezbędnych do uzyskania statusu uzdrowiska\"],\"why\":\"Art. 42 ust. 1 odsyła do art. 36 ust. 2, który dotyczy potwierdzania właściwości leczniczych surowców i klimatu przez jednostki uprawnione, a nie potwierdzenia spełnienia warunków przez obszar. To drugie następuje w decyzji z art. 40 ust. 2.\",\"confidence\":0.9},{\"eli\":\"DU/2005/1411\",\"type\":\"kolizja\",\"units\":[\"art. 39 ust. 5\",\"art. 39 ust. 6\"],\"quotes\":[\"po zaopiniowaniu przez Krajową Radę Transplantacyjną i uzyskaniu pozwolenia, o którym mowa w art. 26 ust. 2\",\"z wyjątkiem art. 26 ust. 1 i 2\"],\"why\":\"Art. 39 ust. 5 wymaga uzyskania pozwolenia z art. 26 ust. 2, a art. 39 ust. 6 wyłącza stosowanie art. 26 ust. 1 i 2. Brak reguły kolizyjnej rozstrzygającej tę sprzeczność.\",\"confidence\":0.9},{\"eli\":\"DU/2005/1398\",\"type\":\"kolizja\",\"units\":[\"art. 32\"],\"quotes\":[\"[Art. 32. 1. Opłatę stałą w kwocie 1000 złotych pobiera się od odwołania od decyzji Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej oraz Prezesa Urzędu Transportu Kolejowego\",\"Art. 32. 1. Opłatę stałą w kwocie 1000 złotych pobiera się od odwołania od decyzji Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej, Prezesa Urzędu Transportu Kolejowego oraz Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji\"],\"why\":\"W jednym tekście występują dwa przepisy oznaczone jako art. 32. Pierwszy nie wymienia Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji, drugi ją wymienia; brak oznaczenia, który z nich obowiązuje.\",\"confidence\":0.85},{\"eli\":\"DU/2005/852\",\"type\":\"pojecie\",\"units\":[\"art. 2 ust. 1\",\"art. 2 ust. 3\"],\"quotes\":[\"Zapomoga pieniężna, zwana dalej „zapomogą”\",\"na dzień 31 marca roku, w którym ustala się prawo do dodatku\",\"przy ustalaniu wysokości świadczeń na dzień 31 marca roku, w którym ustala się prawo do dodatku\"],\"why\":\"Ustawa definiuje pojęcie „zapomoga”, ale w tych przepisach posługuje się nieokreślonym w tekście pojęciem „dodatek”. Późniejsze przepisy (art. 7 i 8) również mówią o zapomodze, co potwierdza niespójność terminologiczną.\",\"confidence\":0.8}]"
+}

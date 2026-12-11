@@ -1,0 +1,26 @@
+{
+ "bundle": 100,
+ "elis": [
+  "DU/2026/1003",
+  "DU/2026/1098",
+  "DU/2026/1287",
+  "DU/2026/1343"
+ ],
+ "chars": 245906,
+ "secs": 245,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 86625,
+  "completion_tokens": 39652,
+  "total_tokens": 126277,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 38663
+  }
+ },
+ "usd": 0.0284885,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2026/1003\",\"type\":\"kolizja\",\"units\":[\"art. 107 ust. 9\"],\"quotes\":[\"1) nie stanowi pomocy publicznej;\",\"2) stanowi pomoc de minimis albo pomoc de minimis w rolnictwie lub rybołówstwie\",\"3) stanowi pomoc publiczną zgodną z zasadami rynku wewnętrznego Unii Europejskiej\"],\"why\":\"Ten sam skutek – zmniejszenie kary i odroczenie lub rozłożenie jej na raty – jest jednocześnie kwalifikowany jako niebędący pomocą publiczną, jako pomoc de minimis i jako pomoc publiczną, bez reguły kolizyjnej.\",\"confidence\":0.8},{\"eli\":\"DU/2026/1003\",\"type\":\"liczby\",\"units\":[\"art. 60 ust. 3\",\"art. 63 ust. 4\"],\"quotes\":[\"Postępowanie nie może trwać dłużej niż 6 miesięcy od dnia doręczenia stronie postanowienia o wszczęciu postępowania.\",\"Komisja prowadzi postępowanie, o którym mowa w ust. 1, przez okres niedłuższy niż 7 dni od dnia wszczęcia postępowania.\"],\"why\":\"Dla postępowania przed Komisją art. 60 ust. 3 ustala maksymalnie 6 miesięcy, a art. 63 ust. 4 dla postępowania w sprawie ryzyka – 7 dni; brak wyraźnego wyjątku.\",\"confidence\":0.75},{\"eli\":\"DU/2026/1098\",\"type\":\"liczby\",\"units\":[\"art. 23 ust. 2\",\"art. 23 ust. 4\"],\"quotes\":[\"suma dziennych wycen wartości aktywów OKI zgromadzonych na tym OKI w roku podatkowym powiększona o sumę wpłat dokonanych przez podatnika w roku podatkowym na to OKI\",\"Suma wpłat dokonywanych przez podatnika w roku podatkowym, o której mowa w ust. 2, jest pomniejszana o wartość wpłat\"],\"why\":\"Ust. 2 nakazuje dodać sumę wpłat, a ust. 4 nakazuje pomniejszyć tę samą sumę o wartość wpłat, co literalnie może ją wzajemnie znosić; brak spójnej reguły.\",\"confidence\":0.75},{\"eli\":\"DU/2026/1003\",\"type\":\"kolizja\",\"units\":[\"art. 11 ust. 4 pkt 3\",\"art. 12 ust. 3\"],\"quotes\":[\"niewydania przez Komisję opinii w terminach, o których mowa w art. 12 ust. 1 – w całości\",\"Niewydanie opinii indywidualnej w terminach, o których mowa w ust. 1, uznaje się za wydanie opinii indywidualnej zgodnej ze stanowiskiem, które podmiot przedstawił we wniosku o wydanie tej opinii.\"],\"why\":\"To samo niewydanie opinii w terminie jest podstawą zwrotu opłaty i jednocześnie uznawane za wydanie opinii; brak reguły znoszącej tę kolizję.\",\"confidence\":0.7},{\"eli\":\"DU/2026/1287\",\"type\":\"liczby\",\"units\":[\"art. 9 ust. 4 pkt 2\",\"art. 9 ust. 6 pkt 2\"],\"quotes\":[\"2 miesięcy od dnia złożenia wniosku o stwierdzenie nadpłaty wraz ze skorygowanym zeznaniem, lecz niewcześniej niż w terminie 3 miesięcy od dnia złożenia tego zeznania\",\"od dnia złożenia wniosku o stwierdzenie nadpłaty wraz ze skorygowanym zeznaniem, jeżeli nadpłata nie została zwrócona w terminie 2 miesięcy od dnia złożenia wniosku\"],\"why\":\"Termin zwrotu nadpłaty jest nie wcześniej niż po 3 miesiącach od zeznania, ale odsetki według ust. 6 pkt 2 mają biec już po 2 miesiącach od wniosku; brak reguły godzącej te terminy.\",\"confidence\":0.6}]"
+}

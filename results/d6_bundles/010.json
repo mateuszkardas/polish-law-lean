@@ -1,0 +1,25 @@
+{
+ "bundle": 10,
+ "elis": [
+  "DU/1991/400",
+  "DU/1991/425",
+  "DU/1991/444"
+ ],
+ "chars": 899316,
+ "secs": 759,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 313730,
+  "completion_tokens": 73745,
+  "total_tokens": 387475,
+  "prompt_tokens_details": {
+   "cached_tokens": 313728
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 72742
+  }
+ },
+ "usd": 0.04000998,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1991/400\",\"type\":\"pojecie\",\"units\":[\"art. 81a ust. 1\",\"art. 81a ust. 1 pkt 5\"],\"quotes\":[\"Strażak jest obowiązany do opróżnienia lokalu mieszkalnego albo kwatery tymczasowej, jeżeli:\",\"w zwłoce z wnoszeniem opłat za używanie lokalu mieszkalnego albo kwatery mieszkaniowej\",\"decyzji o opróżnieniu lokalu mieszkalnego albo kwatery mieszkaniowej\"],\"why\":\"Ustawa nie definiuje „kwatery mieszkaniowej”, a w tym samym przepisie posługuje się „kwaterą tymczasową”. Powstaje niejasność, czy chodzi o tę samą kategorię.\",\"confidence\":0.85},{\"eli\":\"DU/1991/400\",\"type\":\"liczby\",\"units\":[\"art. 97e ust. 1\"],\"quotes\":[\"25 lat służby, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie\",\"28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie\"],\"why\":\"Przy dokładnie 28 latach i 6 miesiącach służby spełnione są jednocześnie oba progi, którym przypisano różne kwoty (1500 zł i 2500 zł); brak reguły rozstrzygającej.\",\"confidence\":0.8},{\"eli\":\"DU/1991/400\",\"type\":\"odeslanie\",\"units\":[\"art. 95d\"],\"quotes\":[\"sposób tworzenia funduszu nagród i zapomóg, o którym mowa w art. 95 i art. 95b\"],\"why\":\"Fundusz nagród i zapomóg tworzy art. 95b; art. 95 reguluje nagrodę roczną, a nie fundusz. Odesłanie obejmuje więc jednostkę, która nie ustanawia wskazanego funduszu.\",\"confidence\":0.7},{\"eli\":\"DU/1991/425\",\"type\":\"kolizja\",\"units\":[\"art. 44zzg ust. 1\",\"art. 44zzg ust. 2\",\"art. 44zzl ust. 1 pkt 1\",\"art. 44zzm ust. 1\"],\"quotes\":[\"Absolwent niesłyszący jest zwolniony z części ustnej egzaminu maturalnego z języka obcego nowożytnego.\",\"Absolwent, który ze względu na niepełnosprawność lub stan zdrowia trwale nie posługuje się mową, jest zwolniony z części ustnej egzaminu maturalnego.\",\"z każdego przedmiotu obowiązkowego w części ustnej i w części pisemnej otrzymał co najmniej 30 % punktów możliwych do uzyskania\",\"przystąpił do egzaminu maturalnego ze wszystkich przedmiotów obowiązkowych w części ustnej i w części pisemnej\"],\"why\":\"Przepisy zwalniają niektórych absolwentów z części ustnej, ale warunek zdania i warunek egzaminu poprawkowego nadal wymagają wyniku lub przystąpienia do wszystkich przedmiotów obowiązkowych w części ustnej. Brak reguły, jak traktować zwolnienie.\",\"confidence\":0.65},{\"eli\":\"DU/1991/444\",\"type\":\"liczby\",\"units\":[\"art. 21 ust. 4\",\"art. 21 ust. 5\"],\"quotes\":[\"Projekt uproszczonego planu urządzenia lasu wykłada się do publicznego wglądu na okres 60 dni w siedzibie urzędu gminy.\",\"W terminie 30 dni od daty wyłożenia projektu uproszczonego planu urządzenia lasu zainteresowani właściciele lasów mogą składać zastrzeżenia i wnioski w sprawie planu.\"],\"why\":\"Ten sam projekt jest wyłożony do wglądu przez 60 dni, lecz zastrzeżenia i wnioski właściciele mogą składać tylko przez pierwsze 30 dni od wyłożenia; brak wyraźnego wyjątku uzasadniającego skrócenie terminu zgłaszania uwag.\",\"confidence\":0.55}]"
+}

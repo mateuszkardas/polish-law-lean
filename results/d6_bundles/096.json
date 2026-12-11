@@ -1,0 +1,37 @@
+{
+ "bundle": 96,
+ "elis": [
+  "DU/2025/146",
+  "DU/2025/165",
+  "DU/2025/368",
+  "DU/2025/621",
+  "DU/2025/779",
+  "DU/2025/891",
+  "DU/2025/1017",
+  "DU/2025/1080",
+  "DU/2025/1088",
+  "DU/2025/1169",
+  "DU/2025/1187",
+  "DU/2025/1235",
+  "DU/2025/1302",
+  "DU/2025/1540",
+  "DU/2025/1661"
+ ],
+ "chars": 830792,
+ "secs": 751,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 296125,
+  "completion_tokens": 109930,
+  "total_tokens": 406055,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 108479
+  }
+ },
+ "usd": 0.0845775,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2025/1169\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 2 ust. 3\"],\n    \"quotes\": [\"Podstawą ustalenia wysokości renty rodzinnej, o której mowa w art. 1 pkt 2 lub 3, jest wysokość emerytury, o której mowa w art. 1 pkt 2 lub 3, ustalona w sposób określony w ust. 1 i 2.\"],\n    \"why\": \"Art. 1 pkt 2 i 3 dotyczą rent rodzinnych, a nie emerytur, więc wskazana podstawa jest wewnętrznie błędna: renta rodzinna miałaby być ustalana od samej siebie. Odesłanie nie wskazuje emerytury ubezpieczonego, od której powinna być liczona renta rodzinna.\",\n    \"confidence\": 0.55\n  },\n  {\n    \"eli\": \"DU/2025/1540\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 8 ust. 2 pkt 3\", \"art. 8 ust. 2 pkt 4\"],\n    \"quotes\": [\"od 25 V do mniejszej niż 50 V – wynosi 18 285 zł za 1 V;\", \"powyżej 50 V – wynosi 1 200 000 zł.\"],\n    \"why\": \"Przedziały objętości nie pokrywają wartości dokładnie 50 V: pkt 3 kończy się na „mniejszej niż 50 V”, a pkt 4 zaczyna się „powyżej 50 V”. Dla jednostki o V równej 50 nie da się ustalić kwoty wsparcia.\",\n    \"confidence\": 0.5\n  },\n  {\n    \"eli\": \"DU/2025/1302\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 19 ust. 1\"],\n    \"quotes\": [\"Maksymalny limit wydatków z budżetu państwa przeznaczonych na wypłatę bonów ciepłowniczych, o których mowa w art. 2, w latach 2026–2036 wynosi 889 400 000 zł, w tym:\", \"w 2035 r. – 0 zł.\"],\n    \"why\": \"Okres limitu określono jako lata 2026–2036, ale wyliczenie kończy się na 2035 r., a suma 889 400 000 zł odpowiada pozycjom 2026–2035 (884,4 mln + 5 × 1 mln). Brak pozycji dla 2036 r. czyni zakres niezgodnym z wyliczeniem.\",\n    \"confidence\": 0.45\n  },\n  {\n    \"eli\": \"DU/2025/146\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 21 ust. 3\", \"art. 21 ust. 4\"],\n    \"quotes\": [\"informuje Komisję o zawarciu umowy o obsługę kredytów w terminie 14 dni od dnia jej zawarcia\", \"informuje Komisję o zawarciu umowy o obsługę kredytów najpóźniej w dniu zawarcia umowy o obsługę kredytów z podmiotem obsługującym kredyty innym niż dotychczasowy\"],\n    \"why\": \"Oba przepisy dotyczą tej samej informacji o zawarciu umowy o obsługę kredytów: ust. 3 daje 14 dni, a ust. 4 przy zmianie podmiotu wymaga zawiadomienia najpóźniej w dniu zawarcia umowy. Ustawa nie zawiera wyraźnego wyjątku ani reguły kolizyjnej.\",\n    \"confidence\": 0.35\n  },\n  {\n    \"eli\": \"DU/2025/1080\",\n    \"type\": \"kolizja\",\n    \"units\": [\"art. 26 ust. 1\", \"art. 27 ust. 2 pkt 1\"],\n    \"quotes\": [\"Termin ten nie może być krótszy niż 120 dni od dnia, w którym decyzja o zezwoleniu na realizację strategicznej inwestycji w zakresie potrzeb obronności państwa stała się ostateczna.\", \"zobowiązuje do niezwłocznego wydania nieruchomości, opróżnienia lokali oraz innych pomieszczeń;\"],\n    \"why\": \"Art. 26 ust. 1 gwarantuje co najmniej 120 dni na wydanie nieruchomości i opróżnienie lokali od uprawomocnienia decyzji, a art. 27 ust. 2 pkt 1 nakazuje niezwłoczne wydanie nieruchomości, gdy decyzji nadano rygor natychmiastowej wykonalności. Oba przepisy dotyczą tego samego obowiązku, a ustawa nie zawiera wyraźnej reguły kolizyjnej.\",\n    \"confidence\": 0.3\n  },\n  {\n    \"eli\": \"DU/2025/368\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 6 ust. 1 pkt 1\", \"art. 6 ust. 2\"],\n    \"quotes\": [\"przewodniczący Komitetu Krajowego ds. FSDN – minister właściwy do spraw rolnictwa albo przedstawiciel ministra właściwego do spraw rolnictwa wyznaczony przez tego ministra;\", \"Członków Komitetu Krajowego ds. FSDN, o których mowa w ust. 1, z wyjątkiem przewodniczącego, którym jest minister właściwy do spraw rolnictwa, powołuje i odwołuje minister właściwy do spraw rolnictwa.\"],\n    \"why\": \"Art. 6 ust. 1 pkt 1 dopuszcza, by przewodniczącym był przedstawiciel ministra, ale ust. 2 mówi o przewodniczącym, „którym jest minister”, i tylko jego wyłącza z powołania. Nie wiadomo, czy przedstawiciel pełniący funkcję przewodniczącego podlega powołaniu, czy nie.\",\n    \"confidence\": 0.3\n  }\n]"
+}

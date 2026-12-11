@@ -1,0 +1,37 @@
+{
+ "bundle": 67,
+ "elis": [
+  "DU/2016/188",
+  "DU/2016/195",
+  "DU/2016/393",
+  "DU/2016/542",
+  "DU/2016/585",
+  "DU/2016/669",
+  "DU/2016/744",
+  "DU/2016/752",
+  "DU/2016/781",
+  "DU/2016/831",
+  "DU/2016/862",
+  "DU/2016/868",
+  "DU/2016/904",
+  "DU/2016/906",
+  "DU/2016/927"
+ ],
+ "chars": 674609,
+ "secs": 403,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 236956,
+  "completion_tokens": 36471,
+  "total_tokens": 273427,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35667
+  }
+ },
+ "usd": 0.041931100000000006,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/2016/195\",\"type\":\"odeslanie\",\"units\":[\"art. 23 ust. 3b\",\"art. 23 ust. 2\"],\"quotes\":[\"osoby, o których mowa w ust. 2 pkt 2 lit. ca\"],\"why\":\"Art. 23 ust. 2 nie zawiera wyliczenia z pkt 2 lit. ca; taką strukturę ma natomiast art. 1 ust. 2 pkt 2 lit. ca. Odesłanie wskazuje więc jednostkę, której w art. 23 nie ma.\",\"confidence\":0.9},{\"eli\":\"DU/2016/195\",\"type\":\"odeslanie\",\"units\":[\"art. 53 ust. 1\",\"art. 10 ust. 3\"],\"quotes\":[\"Przepisy art. 10 ust. 2 i 3 i art. 11 ust. 2 stosuje się.\"],\"why\":\"W tym tekście art. 10 ma tylko ust. 1 i 2; ust. 3 nie istnieje. Odesłanie obejmuje zatem nieistniejącą jednostkę.\",\"confidence\":0.85},{\"eli\":\"DU/2016/862\",\"type\":\"odeslanie\",\"units\":[\"art. 22e ust. 7\",\"art. 22e ust. 2\",\"art. 22e ust. 4\"],\"quotes\":[\"ekspertów z dziedziny wskazanej w ust. 2 lub innej dziedziny\"],\"why\":\"Art. 22e ust. 2 dotyczy powoływania członków Zespołu przez ministra i nie wskazuje żadnej dziedziny. Dziedziny stałych ekspertów wymienia ust. 4, więc odesłanie do ust. 2 jest oczywiście błędne.\",\"confidence\":0.85},{\"eli\":\"DU/2016/195\",\"type\":\"odeslanie\",\"units\":[\"art. 51\",\"art. 13 ust. 5 pkt 3\",\"art. 13 ust. 5 pkt 2\"],\"quotes\":[\"Banki krajowe mogą wykonywać czynności, o których mowa w art. 13 ust. 5 pkt 3 i ust. 10\"],\"why\":\"Art. 13 ust. 5 pkt 3 dotyczy systemu teleinformatycznego ministra właściwego do spraw rodziny, a bankom krajowym odpowiada pkt 2 (system banków krajowych i SKOK). Przepis przypisuje więc bankom czynności z pkt 3.\",\"confidence\":0.8},{\"eli\":\"DU/2016/393\",\"type\":\"liczby\",\"units\":[\"art. 5 ust. 1\",\"art. 7 ust. 1\",\"art. 7 ust. 2\"],\"quotes\":[\"w terminie do dnia 31 sierpnia 2016 r.\",\"nie dłużej jednak niż do dnia 30 września 2016 r.\",\"Po upływie okresu, o którym mowa w art. 5 ust. 1, informacje, o których mowa w tym przepisie, usuwa się\"],\"why\":\"Art. 5 ust. 1 wyznacza koniec przetwarzania na 31 sierpnia, art. 7 ust. 2 nakazuje wtedy usunięcie danych, a art. 7 ust. 1 pozwala je przetwarzać do 30 września. Dla tych samych danych mamy dwa różne terminy bez reguły kolizyjnej.\",\"confidence\":0.8}]"
+}

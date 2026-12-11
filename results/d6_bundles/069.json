@@ -1,0 +1,27 @@
+{
+ "bundle": 69,
+ "elis": [
+  "DU/2016/1579",
+  "DU/2016/1823",
+  "DU/2016/1860",
+  "DU/2016/1920",
+  "DU/2016/1947"
+ ],
+ "chars": 860225,
+ "secs": 570,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 301355,
+  "completion_tokens": 60823,
+  "total_tokens": 362178,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 60329
+  }
+ },
+ "usd": 0.060547,
+ "estimated": false,
+ "content": "[{\"eli\": \"DU/2016/1947\", \"type\": \"odeslanie\", \"units\": [\"art. 278c ust. 3\"], \"quotes\": [\"art. 93 oraz art. 97 ust. 4.\", \"3. (uchylony) 4. (uchylony)\"], \"why\": \"Przepis nakazuje odpowiednio stosować art. 97 ust. 4, który w tym samym tekście jest oznaczony jako uchylony. Równolegle uregulowanie o tej samej kontroli (art. 49aab ust. 3) odsyła w tym miejscu do art. 97a ust. 6, co potwierdza, że odesłanie w art. 278c jest nieaktualne.\", \"confidence\": 0.75}, {\"eli\": \"DU/2016/1947\", \"type\": \"odeslanie\", \"units\": [\"art. 1 ust. 4\"], \"quotes\": [\"art. 36 ust. 1 pkt 2, 3, 6 i 7\", \"6) Szkoła. 7) (uchylony)\"], \"why\": \"Definicja „osób zatrudnionych w jednostkach organizacyjnych KAS” obejmuje pracowników jednostki wskazanej w art. 36 ust. 1 pkt 7, a ten punkt w tekście jest już uchylony (przypis redakcyjny potwierdza uchylenie).\", \"confidence\": 0.6}, {\"eli\": \"DU/2016/1579\", \"type\": \"odeslanie\", \"units\": [\"art. 47 ust. 2 pkt 1\"], \"quotes\": [\"pkt 1–9 i 12, wynosi do 50 000 zł\", \"8) (uchylony)\"], \"why\": \"Zakres kar pieniężnych określony przez odesłanie do art. 46 obejmuje swoim przedziałem także pkt 8, który w art. 46 został uchylony, więc odesłanie obejmuje jednostkę nieistniejącą.\", \"confidence\": 0.3}]"
+}

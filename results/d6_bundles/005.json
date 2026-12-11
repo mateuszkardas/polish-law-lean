@@ -1,0 +1,37 @@
+{
+ "bundle": 5,
+ "elis": [
+  "DU/1984/268",
+  "DU/1984/272",
+  "DU/1984/282",
+  "DU/1985/49",
+  "DU/1985/60",
+  "DU/1985/85",
+  "DU/1985/90",
+  "DU/1985/91",
+  "DU/1985/142",
+  "DU/1985/174",
+  "DU/1986/126",
+  "DU/1987/123",
+  "DU/1987/157",
+  "DU/1989/10",
+  "DU/1989/14"
+ ],
+ "chars": 902365,
+ "secs": 479,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 323877,
+  "completion_tokens": 40596,
+  "total_tokens": 364473,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 39192
+  }
+ },
+ "usd": 0.052685699999999995,
+ "estimated": false,
+ "content": "[{\"eli\":\"DU/1985/49\",\"type\":\"liczby\",\"units\":[\"art. 37aa ust. 2 pkt 9\",\"art. 37aa ust. 3 pkt 9\"],\"quotes\":[\"zrealizowanych niepóźniej niż w terminie 2 lat od dnia wystąpienia ze zgłoszeniem, o którym mowa w ust. 1 pkt 4\",\"zrealizowanych niewcześniej niż w terminie 2 lat przed dniem wystąpienia z tym zgłoszeniem\"],\"why\":\"Ten sam element danych laboratorium (informacja o badaniach biegłości) jest wymagany w ewidencji i w zgłoszeniu, ale z odwrotnie określonym okresem: raz „nie później niż 2 lata od zgłoszenia”, raz „nie wcześniej niż 2 lata przed zgłoszeniem”. Kryteria nie są równoważne, więc ten sam dokument musiałby spełniać dwa różne warunki czasowe.\",\"confidence\":0.85},{\"eli\":\"DU/1985/49\",\"type\":\"odeslanie\",\"units\":[\"art. 37ab ust. 2\"],\"quotes\":[\"oraz datę przyjęcia zgłoszenia, o którym mowa w ust. 1 pkt 4\"],\"why\":\"Art. 37ab składa się tylko z ust. 1 i 2, a ust. 1 nie zawiera pkt 4. Odesłanie „ust. 1 pkt 4” nie wskazuje więc istniejącej jednostki tego artykułu; kontekst wskazuje raczej na art. 37aa ust. 1 pkt 4.\",\"confidence\":0.85},{\"eli\":\"DU/1985/60\",\"type\":\"odeslanie\",\"units\":[\"art. 10 ust. 5a\",\"art. 10 ust. 5a1\"],\"quotes\":[\"Sejmik województwa może, w drodze uchwały, pozbawić kategorii drogi wojewódzkiej odcinek drogi wojewódzkiej o proporcjonalnej długości do odcinka drogi krajowej, o którym mowa w ust. 5.\",\"sejmik województwa nie może pozbawić kategorii drogi wojewódzkiej odcinka drogi krajowej, o którym mowa w ust. 5, zastąpionego autostradą lub drogą ekspresową\"],\"why\":\"Ust. 5a dotyczy pozbawiania kategorii odcinka drogi wojewódzkiej, natomiast ust. 5a1 mówi o pozbawieniu kategorii drogi wojewódzkiej odcinka drogi krajowej, co jest wewnętrznie niespójne. Odesłanie do ust. 5 nakłada na siebie dwa różne przedmioty regulacji.\",\"confidence\":0.8},{\"eli\":\"DU/1985/91\",\"type\":\"odeslanie\",\"units\":[\"art. 6e ust. 1\",\"art. 6d ust. 26\",\"art. 6d ust. 27\"],\"quotes\":[\"określone w przepisach wydanych na podstawie art. 6d ust. 27\"],\"why\":\"Rozporządzenie z wymogami konkursu, elementami ofert i sposobem ich oceny jest wydawane na podstawie art. 6d ust. 26. Art. 6d ust. 27 określa jedynie dyrektywy wydania tego rozporządzenia, a nie podstawę do określenia kwalifikacji następcy, więc odesłanie jest błędne.\",\"confidence\":0.75},{\"eli\":\"DU/1985/91\",\"type\":\"kolizja\",\"units\":[\"art. 27a pkt 1\",\"art. 27b pkt 6\"],\"quotes\":[\"dokonuje połowu ryb na rzecz uprawnionego do rybactwa, nie posiadając przy sobie upoważnienia, o którym mowa w art. 5\",\"dokonuje połowu ryb na rzecz uprawnionego do rybactwa, nie posiadając dokumentu stwierdzającego upoważnienie, o którym mowa w art. 5\"],\"why\":\"Ten sam obowiązek posiadania dokumentu upoważnienia jest zagrożony w jednym przepisie grzywną albo naganą, a w drugim ograniczeniem wolności albo grzywną nie niższą niż 200 zł. Brak reguły kolizyjnej rozstrzygającej, który przepis stosować.\",\"confidence\":0.7},{\"eli\":\"DU/1985/85\",\"type\":\"odeslanie\",\"units\":[\"art. 16\",\"art. 2\"],\"quotes\":[\"Ławnicy powołani do komisji pojednawczych, o których mowa w art. 2, zachowują\",\"Art. 2. (uchylony).\"],\"why\":\"Art. 16 odsyła do art. 2, ale art. 2 w tym tekście jest oznaczony jako uchylony. Nie wiadomo więc, o jakich komisjach pojednawczych mowa w przepisie przejściowym.\",\"confidence\":0.7},{\"eli\":\"DU/1985/60\",\"type\":\"liczby\",\"units\":[\"art. 24ma ust. 4\",\"art. 24mb ust. 3\",\"art. 24mb ust. 5\"],\"quotes\":[\"w terminie do dnia 31 lipca danego roku kalendarzowego\",\"Ocenę bezpieczeństwa przeprowadza się co 5 lat do dnia 31 grudnia danego roku kalendarzowego\",\"w terminie do dnia 31 października danego roku kalendarzowego\"],\"why\":\"Minister ma przekazać Komisji Europejskiej sprawozdanie dotyczące klasyfikacji do 31 października, choć sama ocena bezpieczeństwa, na której klasyfikacja się opiera, ma być przeprowadzona do 31 grudnia tego samego roku. Termin sprawozdania upływa więc przed ustawowym terminem wykonania oceny.\",\"confidence\":0.6}]"
+}

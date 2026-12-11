@@ -1,0 +1,15 @@
+.env
+.env.*
+*.key
+.venv/
+__pycache__/
+*.pyc
+lean/.lake/
+vendor/
+data/cache/
+data/logs/
+data/raw/
+data/units.jsonl
+data/units_pdf.jsonl
+data/flags/refgraph.jsonl
+results/snap_vs_jev/sets/d5_fulltext.json

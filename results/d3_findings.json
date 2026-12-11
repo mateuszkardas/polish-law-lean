@@ -1,0 +1,695 @@
+{
+ "_doc": "Structured form of results/d3_findings.md (read and verified by hand). Dates yyyymmdd. citing_since: day the citing wording entered into force (null = not verified). target_gone: day the cited unit stopped existing. bridge: transitional rule that keeps a designatum alive (weak findings). intended: unit the drafter evidently meant (wrong-number findings). Feeds tools/gen_lean_d3.py. For references to the 1999 Prawo dzialalnosci gospodarczej (F37*) target_gone is 20180430: the general bridge of art. 86 DU/2004/1808 (PDG -> SDG) kept them alive until SDG itself was repealed by DU/2018/650 art. 192 without a successor rule.",
+ "snapshot": 20261211,
+ "refs": [
+  {
+   "id": "F01",
+   "citing": "DU/1974/141 art:304^2",
+   "target": "DU/1974/141 art:217/par:2",
+   "citing_since": 19960602,
+   "target_gone": 20010101,
+   "gone_by": "DU/2000/489"
+  },
+  {
+   "id": "F02",
+   "citing": "DU/1997/602 art:131/ust:2/pkt:2",
+   "target": "DU/1997/602 art:130/ust:1",
+   "citing_since": 20020101,
+   "target_gone": 20130119,
+   "gone_by": "DU/2011/151"
+  },
+  {
+   "id": "F03",
+   "citing": "DU/1997/602 art:100aa/ust:1/pkt:2",
+   "target": "DU/2011/151 art:105/ust:1/pkt:1",
+   "citing_since": 20180604,
+   "target_gone": 20160101,
+   "gone_by": "DU/2015/2281"
+  },
+  {
+   "id": "F04a",
+   "citing": "DU/1991/350 art:52zj",
+   "target": "DU/2022/583 art:1/ust:1",
+   "citing_since": null,
+   "target_gone": 20260305,
+   "gone_by": "DU/2026/203",
+   "sibling_fixed": "DU/1991/350 art:52zr"
+  },
+  {
+   "id": "F04b",
+   "citing": "DU/2010/1427 art:23i/ust:1",
+   "target": "DU/2022/583 art:1/ust:1",
+   "citing_since": null,
+   "target_gone": 20260305,
+   "gone_by": "DU/2026/203",
+   "sibling_fixed": "DU/1991/350 art:52zr"
+  },
+  {
+   "id": "F04c",
+   "citing": "DU/2010/1427 art:8/pkt:24",
+   "target": "DU/2022/583 art:1/ust:1",
+   "citing_since": null,
+   "target_gone": 20260305,
+   "gone_by": "DU/2026/203",
+   "sibling_fixed": "DU/1991/350 art:52zr"
+  },
+  {
+   "id": "F05a",
+   "citing": "DU/1998/887 art:47a/ust:1",
+   "target": "DU/2005/565 art:13/ust:2/pkt:2/lit:a",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F05b",
+   "citing": "DU/2001/1381 art:83/ust:5",
+   "target": "DU/2005/565 art:13/ust:2/pkt:2/lit:a",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F05c",
+   "citing": "DU/2001/1381 art:107/ust:8",
+   "target": "DU/2005/565 art:13/ust:2/pkt:2/lit:a",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F05d",
+   "citing": "DU/2003/2255 art:23/ust:6/pkt:1",
+   "target": "DU/2005/565 art:13/ust:2/pkt:2/lit:a",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F05e",
+   "citing": "DU/2004/593 art:23/ust:3/pkt:1",
+   "target": "DU/2005/565 art:13/ust:2/pkt:2/lit:a",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F05f",
+   "citing": "DU/2007/1378 art:15/ust:10/pkt:1",
+   "target": "DU/2005/565 art:13/ust:2/pkt:2/lit:a",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F05g",
+   "citing": "DU/2005/565 art:21/ust:1",
+   "target": "DU/2005/565 art:13/ust:2/pkt:2/lit:a",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158",
+   "citing_until": 20270222
+  },
+  {
+   "id": "F05h",
+   "citing": "DU/1989/163 art:12c/ust:1/pkt:2",
+   "target": "DU/2005/565 art:2/ust:2",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F05i",
+   "citing": "DU/2011/657 art:8/ust:1",
+   "target": "DU/2005/565 art:2/ust:2",
+   "citing_since": null,
+   "target_gone": 20250906,
+   "gone_by": "DU/2025/1158"
+  },
+  {
+   "id": "F06",
+   "citing": "DU/2010/1427 art:44a/ust:7/pkt:3/lit:b",
+   "target": "DU/2005/565 art:5/pkt:14",
+   "citing_since": 20260305,
+   "target_gone": 20140511,
+   "gone_by": "DU/2014/183",
+   "intended": "DU/2005/565 art:3/pkt:14"
+  },
+  {
+   "id": "F07",
+   "citing": "DU/2010/1427 art:23e/ust:2/pkt:1/lit:b",
+   "target": "DU/2005/565 art:19e/ust:2a",
+   "citing_since": 20230722,
+   "target_gone": 20230714,
+   "gone_by": "DU/2023/1234",
+   "bridge": "DU/2023/1234 art:70"
+  },
+  {
+   "id": "F08",
+   "citing": "DU/1964/296 art:913/par:3",
+   "target": "DU/1997/769 art:55/pkt:3",
+   "citing_since": null,
+   "target_gone": 20190201,
+   "gone_by": "DU/2018/398"
+  },
+  {
+   "id": "F09",
+   "citing": "DU/2005/719 art:3/pkt:7",
+   "target": "DU/2000/1037 art:7/par:1",
+   "citing_since": null,
+   "target_gone": 20221013,
+   "gone_by": "DU/2022/807",
+   "bridge": "DU/2022/807 art:21"
+  },
+  {
+   "id": "F10a",
+   "citing": "DU/2011/112 art:42/par:6a/pkt:2",
+   "target": "DU/2005/565 art:19e/ust:1",
+   "citing_since": 20230331,
+   "target_gone": 20230714,
+   "gone_by": "DU/2023/1234"
+  },
+  {
+   "id": "F10b",
+   "citing": "DU/2011/112 art:103a/par:2b/pkt:2",
+   "target": "DU/2005/565 art:19e/ust:1",
+   "citing_since": 20230331,
+   "target_gone": 20230714,
+   "gone_by": "DU/2023/1234"
+  },
+  {
+   "id": "F11a",
+   "citing": "DU/2020/321 art:9",
+   "target": "DU/2003/1268 art:10/ust:5",
+   "citing_since": 20200228,
+   "target_gone": 20220101,
+   "gone_by": "DU/2021/1621"
+  },
+  {
+   "id": "F11b",
+   "citing": "DU/2004/2135 art:72/ust:2",
+   "target": "DU/2003/1268 art:10/ust:5",
+   "citing_since": null,
+   "target_gone": 20220101,
+   "gone_by": "DU/2021/1621"
+  },
+  {
+   "id": "F12",
+   "citing": "DU/2016/744 art:3/ust:4",
+   "target": "DU/1990/95 art:102a",
+   "citing_since": 20160902,
+   "target_gone": 20170601,
+   "gone_by": "DU/2017/935"
+  },
+  {
+   "id": "F13",
+   "citing": "DU/2015/1994 art:54/ust:13",
+   "target": "DU/2015/1994 art:16/ust:11/pkt:1",
+   "citing_since": 20200901,
+   "target_gone": 20220902,
+   "gone_by": "DU/2022/1733"
+  },
+  {
+   "id": "F14",
+   "citing": "DU/2023/1501 art:34/ust:8",
+   "target": "DU/2017/1566 art:281/ust:1",
+   "citing_since": 20230817,
+   "target_gone": 20240101,
+   "gone_by": "DU/2023/1963",
+   "intended": "DU/2017/1566 art:261/ust:1"
+  },
+  {
+   "id": "F15",
+   "citing": "DU/2023/1501 art:18/ust:2/pkt:1/lit:e",
+   "target": "DU/2007/590 art:5b/ust:7/pkt:1",
+   "citing_since": 20230817,
+   "target_gone": 20260704,
+   "gone_by": "DU/2026/815",
+   "sibling_fixed": "DU/2023/1501 art:19/ust:2/pkt:5"
+  },
+  {
+   "id": "F16",
+   "citing": "DU/1991/179 art:8/ust:4c/pkt:4",
+   "target": "DU/2001/1381 art:107a/ust:1",
+   "citing_since": 20181001,
+   "target_gone": 20210416,
+   "gone_by": "DU/2021/97",
+   "bridge": "DU/2021/97 art:87"
+  },
+  {
+   "id": "F17c",
+   "citing": "DU/2001/1371 art:18/ust:1/pkt:1/lit:c",
+   "target": "DU/2001/1371 art:4/pkt:7a",
+   "citing_since": null,
+   "target_gone": 20110301,
+   "gone_by": "DU/2011/13"
+  },
+  {
+   "id": "F17d",
+   "citing": "DU/2001/1371 art:18/ust:1/pkt:1/lit:d",
+   "target": "DU/2001/1371 art:4/pkt:7a",
+   "citing_since": null,
+   "target_gone": 20110301,
+   "gone_by": "DU/2011/13"
+  },
+  {
+   "id": "F18",
+   "citing": "DU/2001/43 art:70/ust:2",
+   "target": "DU/2001/43 art:70/ust:3",
+   "citing_since": 20190420,
+   "target_gone": 20200801,
+   "gone_by": "DU/2018/1137"
+  },
+  {
+   "id": "F19a",
+   "citing": "DU/1993/78 art:4a/ust:2",
+   "target": "DU/1993/78 art:4a/ust:1/pkt:2",
+   "citing_since": null,
+   "target_gone": 20210127,
+   "gone_by": "DU/2021/175"
+  },
+  {
+   "id": "F19b",
+   "citing": "DU/1993/78 art:4a/ust:2",
+   "target": "DU/1993/78 art:4a/ust:1/pkt:4",
+   "citing_since": null,
+   "target_gone": 19971223,
+   "gone_by": "DU/1997/1040"
+  },
+  {
+   "id": "F19c",
+   "citing": "DU/1993/78 art:4a/ust:3",
+   "target": "DU/1993/78 art:4a/ust:1/pkt:2",
+   "citing_since": null,
+   "target_gone": 20210127,
+   "gone_by": "DU/2021/175"
+  },
+  {
+   "id": "F19d",
+   "citing": "DU/1993/78 art:4a/ust:5",
+   "target": "DU/1993/78 art:4a/ust:1/pkt:2",
+   "citing_since": null,
+   "target_gone": 20210127,
+   "gone_by": "DU/2021/175"
+  },
+  {
+   "id": "F19e",
+   "citing": "DU/1993/78 art:4a/ust:6",
+   "target": "DU/1993/78 art:4a/ust:1/pkt:4",
+   "citing_since": null,
+   "target_gone": 19971223,
+   "gone_by": "DU/1997/1040"
+  },
+  {
+   "id": "F20",
+   "citing": "DU/2003/535 art:264/ust:1",
+   "target": "DU/2003/535 art:296",
+   "citing_since": 20090502,
+   "target_gone": 20160101,
+   "gone_by": "DU/2015/978"
+  },
+  {
+   "id": "F21a",
+   "citing": "DU/1997/152 art:16i/ust:5/pkt:2",
+   "target": "DU/1997/152 art:16ph/ust:7",
+   "citing_since": 20200808,
+   "target_gone": 20221227,
+   "gone_by": "DU/2022/2770",
+   "never_in_force": true
+  },
+  {
+   "id": "F21b",
+   "citing": "DU/1997/152 art:16oa/ust:2/pkt:2",
+   "target": "DU/1997/152 art:16pc",
+   "citing_since": 20200808,
+   "target_gone": 20221227,
+   "gone_by": "DU/2022/2770",
+   "never_in_force": true
+  },
+  {
+   "id": "F22",
+   "citing": "DU/2022/1967 art:30/ust:4c",
+   "target": "DU/2022/1967 art:4a",
+   "citing_since": 20230215,
+   "target_gone": 20230215,
+   "gone_by": "DU/2023/295",
+   "intended": "DU/2022/1967 art:30/ust:4a",
+   "never_existed": true
+  },
+  {
+   "id": "F23a",
+   "citing": "DU/1997/484 art:42c/ust:5",
+   "target": "DU/1997/484 art:38/ust:3",
+   "citing_since": 20050521,
+   "citing_until": 20101231,
+   "target_gone": 20090531,
+   "gone_by": "DU/2009/545"
+  },
+  {
+   "id": "F23b",
+   "citing": "DU/1997/484 art:42c/ust:5",
+   "target": "DU/1997/484 art:39",
+   "citing_since": 20050521,
+   "citing_until": 20101231,
+   "target_gone": 20090531,
+   "gone_by": "DU/2009/545"
+  },
+  {
+   "id": "F24a",
+   "citing": "DU/1991/179 art:8/ust:2/pkt:2/lit:g",
+   "target": "DU/2001/1381 art:107zf/ust:1",
+   "citing_since": 20160501,
+   "target_gone": 20210416,
+   "gone_by": "DU/2021/97"
+  },
+  {
+   "id": "F24b",
+   "citing": "DU/1991/179 art:8/ust:4c/pkt:4",
+   "target": "DU/2001/1381 art:107a/ust:1",
+   "citing_since": 20160501,
+   "target_gone": 20210416,
+   "gone_by": "DU/2021/97"
+  },
+  {
+   "id": "F25",
+   "citing": "DU/2011/1240 art:33/ust:9",
+   "target": "DU/1997/602 art:127",
+   "citing_since": 20120101,
+   "target_gone": 20130119,
+   "gone_by": "DU/2011/151",
+   "intended": "DU/1997/602 art:129j"
+  },
+  {
+   "id": "F26a",
+   "citing": "DU/2001/25 art:3/ust:1/pkt:1e",
+   "target": "DU/1997/602 art:70c",
+   "citing_since": 20130622,
+   "target_gone": 20230701,
+   "gone_by": "DU/2023/919"
+  },
+  {
+   "id": "F26b",
+   "citing": "DU/2005/202 art:28/ust:2a",
+   "target": "DU/1997/602 art:70zm/ust:1/pkt:1",
+   "citing_since": 20130622,
+   "target_gone": 20230701,
+   "gone_by": "DU/2023/919"
+  },
+  {
+   "id": "F27a",
+   "citing": "DU/2011/789 art:9/ust:3/pkt:3",
+   "target": "DU/1994/627 art:21",
+   "citing_since": 20110701,
+   "target_gone": 20111118,
+   "gone_by": "DU/2011/1387"
+  },
+  {
+   "id": "F27b",
+   "citing": "DU/2003/721 art:44",
+   "target": "DU/1994/627 art:21",
+   "citing_since": 20030525,
+   "target_gone": 20111118,
+   "gone_by": "DU/2011/1387"
+  },
+  {
+   "id": "F28a",
+   "citing": "DU/1991/350 art:21/ust:1/pkt:82a",
+   "target": "DU/2002/676 art:136a/ust:3a",
+   "citing_since": 20160101,
+   "target_gone": 20250319,
+   "gone_by": "DU/2024/1871"
+  },
+  {
+   "id": "F28b",
+   "citing": "DU/1991/350 art:21/ust:1/pkt:82a",
+   "target": "DU/2006/710 art:96a/ust:3a",
+   "citing_since": 20160101,
+   "target_gone": 20250319,
+   "gone_by": "DU/2024/1871"
+  },
+  {
+   "id": "F28c",
+   "citing": "DU/1991/350 art:21/ust:1/pkt:82a",
+   "target": "DU/2006/708 art:102a/ust:3a",
+   "citing_since": 20160101,
+   "target_gone": 20250319,
+   "gone_by": "DU/2024/1871",
+   "intended": "DU/2006/708 art:102a/ust:5"
+  },
+  {
+   "id": "F29",
+   "citing": "DU/2010/619 art:53/ust:5",
+   "target": "DU/2010/619 art:89/ust:8",
+   "citing_since": 20101001,
+   "target_gone": 20181001,
+   "gone_by": "DU/2018/1669"
+  },
+  {
+   "id": "F30",
+   "citing": "DU/2011/654 art:88/ust:3a",
+   "target": "DU/2011/654 art:37/ust:4a",
+   "citing_since": 20140122,
+   "target_gone": 20160715,
+   "gone_by": "DU/2016/960"
+  },
+  {
+   "id": "F31",
+   "citing": "DU/2011/151 art:51/ust:4b",
+   "target": "DU/2011/151 art:51/ust:3/pkt:1b",
+   "citing_since": 20251203,
+   "target_gone": 20251203,
+   "gone_by": "DU/2025/1676",
+   "intended": "DU/2011/151 art:51/ust:3",
+   "never_existed": true
+  },
+  {
+   "id": "F32",
+   "citing": "DU/2001/1371 art:39aa/ust:1b/pkt:2",
+   "target": "DU/2001/1371 art:39aa/ust:12",
+   "citing_since": 20260806,
+   "target_gone": 20260806,
+   "gone_by": "DU/2026/982",
+   "intended": "DU/2001/1371 art:39g/ust:12",
+   "never_existed": true
+  },
+  {
+   "id": "F33",
+   "citing": "DU/2016/195 art:23/ust:3b",
+   "target": "DU/2016/195 art:23/ust:2/pkt:2/lit:ca",
+   "citing_since": 20260305,
+   "target_gone": 20260305,
+   "gone_by": "DU/2026/203",
+   "intended": "DU/2016/195 art:1/ust:2/pkt:2/lit:ca",
+   "never_existed": true
+  },
+  {
+   "id": "F34",
+   "citing": "DU/1964/296 art:598^5/par:3",
+   "target": "DU/1964/296 art:328/par:1^1",
+   "citing_since": 20180827,
+   "target_gone": 20191107,
+   "gone_by": "DU/2019/1469"
+  },
+  {
+   "id": "F35",
+   "citing": "DU/1997/593 art:10/ust:3/pkt:2",
+   "target": "DU/1997/593 art:2/ust:2/pkt:1/lit:c",
+   "citing_since": null,
+   "target_gone": 20110701,
+   "gone_by": "DU/2011/654"
+  },
+  {
+   "id": "F36a",
+   "citing": "DU/2018/1480 art:37/ust:5",
+   "target": "DU/2018/1480 art:21/ust:13",
+   "citing_since": 20180903,
+   "target_gone": 20180903,
+   "gone_by": "DU/2018/1480",
+   "intended": "DU/2018/1480 art:21/ust:12",
+   "never_existed": true
+  },
+  {
+   "id": "F36b",
+   "citing": "DU/2001/1381 art:37ai/ust:1f",
+   "target": "DU/2001/1381 art:37ai/ust:1j",
+   "citing_since": null,
+   "target_gone": 20230414,
+   "gone_by": "DU/2023/605",
+   "intended": "DU/2001/1381 art:37ai/ust:1i",
+   "never_existed": true
+  },
+  {
+   "id": "F36d",
+   "citing": "DU/2012/1529 art:37/ust:4b",
+   "target": "DU/2012/1529 art:3/pkt:19/lit:e",
+   "citing_since": 20200418,
+   "target_gone": 20221104,
+   "gone_by": "DU/2022/2042"
+  },
+  {
+   "id": "F36e",
+   "citing": "DU/2024/1221 art:347/ust:3",
+   "target": "DU/2024/1221 art:347/ust:346",
+   "citing_since": 20241110,
+   "target_gone": 20241110,
+   "gone_by": "DU/2024/1221",
+   "intended": "DU/2024/1221 art:346/ust:3",
+   "never_existed": true
+  },
+  {
+   "id": "F37a",
+   "citing": "DU/1993/211 art:15/ust:3",
+   "target": "DU/1999/1178 art:54",
+   "citing_since": null,
+   "target_gone": 20180430,
+   "gone_by": "DU/2018/650"
+  },
+  {
+   "id": "F37b",
+   "citing": "DU/2001/471 art:2/pkt:3",
+   "target": "DU/1999/1178",
+   "citing_since": 20020101,
+   "target_gone": 20180430,
+   "gone_by": "DU/2018/650"
+  },
+  {
+   "id": "F37c",
+   "citing": "DU/2001/1402 art:5/pkt:5",
+   "target": "DU/1999/1178",
+   "citing_since": 20021110,
+   "target_gone": 20180430,
+   "gone_by": "DU/2018/650"
+  },
+  {
+   "id": "F37d",
+   "citing": "DU/2001/812 art:7/ust:4",
+   "target": "DU/1999/1178 art:16",
+   "citing_since": 20011026,
+   "target_gone": 20180430,
+   "gone_by": "DU/2018/650"
+  },
+  {
+   "id": "F38",
+   "citing": "DU/1974/141 art:138/par:5",
+   "target": "DU/1974/141 art:130/par:2/zd:2",
+   "citing_since": 20040101,
+   "target_gone": 20061130,
+   "gone_by": "DU/2006/1587"
+  },
+  {
+   "id": "F39",
+   "citing": "DU/2011/112 art:229",
+   "target": "DU/2011/112 art:69/par:3",
+   "citing_since": null,
+   "target_gone": 20230331,
+   "gone_by": "DU/2023/497"
+  },
+  {
+   "id": "F40",
+   "citing": "DU/2000/1037 art:594/par:1/pkt:2",
+   "target": "DU/2000/1037 art:341/par:1",
+   "citing_since": 20210301,
+   "target_gone": 20210301,
+   "gone_by": "DU/2019/1798",
+   "citing_until": 20270218
+  },
+  {
+   "id": "F41",
+   "citing": "DU/2011/112 art:18a/par:3/pkt:11",
+   "target": "DU/2011/112 art:18a/par:19a",
+   "citing_since": null,
+   "target_gone": 20230331,
+   "gone_by": "DU/2023/497",
+   "intended": "DU/2011/112 art:19a",
+   "never_existed": true
+  },
+  {
+   "id": "F42",
+   "citing": "DU/2000/1037 art:630",
+   "target": "DU/2000/1037 art:632",
+   "citing_since": 20010101,
+   "target_gone": 20030925,
+   "gone_by": "DU/2003/408"
+  },
+  {
+   "id": "F43",
+   "citing": "DU/1997/348 art:52/ust:2/pkt:3",
+   "target": "DU/1997/348 art:9e/ust:3",
+   "citing_since": 20150212,
+   "target_gone": 20160701,
+   "gone_by": "DU/2015/478"
+  },
+  {
+   "id": "F44",
+   "citing": "DU/2022/655 art:232/ust:1",
+   "target": "DU/2022/655 art:228/ust:1/pkt:6",
+   "citing_since": 20220423,
+   "target_gone": 20250812,
+   "gone_by": "DU/2025/1014"
+  },
+  {
+   "id": "F45",
+   "citing": "DU/2015/478 art:47/ust:9",
+   "target": "DU/2015/478 art:47/ust:8/pkt:3",
+   "citing_since": 20160701,
+   "target_gone": 20231001,
+   "gone_by": "DU/2023/1762"
+  },
+  {
+   "id": "F46",
+   "citing": "DU/2017/59 art:122/ust:8/pkt:2",
+   "target": "DU/2017/59 art:122/ust:3/pkt:1",
+   "citing_since": 20250111,
+   "target_gone": 20250713,
+   "gone_by": "DU/2025/769"
+  },
+  {
+   "id": "F47",
+   "citing": "DU/1997/939 art:10/ust:2",
+   "target": "DU/1997/939 art:9d/ust:2",
+   "citing_since": 20150913,
+   "target_gone": 20151101,
+   "gone_by": "DU/2015/1513"
+  },
+  {
+   "id": "F48",
+   "citing": "DU/2004/2135 art:106/ust:10/pkt:5",
+   "target": "DU/2004/2135 art:21",
+   "citing_since": null,
+   "target_gone": 20200901,
+   "gone_by": "DU/2020/1493"
+  },
+  {
+   "id": "F49",
+   "citing": "DU/1997/602 art:131/ust:2/pkt:2",
+   "target": "DU/1997/602 art:130/ust:1",
+   "citing_since": null,
+   "target_gone": 20130119,
+   "gone_by": "DU/2011/151"
+  },
+  {
+   "id": "F50",
+   "citing": "DU/2001/1381 art:78/ust:1/pkt:8",
+   "target": "DU/2001/1381 art:78/ust:1/pkt:6",
+   "citing_since": null,
+   "target_gone": 20170101,
+   "gone_by": "DU/2015/788"
+  },
+  {
+   "id": "F51",
+   "citing": "DU/2001/1381 art:116/ust:2",
+   "target": "DU/2001/1381 art:65/ust:8",
+   "citing_since": null,
+   "target_gone": 20070501,
+   "gone_by": "DU/2007/492"
+  },
+  {
+   "id": "F52",
+   "citing": "DU/2000/1252 art:22i/ust:4",
+   "target": "DU/1997/939 art:9d/ust:2",
+   "citing_since": 20150913,
+   "target_gone": 20151101,
+   "gone_by": "DU/2015/1513"
+  }
+ ]
+}

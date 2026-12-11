@@ -1,0 +1,37 @@
+{
+ "bundle": 23,
+ "elis": [
+  "DU/2000/694",
+  "DU/2000/695",
+  "DU/2000/696",
+  "DU/2000/697",
+  "DU/2000/718",
+  "DU/2000/856",
+  "DU/2000/948",
+  "DU/2000/959",
+  "DU/2000/983",
+  "DU/2000/985",
+  "DU/2000/1009",
+  "DU/2000/1098",
+  "DU/2000/1099",
+  "DU/2000/1118",
+  "DU/2000/1158"
+ ],
+ "chars": 612801,
+ "secs": 589,
+ "finish": "stop",
+ "usage": {
+  "prompt_tokens": 218883,
+  "completion_tokens": 68893,
+  "total_tokens": 287776,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 67107
+  }
+ },
+ "usd": 0.056334800000000004,
+ "estimated": false,
+ "content": "[\n  {\n    \"eli\": \"DU/2000/1099\",\n    \"type\": \"pojecie\",\n    \"units\": [\"art. 2 pkt 21\", \"art. 2 pkt 22\", \"art. 2 pkt 23\"],\n    \"quotes\": [\n      \"21) rozporządzeniu 1031/2010 – rozumie się przez to rozporządzenie Komisji (UE) nr 1031/2010\",\n      \"21) informacji wewnętrznej – rozumie się przez to informację wewnętrzną, o której mowa w art. 2 pkt 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1227/2011\",\n      \"o której mowa w art. 2 pkt 2 rozporządzenia wymienionego w pkt 21\"\n    ],\n    \"why\": \"W jednym wykazie definicji dwukrotnie użyto numerów 21 i 22. Odesłania do „pkt 21” w pkt 22 i 23 (manipulacja i próba manipulacji) są niejednoznaczne, bo raz oznacza rozporządzenie 1031/2010, a raz rozporządzenie 1227/2011 (informacja wewnętrzna).\",\n    \"confidence\": 0.85\n  },\n  {\n    \"eli\": \"DU/2000/1099\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 15 ust. 7\"],\n    \"quotes\": [\n      \"w zakresie niezbędnym do realizacji zadań określonych w ust. 1, 5 i 6\",\n      \"1. (uchylony)\"\n    ],\n    \"why\": \"Art. 15 ust. 7 odsyła do zadań z art. 15 ust. 1, który w tym tekście jest oznaczony jako „(uchylony)”; odesłanie nie ma zatem treści normatywnej.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2000/1099\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 53 ust. 1 pkt 4\"],\n    \"quotes\": [\n      \"osoby pozostające z podmiotami, o których mowa w pkt 2a i 3, w stosunku pracy\",\n      \"2a) (uchylony)\"\n    ],\n    \"why\": \"Art. 53 ust. 1 pkt 4 nakłada obowiązek tajemnicy zawodowej m.in. na osoby związane z podmiotami z pkt 2a, który jest uchylony, a więc nie wskazuje już żadnego podmiotu.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2000/718\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 20b ust. 5\"],\n    \"quotes\": [\n      \"oryginały aktów, o których mowa w ust. 2, przechowuje się wieczyście\",\n      \"2. (uchylony)\"\n    ],\n    \"why\": \"Art. 20b ust. 5 nakazuje wieczyste przechowywanie oryginałów aktów, o których mowa w ust. 2, lecz ust. 2 tego artykułu jest uchylony, więc odesłanie prowadzi do jednostki nieistniejącej normatywnie.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2000/948\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 42 ust. 3\"],\n    \"quotes\": [\n      \"Osobom zajmującym lokal, niespełniającym warunków, o których mowa w ust. 1 i ust. 2, może być sprzedany ten lokal bez możliwości zastosowania przepisu art. 44 ust. 2.\",\n      \"2. (uchylony)\"\n    ],\n    \"why\": \"Art. 42 ust. 3 różnicuje sytuację osób niespełniających warunków z ust. 1 i ust. 2, ale ust. 2 jest uchylony, wobec czego część odesłania nie wskazuje żadnej normy.\",\n    \"confidence\": 0.8\n  },\n  {\n    \"eli\": \"DU/2000/948\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 47a ust. 1\"],\n    \"quotes\": [\n      \"stosuje do sprzedaży tych lokali odpowiednio przepisy art. 42 ust. 2 i 3 oraz art. 43–46\",\n      \"2. (uchylony)\"\n    ],\n    \"why\": \"Art. 47a ust. 1 nakazuje odpowiednie stosowanie art. 42 ust. 2, który w tym tekście jest uchylony; odesłanie w tym zakresie jest puste.\",\n    \"confidence\": 0.75\n  },\n  {\n    \"eli\": \"DU/2000/948\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 28 ust. 3\"],\n    \"quotes\": [\n      \"wydaje decyzje potwierdzające spełnienie warunków określonych w ust. 1 pkt 1, 4 i 5\",\n      \"1) (uchylony)\"\n    ],\n    \"why\": \"Art. 28 ust. 3 przewiduje wydawanie decyzji co do warunku z ust. 1 pkt 1, tymczasem ust. 1 pkt 1 jest oznaczony jako uchylony.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/2000/948\",\n    \"type\": \"odeslanie\",\n    \"units\": [\"art. 23 ust. 3\"],\n    \"quotes\": [\n      \"Warunki określone w art. 28 ust. 1 pkt 1, 4 i 5 uważa się za spełnione\",\n      \"1) (uchylony)\"\n    ],\n    \"why\": \"Art. 23 ust. 3 uznaje za spełnione warunki z art. 28 ust. 1 pkt 1, 4 i 5, mimo że pkt 1 w art. 28 ust. 1 został uchylony.\",\n    \"confidence\": 0.7\n  },\n  {\n    \"eli\": \"DU/2000/1118\",\n    \"type\": \"liczby\",\n    \"units\": [\"art. 17b ust. 6\", \"art. 17b ust. 8a\"],\n    \"quotes\": [\n      \"Łączna wysokość pomocy finansowej, o której mowa w ust. 1, nie może przekroczyć kwoty 25 000 zł na repatrianta oraz na każdego członka jego najbliższej rodziny prowadzącego wspólnie z nim gospodarstwo domowe.\",\n      \"Wysokość pomocy finansowej w formie dopłaty, o której mowa w ust. 2 pkt 3, zwiększa się o dopłatę w wysokości nieprzekraczającej kwoty 25 000 zł łącznie na repatrianta oraz członków jego najbliższej rodziny prowadzących wspólnie z nim gospodarstwo domowe.\"\n    ],\n    \"why\": \"Ust. 6 wyznacza łączny limit pomocy z ust. 1 na 25 000 zł, a ust. 8a pozwala podwyższyć dopłatę na zakup lokalu o kolejne 25 000 zł, co przy braku reguły kolizyjnej pozwala przekroczyć limit z ust. 6 (łącznie do 50 000 zł).\",\n    \"confidence\": 0.5\n  }\n]"
+}
