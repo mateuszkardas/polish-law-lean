@@ -1,0 +1,156 @@
+[
+ {
+  "id": "nsa:2D21C76811",
+  "act": "ustawa z dnia 8 września 2000 r. o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego \"Polskie Koleje Państwowe\"",
+  "units": "art. 34 ust. 1",
+  "type": "luka",
+  "defect": "Przepis uwłaszcza PKP tylko na gruntach Skarbu Państwa, pomijając grunty należące w dniu 5 grudnia 1990 r. do gmin.",
+  "quote": "ustawodawca bezzasadnie pominął możliwość uwłaszczenia P. z mocy prawa na gruntach stanowiących w dniu 5 grudnia 1990 r. własność gmin",
+  "resolution": "Wskazano na szeroką wykładnię art. 28 k.p.a. przy ustalaniu przymiotu strony, bez uzupełnienia pominięcia.",
+  "stance": "sad",
+  "confidence": 0.7
+ },
+ {
+  "id": "nsa:B21550F9DF",
+  "act": "ustawa 500+",
+  "units": "art. 16 ust. 10",
+  "type": "luka",
+  "defect": "Ustawa nie określała organu odwoławczego od decyzji wojewody w sprawach koordynacji.",
+  "quote": "Omawiana ustawa nie określała natomiast organu odwoławczego od decyzji wojewody wydanej w trybie art. 16 ust. 10 ustawy 500+.",
+  "resolution": "Sąd zastosował ogólne przepisy k.p.a.: art. 127 § 2 i art. 17 pkt 2.",
+  "stance": "sad",
+  "confidence": 0.8
+ },
+ {
+  "id": "nsa:24520F65C7",
+  "act": "ustawa o grach i zakładach wzajemnych",
+  "units": "brak wyłączenia stosowania art. 531 § 2 k.s.h.",
+  "type": "luka",
+  "defect": "Brak jednoznacznego przepisu wyłączającego lub zakazującego sukcesji administracyjnoprawnej zezwoleń na prowadzenie salonów gier.",
+  "quote": "ustawodawca nie zamieścił w ustawie o grach i zakładach wzajemnych jednoznacznego przepisu, z którego wynikałby zakaz lub wyłączenie stosowania powołanych unormowań k.s.h.",
+  "resolution": "Sąd I instancji uznał, że organ musi respektować art. 531 § 2 k.s.h.",
+  "stance": "cytuje",
+  "confidence": 0.7
+ },
+ {
+  "id": "nsa:796762E0A3",
+  "act": "ustawa o swobodzie działalności gospodarczej",
+  "units": "art. 11",
+  "type": "terminologia",
+  "defect": "Niekonsekwencja pojęciowa: \"załatwienie sprawy\", \"termin rozpatrzenia wniosku\", \"terminy załatwiania spraw\".",
+  "quote": "niekonsekwencję ustawodawcy w zakresie pojęciowym (załatwienie sprawy; termin rozpatrzenia wniosku; terminy załatwiania spraw)",
+  "resolution": "NSA uznał, że nie ma to znaczenia w sprawie i zinterpretował art. 11 ust. 9 jako normę proceduralną.",
+  "stance": "sad",
+  "confidence": 0.5
+ },
+ {
+  "id": "C0E42B39C8",
+  "act": "ustawa o zobowiązaniach podatkowych",
+  "units": "art. 47 ust. 2",
+  "type": "inne",
+  "defect": "Wadliwości legislacyjne przy nowelizacji art. 47 ustawy o zobowiązaniach podatkowych budziły wątpliwości co do retroaktywnego działania.",
+  "quote": "Jednakże - mimo wskazanych na początku niniejszych rozważań wadliwości legislacyjnych - należy stwierdzić, że ust. 2 tego przepisu powyższej zasady /lex retro non agit/ nie narusza.",
+  "resolution": "Sąd wyłożył ust. 2 ustawy o zobowiązaniach podatkowych jako nienaruszający zakazu retroakcji.",
+  "stance": "sad",
+  "confidence": 0.6
+ },
+ {
+  "id": "8FD8893F1F",
+  "act": "ustawa o Służbie Celnej",
+  "units": "art. 62 ust. 1; art. 26 ust. 12; art. 32 ust. 1 pkt 5",
+  "type": "sprzecznosc",
+  "defect": "Jeżeli art. 62 ust. 1 obejmowałby także zachowanie poza służbą, art. 26 ust. 12 byłby przepisem martwym; ustawa rozróżnia obowiązki służbowe i zachowanie poza służbą.",
+  "quote": "W innym przypadku art. 26 pkt 12 powołanej ustawy byłby przepisem martwym.",
+  "resolution": "Sąd zawęził art. 62 ust. 1 do naruszenia obowiązków służbowych.",
+  "stance": "sad",
+  "confidence": 0.8
+ },
+ {
+  "id": "C41E6C39F5",
+  "act": "ustawa COVID-19",
+  "units": "art. 31za ust. 1",
+  "type": "inne",
+  "defect": "Usterki legislacyjne: rozbieżność między zamiarem ustawodawcy a brzmieniem przepisu o przedłużeniu terminu przedawnienia karalności.",
+  "quote": "ewentualne usterki legislacyjne, przejawiające się w rozbieżności między tym, co zamierzał ustawodawca, a brzmieniem uchwalonych przepisów, nie powinny być eliminowane w drodze interpretacji",
+  "resolution": "Sąd odmówił korygowania przez wykładnię i zastosował zasadę in dubio pro tributario z art. 7a § 1 k.p.a.",
+  "stance": "sad",
+  "confidence": 0.75
+ },
+ {
+  "id": "nsa:A5C73034D8",
+  "act": "ustawa o Inspekcji Sanitarnej",
+  "units": "art. 36 ust. 4",
+  "type": "luka",
+  "defect": "Ustawodawca przewidział opłaty za badania laboratoryjne, ale do dnia wydania decyzji nie wydano rozporządzenia wykonawczego określającego sposób ustalania ich wysokości; w efekcie nie było podstaw do ich wymierzenia.",
+  "quote": "Pomimo delegacji ustawowej do dnia podjęcia zaskarżonej decyzji właściwy minister nie wydał rozporządzenia określającego sposób ustalania wysokości opłat za badania laboratoryjne.",
+  "resolution": "Sąd uznał decyzję obciążającą kosztami badań za wydaną z naruszeniem prawa i uchylił ją.",
+  "stance": "sad",
+  "confidence": 0.5
+ },
+ {
+  "id": "nsa:57FF564402",
+  "act": "ustawa z dnia 2 lipca 2004 r. – Przepisy wprowadzające ustawę o swobodzie działalności gospodarczej",
+  "units": "art. 73 i 75",
+  "type": "luka",
+  "defect": "Przepisy przejściowe objęły jedynie postępowania o udzielenie zezwolenia, pomijając postępowania o jego cofnięcie, co powodowało wątpliwości co do podstawy umorzenia.",
+  "quote": "Ponieważ przepisy przejściowe regulowały wyłącznie kwestie wszczętych i niezakończonych postępowań w sprawach o udzielenie zezwolenia nie zaś jego cofnięcia",
+  "resolution": "Organ uznał, że nie można zastosować art. 75 ust. 1, i rozpoznał odwołanie według przepisów obowiązujących w dacie orzekania przez organ I instancji.",
+  "stance": "cytuje",
+  "confidence": 0.5
+ },
+ {
+  "id": "nsa:DD2B519F50",
+  "act": "dekret z 26 października 1945 r. o własności i użytkowaniu gruntów na obszarze m.st. Warszawy",
+  "units": "art. 7 dekretu wobec art. 232-235 k.c. i ustawy o gospodarce nieruchomościami",
+  "type": "sprzecznosc",
+  "defect": "Dekret warszawski nadal obowiązuje równolegle z późniejszymi regulacjami o użytkowaniu wieczystym, co prowadzi do kolizji uprawnień różnych podmiotów do tego samego gruntu.",
+  "quote": "Taki stan prawny powoduje w wielu przypadkach dotyczących gruntów objętych dekretem kolizję uprawnień różnych podmiotów do ustanowienia prawa użytkowania wieczystego do tego samego gruntu.",
+  "resolution": "Sąd uznał, że dekretu nie można wykładać w izolacji od reszty systemu, i odrzucił zarzut konieczności stosowania wyłącznie wykładni językowej.",
+  "stance": "sad",
+  "confidence": 0.5
+ },
+ {
+  "id": "nsa:33E56F8036",
+  "act": "ustawa z dnia 31 stycznia 1980 r. o ochronie i kształtowaniu środowiska",
+  "units": "art. 110c ust. 2 i 7",
+  "type": "sprzecznosc",
+  "defect": "Wskutek wielokrotnych nowelizacji ustawa utraciła wewnętrzną spójność, a literalna wykładnia art. 110c ust. 2 prowadzi do wniosku sprzecznego z celem regulacji (odroczenie kary tylko po jej wymierzeniu).",
+  "quote": "Taka sytuacja ma miejsce właśnie w odniesieniu do ustawy z dnia 31 stycznia 1980 r. o ochronie i kształtowaniu środowiska, która w następstwie wielokrotnej nowelizacji utraciła spójność; przy stosowaniu jej przepisów nie można ograniczać się do wykładni gramatycznej.",
+  "resolution": "Sąd odchodzi od wykładni gramatycznej na rzecz wykładni systemowej i celowościowej art. 110c ust. 2.",
+  "stance": "sad",
+  "confidence": 0.85
+ },
+ {
+  "id": "nsa:0229CDC412",
+  "act": "ustawa p.z.p.",
+  "units": "art. 38",
+  "type": "terminologia",
+  "defect": "Nieprecyzyjne przepisy o publikacji zmian SIWZ powodowały rozbieżność między ogłoszeniem krajowym a unijnym.",
+  "quote": "Rozbieżność ta wynikała zatem z nieprecyzyjnych zapisów ustawy p.z.p.",
+  "resolution": "Sąd stwierdza nieprecyzyjność i ocenia jej skutki dla korekty finansowej; nie uzupełnia przepisu.",
+  "stance": "sad",
+  "confidence": 0.7
+ },
+ {
+  "id": "nsa:0BB334A9E2",
+  "act": "dekret z dnia 26 października 1950 r. o należnościach świadków, biegłych i stron w postępowaniu sądowym",
+  "units": "przepisy o wynagrodzeniu biegłych",
+  "type": "inne",
+  "defect": "Nieuwzględnienie podatku VAT w wynagrodzeniu biegłych przed 2010 r. świadczy o niekonsekwencji prawodawcy.",
+  "quote": "może świadczyć o niekonsekwentnym zachowaniu prawodawcy",
+  "resolution": "Sąd uznaje, że nie wpływa to na opodatkowanie VAT czynności biegłego.",
+  "stance": "sad",
+  "confidence": 0.5
+ },
+ {
+  "id": "nsa:EC2A6C8800",
+  "act": "ustawa zmieniająca (nowelizacja ustawy o podatku od spadków i darowizn)",
+  "units": "art. 3 ust. 2",
+  "type": "terminologia",
+  "defect": "Niefortunne sformułowanie przepisu intertemporalnego, które można odczytać jako retroaktywne.",
+  "quote": "Pomimo dość niefortunnego sformułowania przepisu art. 3 ust. 2 ustawy zmieniającej",
+  "resolution": "Sąd wykłada ściśle i odmawia retroaktywnego stosowania zwolnienia z art. 4a u.p.s.d.",
+  "stance": "sad",
+  "confidence": 0.5
+ }
+]

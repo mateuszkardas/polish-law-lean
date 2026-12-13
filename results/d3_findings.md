@@ -343,9 +343,9 @@ w źródle**. Pozostałe flagi czekają w `data/flags/d2.jsonl` (gitignored, odt
 ### 17. Ustawa o transporcie drogowym, art. 18 ust. 1 pkt 1 lit. c i d: właściwość burmistrza do zezwoleń w komunikacji miejskiej opisana przez art. 4 pkt 7a, uchylony 1.03.2011
 
 - **Przepis** (t.j., stan 2026-08-19): zezwolenie na przewozy regularne w krajowym transporcie drogowym wydaje
-  „c) burmistrz albo prezydent miasta, któremu powierzono to zadanie na mocy porozumienia, **o którym mowa w art. 4
+  „c) burmistrza albo prezydenta miasta, któremu powierzono to zadanie na mocy porozumienia, **o którym mowa w art. 4
   pkt 7a** – na wykonywanie przewozów na liniach komunikacyjnych w komunikacji miejskiej w granicach określonych
-  **w art. 4 pkt 7a lit. a albo lit. b**, d) burmistrz albo prezydent miasta, będący siedzibą związku międzygminnego,
+  **w art. 4 pkt 7a lit. a albo lit. b**, d) burmistrza albo prezydenta miasta, będącego siedzibą związku międzygminnego,
   **o którym mowa w art. 4 pkt 7a** – […] na obszarze gmin, które utworzyły związek międzygminny”.
 - **Co mówił art. 4 pkt 7a** (dodany ustawą DU/2003/1452, od 28.09.2003): „7a) komunikacja miejska — przewóz
   regularny wykonywany w ramach lokalnego transportu zbiorowego w granicach administracyjnych miasta albo: a) miasta

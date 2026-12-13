@@ -122,7 +122,7 @@ def act_text(eli):
     import d6_snap_triage
     stem = eli.replace("/", "-")
     title = None
-    for l in (ROOT / "data" / "acts.jsonl").read_text().splitlines():
+    for l in (ROOT / "data" / "acts.jsonl").read_text().rstrip("\n").split("\n"):
         if l.startswith('{"eli": "%s"' % eli):
             title = json.loads(l)["title"]
             break
@@ -169,7 +169,7 @@ def main():
     out = ROOT / kw.get("out", "results/d9_verify.jsonl")
     idx = act_index()
     claims, unmatched = {}, []
-    for l in claims_file.read_text().splitlines():
+    for l in claims_file.read_text().rstrip("\n").split("\n"):
         r = json.loads(l)
         for c in r.get("claims", []):
             if c.get("confidence", 0) < min_conf or c.get("type") == "konstytucja_ue" or c.get("stance") == "watpliwosc":
@@ -193,7 +193,7 @@ def main():
             m["confidence"] = max(m["confidence"], c.get("confidence", 0))
     done = set()
     if out.exists():
-        done = {(json.loads(l)["eli"], json.loads(l).get("part", 0)) for l in out.read_text().splitlines()}
+        done = {(json.loads(l)["eli"], json.loads(l).get("part", 0)) for l in out.read_text().rstrip("\n").split("\n")}
     (out.with_name(out.stem + "_unmatched.json")).write_text(json.dumps(unmatched, ensure_ascii=False, indent=1))
     per_act = {}
     for (eli, _), m in merged.items():

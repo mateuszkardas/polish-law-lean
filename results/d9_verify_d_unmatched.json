@@ -1,0 +1,57 @@
+[
+ {
+  "id": "205776",
+  "act": "ustawa podatkowa (o podatku dochodowym od osób fizycznych)",
+  "units": "art. 21 ust. 1 pkt 17 w zw. z art. 13 pkt 5",
+  "type": "terminologia",
+  "defect": "Niespójna redakcja: w art. 13 pkt 5 przymiotniki „społeczne” i „obywatelskie” połączono alternatywą, a w art. 21 ust. 1 pkt 17 – koniunkcją.",
+  "quote": "Różnica ta świadczy jedynie o braku dbałości o precyzyjną i staranną redakcję, oczywiste jest natomiast, że intencją ustawodawcy było zwolnienie od podatku diet i kwot stanowiących zwrot kosztów otrzymywane z tytułu pełnienia obowiązków mających charakter “obowiązków społecznych” bądź “obowiązków obywatelskich”.",
+  "resolution": "Trybunał odwołał się do intencji ustawodawcy (wykładnia celowościowa) zamiast do literalnego brzmienia.",
+  "stance": "sad",
+  "confidence": 0.8
+ },
+ {
+  "id": "205776",
+  "act": "ustawa podatkowa (o podatku dochodowym od osób fizycznych)",
+  "units": "art. 21 ust. 1 pkt 17",
+  "type": "luka",
+  "defect": "Przepis zwolnienia podatkowego posługuje się pojęciami („dieta”, „zwrot kosztów”, „obowiązki społeczne i obywatelskie”) niezdefiniowanymi ani w tej ustawie, ani w innych ustawach.",
+  "quote": "nieprecyzyjna redakcja art. 21 ust. 1 pkt 17 ustawy podatkowej, zamieszczenie w nim pojęć nie zdefiniowanych ani w tej ustawie, ani w innych ustawach, nie ułatwia takiej wykładni",
+  "resolution": "Trybunał nakazał wykładnię ścisłą (zwolnienia jako wyjątki), opierając się w pierwszej kolejności na kryteriach ustawowych, a tylko pomocniczo na znaczeniach pozaprawnych.",
+  "stance": "sad",
+  "confidence": 0.8
+ },
+ {
+  "id": "84366",
+  "act": "ustawa o kulturze fizycznej",
+  "units": "art. 36a",
+  "type": "terminologia",
+  "defect": "Przepis mówi o przejęciu praw i obowiązków sekcji, choć sekcja nie ma osobowości prawnej i nie może być podmiotem tych praw – odsyła do nieistniejącego desygnatu.",
+  "quote": "należy dojść do wniosku, że jej przepis art. 36a nie został precyzyjnie sformułowany […] Inaczej bowiem należałoby uznać, że przepis ten ma charakter przepisu martwego, bowiem odsyła do desygnatu (do praw i obowiązków majątkowych oraz niemajątkowych sekcji), który w wyznaczonych ustawą i statutem ramach nie występuje.",
+  "resolution": "Wykładnia celowościowa – Sąd przyjął, że art. 36a przewiduje następstwo pod tytułem ogólnym (przejście ogółu praw i obowiązków związanych z działalnością sekcji).",
+  "stance": "sad",
+  "confidence": 0.85
+ },
+ {
+  "id": "181285",
+  "act": "dekret z dnia 26 października 1945 r. o własności i użytkowaniu gruntów na obszarze m. st. Warszawy",
+  "units": "art. 9 dekretu",
+  "type": "luka",
+  "defect": "Tryb przyznania odszkodowania za nieuwzględnienie wniosku dekretowego jest niemożliwy do zastosowania z powodu braku przepisów wykonawczych.",
+  "quote": "Jak stwierdzono w orzecznictwie, zastosowanie tego trybu uniemożliwia brak przepisów wykonawczych (wyrok Sądu Najwyższego z 4 marca 2010 r., I CSK 352/09).",
+  "resolution": "Sąd pominął ten tryb przy ocenie uszczerbku powoda, opierając się na orzecznictwie SN.",
+  "stance": "cytuje",
+  "confidence": 0.6
+ },
+ {
+  "id": "268124",
+  "act": "ustawa o kulturze fizycznej (oznaczona w tekście jako „ustawa o k.f.”)",
+  "units": "art. 36a",
+  "type": "terminologia",
+  "defect": "Przepis posługuje się nieprecyzyjnym określeniem „przejęcie ogółu praw i obowiązków majątkowych oraz niemajątkowych sekcji”, odsyłając do desygnatu, który w ramach ustawy i statutu nie występuje, co groziło uznaniem go za przepis martwy.",
+  "quote": "jej przepis art. 36a nie został precyzyjnie sformułowany",
+  "resolution": "Sąd Najwyższy (cytowany przez sąd) dokonał wykładni celowościowej: przyjął, że chodzi o przejęcie praw i obowiązków związanych z działaniem sekcji, bo inaczej przepis byłby martwy.",
+  "stance": "cytuje",
+  "confidence": 0.7
+ }
+]

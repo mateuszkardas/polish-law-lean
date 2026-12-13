@@ -13,10 +13,11 @@ okazuje się artefaktem parsera albo przypadkiem uratowanym przez przepis przej�
 | D3/D2 | przepis ustawy odsyła do przepisu uchylonego albo nieistniejącego | **51** (w tym 2 słabsze, 12 drobnych, 1 historyczne; #36 i #37 zbiorcze; #49 okazał się duplikatem #2; daty uchylenia sprawdzone audytem 12.12.2026) | `d3_findings.md` |
 | D5 | ustawa każe wydać rozporządzenie, a obowiązującego nie ma | **21** (w tym 7 słabszych) | `d5_findings.md` |
 | D1 | rozporządzenie straciło podstawę ustawową, a ISAP pokazuje je jako obowiązujące | **22** (w tym 1 przypadek koordynacji ustaw) | `d1_triage.md` |
-| D6 | wada widoczna z samego tekstu kodeksu (odesłanie do jednostki o innej treści, luka, brak koordynacji nowelizacji) | **153** (w tym 104 drobnych; fale 1–4: 36 kodeksów i ustaw, fala 5: 1133 ustawy; czytał SubQ Savant) | `d6_findings.md` |
+| D6 | wada widoczna z samego tekstu kodeksu (odesłanie do jednostki o innej treści, luka, brak koordynacji nowelizacji) | **153** (w tym 105 drobnych; #132 osłabione audytem 13.12; fale 1–4: 36 kodeksów i ustaw, fala 5: 1133 ustawy; czytał SubQ Savant) | `d6_findings.md` |
 | M1 | metadane ISAP („Podstawa prawna z art.”) niezgodne z preambułą rozporządzenia | **50** (od 2000 r.) | `m1_isap_metadata.md` |
 | D8 | obowiązująca ustawa odsyła do aktu UE, który już nie obowiązuje (sprawdzone w EUR-Lex/CELLAR) | **30** (numery do #31; w 15 na odesłaniu stoi sankcja) | `d8_findings.md` |
 | D4 | metadane ELI: data wejścia w życie niezgodna z tekstem aktu; status „obowiązujący” mimo relacji „uznany za uchylony” | **39** dat + **2** statusy (oraz 66 sprzeczności redakcyjnych) | `d4_findings.md` |
+| D9 | wada ustawy opisana przez sąd w uzasadnieniu (SAOS; NSA/WSA, KIO i sądy powszechne z JuDDGES), a przepis do dziś ma to samo brzmienie | **27** (w tym 15 drobnych) oraz potwierdzenie D8 #5 wyrokiem | `d9_findings.md` |
 
 Każde znalezisko z D3, D5 i D1 jest też zapisane w Lean 4 (to nie jest formalizacja reguł prawa, tylko
 twierdzenia o datach wyciągniętych ze źródeł; Lean nie sprawdza, czy dane przepisaliśmy poprawnie). Jądro Lean sprawdza (`decide`) na danych z ELI, że
@@ -587,7 +588,7 @@ potwierdzone wskazanie przeczytane w tekście, część sprawdzona w historii no
 131. (drobne) Ustawa o grach hazardowych art. 36 pkt 4: wniosek o zezwolenie na salon gry bingo pieniężne lub
     zakłady wzajemne zawiera dane m.in. „osób mających sprawować zarząd nad kasynem gry”; brzmienie skopiowano z
     art. 35 pkt 4 (wniosek o koncesję na kasyno), w salonie bingo ani przy zakładach wzajemnych kasyna nie ma
-132. Ustawa o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych (DU/2022/202) art. 20 ust. 1–2:
+132. (drobne; po audycie to nie sprzeczność, tylko brak kontroli limitu łącznego) Ustawa o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych (DU/2022/202) art. 20 ust. 1–2:
     „maksymalny łączny limit wydatków Funduszu Wypłaty Różnicy Ceny” wynosi 10 000 000 000 zł, a limity roczne z
     ust. 2 to 10 mld zł (2022) + 2 mld zł (2023) + 1 mld zł (2024) = 13 mld zł; od tekstu ogłoszonego (Dz. U. …
 133. (drobne) Ustawa o zawodach lekarza i lekarza dentysty art. 19ia: dwie kolejne jednostki oznaczono jako „2.”
@@ -724,6 +725,50 @@ Najmocniejsze: #24 (Prawo lotnicze, kary pieniężne na uchylonych 1034/2011 i 1
 (broń, przepis karny art. 135 na 1106/2012, art. 47e dopisany już po uchyleniu), #29 (kara 60 % wartości celnej
 na łańcuchu aktów urwanym w 2016 r.), #31 (rybołówstwo morskie, punkty i licencje na 404/2011). Korelacja w akcie
 uchylającym łagodzi część pozostałych, dlatego kolumna „korelacja” jest podana przy każdej pozycji.
+
+### D9: wady ustaw opisane w orzeczeniach (27)
+
+Źródła: SAOS (sądy powszechne do 12.2026, SN do 2016, TK do 2015) i od #16 zbiory JuDDGES (NSA i WSA do początku 2025 r., KIO, Portal Orzeczeń). Frazy o błędach
+ustawodawcy → 6446 orzeczeń → SubQ Snap → SubQ Savant (zarzut i porównanie z obecnym tekstem ustawy) → lektura.
+Pozycja trafia tu tylko wtedy, gdy przeczytany jest fragment uzasadnienia i obecny przepis. Metoda i odrzucone
+w `d9_findings.md`.
+
+1. Kredyt konsumencki art. 5 pkt 13: odesłanie do ustawy z 2000 r. uchylonej w 2014 r. (SR Szczecin-Centrum, III C 352/23).
+2. Ustawa o ARiMR art. 40 ust. 1: wyłączenie art. 239 ustawy o finansach publicznych z 2005 r., nieobowiązującej od 2010 r. (SA w Warszawie, I ACa 268/13: „ustawodawca przeoczył konieczność dokonania odpowiedniej korekty”).
+3. Rejestr sprawców przestępstw na tle seksualnym art. 29 i 30: dwa sąsiednie przepisy o treści „nie dającej się ze sobą pogodzić” (SA w Krakowie, II AKz 201/18).
+4. Kodeks pracy art. 291 § 2¹: przedawnienie roszczenia z art. 61¹ liczone od „wiadomości o szkodzie”, której art. 61¹ nie wymaga (SR Warszawa Praga-Płd., VI P 558/14: „niedopatrzenie ustawodawcy”).
+5. (drobne) Karta Nauczyciela art. 88 ust. 1: „okres zatrudnienia”, pojęcie nieobecne w przepisach emerytalnych od 1991 r. (SO w Szczecinie, VI U 2102/18).
+6. (drobne) Ustawa o rozwiązywaniu sporów zbiorowych art. 20 ust. 1: „zakład pracy” po zmianie k.p. z 1996 r. (SA w Gdańsku, I ACa 540/12).
+7. (drobne) Nieuczciwe praktyki rynkowe art. 12 ust. 1 pkt 4: konsument „może żądać … żądania” (SR Warszawa-Mokotów, I C 3130/13).
+8. Ustawa o uznaniu za nieważne orzeczeń wobec represjonowanych art. 8a ust. 1: daty pasują tylko do ćwiczeń rezerwy, nie do zasadniczej służby (SA we Wrocławiu, II AKa 194/24).
+9. Emerytury pomostowe art. 21: dosłowny ust. 2 czyniłby ust. 1 „przepisem martwym” (SO w Gliwicach, VIII U 86/25).
+10. Zasoby naturalne kraju art. 7: rekompensaty „na podstawie odrębnych przepisów”, których od 2001 r. nie uchwalono (SN I CSK 547/11 i NSA, za SR Warszawa-Śródmieście I C 21/13).
+11. (drobne) Własność lokali art. 25 ust. 1a: brak początku terminu zaskarżenia uchwały podjętej w trybie mieszanym, który dopuszcza art. 23 ust. 1 (SA w Krakowie I ACa 1289/16, SO w Toruniu, SO w Piotrkowie Tryb.).
+12. (drobne, historyczne) Ustawa covidowa art. 15zs² ust. 2 i 8: wnioskodawca oświadcza faktyczną przeważającą działalność, a ZUS ocenia ją tylko według REGON z 30.09.2020 (SA w Poznaniu, III AUa 38/22: „niespójność i nieracjonalność tej regulacji”).
+13. (drobne) K.p.k. art. 51 § 1: „organ” reprezentuje pokrzywdzonego, choć art. 49 § 2 obejmuje spółki osobowe, które organów nie mają (SA w Katowicach, II AKa 492/17: „niedostosowania treści art. 51 § 1 k.p.k. do zmienionej treści 49 § 2”).
+14. (drobne) Prawo łowieckie art. 33 ust. 6: „kasacja nie przysługuje” w sprawie cywilnej, wpisane w 2014 r., dziewięć lat po zastąpieniu kasacji skargą kasacyjną (SO w Ostrołęce, I Ca 387/15).
+15. (drobne, relikt) Prawo wekslowe art. 38 zd. 2 i art. 107: przedstawienie weksla „w izbie rozrachunkowej”, którą wskazuje rozporządzenie Ministra Skarbu z 1936 r. (SO w Łodzi, III Ca 1494/13: „przepis martwy”).
+
+16. (drobne) Pzp art. 226 ust. 1 pkt 5: bez zastrzeżenia art. 87 ust. 2 pkt 3 art. 223 ust. 2 pkt 3 „byłby przepisem martwym” (KIO 3348/21).
+17. Przekształcenie użytkowania wieczystego art. 13 ust. 1: „literalne odczytywanie … prowadzi do wewnętrznej sprzeczności” (NSA I OSK 2120/22 i I OSK 2227/22, marzec 2024).
+18. (drobne) Utrzymanie czystości art. 9n i 9x: obowiązek na „podmiocie odbierającym”, kara dla „przedsiębiorcy odbierającego” (WSA w Poznaniu II SA/Po 544/23).
+19. CIT art. 7b ust. 1 pkt 1 lit. m i pkt 1a: ten sam przychód w dwóch kategoriach, „błąd legislacyjny” (WSA w Gliwicach I SA/Gl 715/24).
+20. (drobne) Ordynacja podatkowa art. 80 § 3: „termin do zwrotu nadpłaty” zamiast terminu wygaśnięcia prawa (WSA w Gdańsku I SA/Gd 706/24).
+21. Prawo bankowe art. 105 ust. 1 pkt 2 lit. e niedostosowane do postępowań KAS in rem: „ustawodawca zapomniał o dokonaniu stosownych zmian” (WSA w Opolu I SA/Op 328/23).
+22. Prawo budowlane art. 51 ust. 7: odesłanie pomija ust. 1 pkt 3 (projekt zamienny), „ewidentna omyłka ustawodawcy” w co najmniej 8 orzeczeniach z lat 2007–2018 (m.in. NSA II OSK 273/16).
+23. Podatki lokalne art. 3 ust. 5: część nieruchomości po wyodrębnieniu lokali zostaje nieopodatkowana, „oczywisty błąd legislacyjny”, który „tylko ustawodawca może zmienić” (NSA II FSK 647/11, II FSK 497/15; 18 orzeczeń 2010–2017).
+24. (drobne) Planowanie przestrzenne art. 37 ust. 1: opłata za „zbycie”, wysokość „na dzień sprzedaży” (NSA II OSK 302/08 i ok. 18 orzeczeń 2006–2021).
+25. (drobne) Ochrona gruntów rolnych art. 4 pkt 20: „drogi zakładowe” i „drogi wiejskie” w rozumieniu ustawy o drogach publicznych, która takich kategorii nie zna (WSA w Bydgoszczy II SA/Bd 877/21).
+26. (drobne, relikt) Ustawa o stosunku Państwa do Kościoła Katolickiego art. 55: „podatek wyrównawczy” i „fundusz gminny”, zniesione w 1992 r. (NSA II FSK 576/05).
+
+27. (drobne, relikt) K.p.a. art. 145 § 1 pkt 8: wznowienie po „uchyleniu lub zmianie” decyzji, bez stwierdzenia nieważności wprowadzonego w 1980 r. (WSA w Gorzowie Wlkp. II SA/Go 626/05, za SN III ARN 21/96).
+
+Ponad jedna trzecia wad opisanych przez sądy administracyjne jest już usunięta albo uchylona (weryfikacja z obecnym
+tekstem: 155 usuniętych i 65 uchylonych wobec 279 aktualnych, z czego 185 to luki).
+
+Potwierdzenie D8 #5: Sąd Apelacyjny we Wrocławiu (24.07.2025, II AKa 97/23) utrzymał wyeliminowanie art. 12 ustawy
+o prekursorach materiałów wybuchowych z kwalifikacji czynu, bo przepis odsyła do uchylonego rozporządzenia 98/2013:
+„Nie można jednak koniecznej zmiany zastępować wykładnią”.
 
 ### D4: metadane ELI (39 + 2)
 

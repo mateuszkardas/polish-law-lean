@@ -1,0 +1,134 @@
+[
+ {
+  "id": "pos:152510000004021_VIII_U_001884_2020_Uz_2021-04-22_001",
+  "act": "ustawa z 19 czerwca 2020 r. o dodatku solidarnościowym przyznawanym w celu przeciwdziałania negatywnym skutkom (...)19",
+  "units": "art. 3 ust. 1",
+  "type": "luka",
+  "defect": "Przepis przyznaje dodatek przy rozwiązaniu umowy za wypowiedzeniem albo z upływem czasu, pomijając inne tryby rozwiązania umowy, w tym porozumienie stron.",
+  "quote": "Cytowany przepis zawiera bowiem oczywistą lukę prawną.",
+  "resolution": "Sąd uzupełnił lukę wykładnią teleologiczną oraz wnioskowaniem a minori ad maius.",
+  "stance": "sad",
+  "confidence": 0.9
+ },
+ {
+  "id": "pos:154500000003003_VI_ACa_001796_2014_Uz_2016-05-12_002",
+  "act": "ustawa – Prawo telekomunikacyjne",
+  "units": "art. 209 ust. 1 pkt 1",
+  "type": "inne",
+  "defect": "Literalne brzmienie przepisu karnego prowadzi do absurdu: karze podlegałby ten, kto udzielił niepełnych informacji, a nie ten, kto w ogóle nie wykonał obowiązku informacyjnego.",
+  "quote": "Wykładnia celowościowa pozwala zaś na korygowanie błędów prawodawcy",
+  "resolution": "Sąd za Sądem Najwyższym przyjął wykładnię celowościową zamiast literalnej.",
+  "stance": "cytuje",
+  "confidence": 0.8
+ },
+ {
+  "id": "pos:154500000003003_VI_ACa_001178_2014_Uz_2016-06-14_002",
+  "act": "ustawa – Prawo telekomunikacyjne",
+  "units": "art. 209 ust. 1 pkt 1",
+  "type": "inne",
+  "defect": "Literalne brzmienie przepisu karnego prowadzi do absurdu: karze podlegałby ten, kto udzielił niepełnych informacji, a nie ten, kto w ogóle nie wykonał obowiązku informacyjnego.",
+  "quote": "Wykładnia celowościowa pozwala zaś na korygowanie błędów prawodawcy",
+  "resolution": "Sąd za Sądem Najwyższym przyjął wykładnię celowościową zamiast literalnej.",
+  "stance": "cytuje",
+  "confidence": 0.8
+ },
+ {
+  "id": "pos:151500000001521_III_AUa_001760_2017_Uz_2018-06-28_001",
+  "act": "ustawa z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej",
+  "units": "art. 10 ust. 1",
+  "type": "terminologia",
+  "defect": "Ustawa nie definiuje terminu „danina publiczna”, a jednocześnie odrębnie wymienia świadczenia wchodzące w zakres tej definicji.",
+  "quote": "Stąd przepis art. 10 ust. 1 ustawy uznaje się za wadliwie skonstruowany",
+  "resolution": "Sąd dokonywał wykładni pojęcia daniny publicznej, opierając się na doktrynie.",
+  "stance": "cytuje",
+  "confidence": 0.8
+ },
+ {
+  "id": "pos:152515000001003_II_Ca_000299_2017_Uz_2017-09-05_001",
+  "act": "ustawa z dnia 29 września 1990 roku o zmianie ustawy o gospodarce gruntami i wywłaszczaniu nieruchomości",
+  "units": "art. 2g",
+  "type": "luka",
+  "defect": "Ustawodawca nie wprowadził dla (...) SA unormowania analogicznego do art. 2g, który dla Poczty Polskiej przesądzał o nabyciu użytkowania wieczystego i własności budynków.",
+  "quote": "próby zapełnienia istniejącej luki prawnej swoistym rozumowaniem a contrario",
+  "resolution": "Sąd odmówił usankcjonowania obejścia prawa i wymagał zachowania formy aktu notarialnego dla rozporządzenia nieruchomością.",
+  "stance": "sad",
+  "confidence": 0.65
+ },
+ {
+  "id": "pos:150520000001521_III_Pa_000032_2018_Uz_2019-02-19_001",
+  "act": "przepisy wprowadzające ustawę o KAS",
+  "units": "art. 165 ust. 7, art. 170 ust. 1 pkt 1",
+  "type": "luka",
+  "defect": "Ustawa nie określa kryteriów, którymi organ ma kierować się przy przedkładaniu propozycji służby lub pracy w KAS.",
+  "quote": "Brak kryteriów, którymi organ winien kierować się w przedkładaniu propozycji służby w KAS albo propozycji pracy, stanowi niewątpliwie zaniechanie ustawodawcze",
+  "resolution": "Sąd nie dopatruje się naruszenia art. 8 k.p. i uznaje, że złożenie propozycji nie było obowiązkowe.",
+  "stance": "sad",
+  "confidence": 0.7
+ },
+ {
+  "id": "pos:153015000002021_IV_Pa_000061_2014_Uz_2014-10-28_001",
+  "act": "ustawa budżetowa",
+  "units": "przepisy derogacyjne",
+  "type": "sprzecznosc",
+  "defect": "Ustawy budżetowe na lata 2011–2013 nie zawierały przepisów derogacyjnych, co prowadziło do kolizji z ustawą o kuratorach sądowych i ustawą o kształtowaniu wynagrodzeń.",
+  "quote": "Ustawodawca w ustawach budżetowych na lata 2011-2013 nie wprowadził żadnych przepisów derogacyjnych uchylających przepisy dotychczasowe.",
+  "resolution": "Sąd stosuje reguły kolizyjne: hierarchiczną i chronologiczną.",
+  "stance": "sad",
+  "confidence": 0.65
+ },
+ {
+  "id": "pos:154500000000503_I_ACa_002148_2015_Uz_2017-01-31_001",
+  "act": "ustawa o KRS",
+  "units": "brak przepisu",
+  "type": "luka",
+  "defect": "Ani ustawa o KRS, ani rozporządzenie nie wskazują miejsca wpisania skrótu firmy do rejestru.",
+  "quote": "Brak przepisów w ustawie o KRS i w rozporządzeniu o KRS, które wskazywałyby na miejsce wpisania skrótu firmy, jest ewidentną luką.",
+  "resolution": "Sąd nie znajduje podstawy do ujawnienia skrótu firmy w rejestrze.",
+  "stance": "cytuje",
+  "confidence": 0.85
+ },
+ {
+  "id": "pos:151005050003521_VII_P_000046_2023_Uz_2023-05-05_001",
+  "act": "Przepisy wprowadzające KAS",
+  "units": "brak podstawy prawnej",
+  "type": "luka",
+  "defect": "Brak wyraźnej podstawy nabycia prawa do odprawy przez funkcjonariusza Służby Celnej, którego stosunek służbowy wygasł, ale przyjął propozycję zatrudnienia.",
+  "quote": "mamy do czynienia z zaniechaniem ustawodawczym i brakiem podstawy prawnej nabycia prawa do odprawy",
+  "resolution": "Sąd podziela jeden z kierunków wykładni SN, dopuszczając uzupełnienie przez wykładnię funkcjonalną.",
+  "stance": "cytuje",
+  "confidence": 0.7
+ },
+ {
+  "id": "pos:154500000003003_VI_ACa_001773_2013_Uz_2014-09-23_002",
+  "act": "ustawa o KDT",
+  "units": "art. 44, art. 46 ust. 1",
+  "type": "sprzecznosc",
+  "defect": "Literalne stosowanie art. 46 ust. 1 prowadzi do sprzeczności z art. 44 ustawy o KDT.",
+  "quote": "wiązałoby się z powstaniem sprzeczności norm wynikających z przepisów art. 44 ustawy o KDT oraz art. 46 ust. 1 ustawy o KDT",
+  "resolution": "Sąd odchodzi od wykładni językowej art. 46 ust. 1 i stosuje wykładnię funkcjonalną oraz systemową.",
+  "stance": "sad",
+  "confidence": 0.75
+ },
+ {
+  "id": "pos:154500000000503_I_ACa_001593_2014_Uz_2015-05-05_001",
+  "act": "ustawa o spłacie",
+  "units": "brak",
+  "type": "luka",
+  "defect": "Ustawa pominęła „dużych przedsiębiorców”, co zostało stwierdzone jako pominięcie ustawodawcze.",
+  "quote": "stwierdzonym przez TK pominięciem ustawodawczym",
+  "resolution": "Sąd uznaje brak związku przyczynowego między szkodą a pominięciem.",
+  "stance": "cytuje",
+  "confidence": 0.6
+ },
+ {
+  "id": "pos:153515000002021_IV_Pa_000045_2020_Uz_2020-07-20_001",
+  "act": "Przepisy wprowadzające KAS",
+  "units": "brak",
+  "type": "luka",
+  "defect": "Przepisy nie wskazują, jak traktować przekształcenie stosunku służbowego funkcjonariusza w stosunek pracy.",
+  "quote": "doszło do powstania luki prawnej",
+  "resolution": "Sąd uznaje pozostawienie zapisu odzwierciedlającego rzeczywisty stan za uzasadnione.",
+  "stance": "sad",
+  "confidence": 0.8
+ }
+]

@@ -14,12 +14,15 @@ you read this (two already have corrections enacted, in force from 2027).
 
 Every item below was verified before it went in: Claude read the provision, its amendment history and the
 transitional provisions. None of it has been reviewed by a lawyer.
-Detailed write-ups are in Polish, in [`results/`](results/).
+Detailed write-ups are in Polish, in [`results/`](results/). The quotes of the headline findings are checked
+character by character against the current official texts by a script with no model in the loop
+([`tools/verify_quotes.py`](tools/verify_quotes.py), output in [`results/quote_check.md`](results/quote_check.md)).
 
 | class | what | confirmed |
 |---|---|---|
 | D3 | a statute refers to a provision that was repealed or never existed | 51 |
-| D6 | an internal defect visible only in the whole text: a reference to a unit with different content, two rules for one situation, a term defined one way and used another | 153 (104 minor) |
+| D6 | an internal defect visible only in the whole text: a reference to a unit with different content, two rules for one situation, a term defined one way and used another | 153 (105 minor) |
+| D9 | a court described the defect in a ruling, and the provision still reads the same today | 27 (15 minor) |
 | D8 | a statute relies on an EU act that is no longer in force | 30 |
 | D1 | a regulation lost its statutory basis, but the official database still lists it as in force | 22 |
 | D5 | the statute says a regulation "shall be issued"; none exists | 21 |
@@ -73,6 +76,26 @@ model the provision under review, without the definition section or the transiti
 Decision models gain from long context as well. Classifying whether a delegation is still live, Snap with the
 whole statute as state got 42/46 right, against 40/46 for Snap and 34/46 for Jev on the single provision.
 Small labelled set, details and raw outputs in [`docs/snap_vs_jev.md`](docs/snap_vs_jev.md).
+
+## Court rulings (D9)
+
+Courts sometimes say in their reasons that a statute is defective. The pipeline mined open collections of Polish
+rulings: administrative courts ([JuDDGES](https://huggingface.co/JuDDGES) `pl-nsa`, CC BY 4.0, data to early 2025),
+common courts from JuDDGES, the Supreme Court and common courts from [SAOS](https://www.saos.org.pl), and the public
+procurement appeals body (KIO). Snap triaged passages, Savant extracted the claimed defect, a second Savant pass
+compared it with the whole current statute, and Claude read every candidate.
+
+- **27 defects** described by a court whose provision reads the same today ([`results/d9_findings.md`](results/d9_findings.md)).
+  More than a third of the defects the administrative courts described had already been fixed by the legislator.
+- The headline: in II AKa 97/23 (24 July 2025) the Wrocław Court of Appeal would not apply a criminal provision of
+  the explosives precursors act because it refers to a repealed EU regulation, the same defect the EU-reference
+  detector had flagged on its own (D8 #5).
+- In about **1,030 rulings** the court, in its own voice, calls something a legislator's error, oversight or
+  inconsistency (Snap separated the court's voice from quoted parties and denials; samples read by hand): ~800
+  administrative, ~230 common courts and the Supreme Court, a handful in KIO ([`results/d9_phrase_stats.md`](results/d9_phrase_stats.md)).
+- SAOS access: its public, documented JSON API ([`tools/saos.py`](tools/saos.py)), at most 2 requests per second,
+  with responses cached. SAOS's robots.txt disallows `/api/` for crawlers; this was a rate-limited API client, not a
+  crawl, but if you reuse the code, consider asking SAOS first.
 
 ## Lean
 

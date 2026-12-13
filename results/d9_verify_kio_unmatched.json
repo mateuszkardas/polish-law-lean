@@ -1,0 +1,24 @@
+[
+ {
+  "id": "kio:10386",
+  "act": "ustawa Pzp / ustawa z dnia 22 czerwca 2016 r. o zmianie ustawy Pzp oraz niektórych innych ustaw",
+  "units": "art. 10a ust. 5 Pzp; art. 18 ust. 4 ustawy zmieniającej",
+  "type": "terminologia",
+  "defect": "Ta sama czynność jest określana raz jako „sporządza się”, a raz jako „składa się”.",
+  "quote": "Należy również podkreślić pewną niekonsekwencję ustawodawcy, bowiem w art. 10a ust. 5 ustawy Pzp posługuje się sformułowaniem „sporządza się”, natomiast już w art. 18 ust. 4 ustawy z dnia 22 czerwca 2016 r. o zmianie ustawy Pzp oraz niektórych innych ustaw posługuje się sformułowaniem „składa się”.",
+  "resolution": "Izba uznała wąską interpretację „sporządza się” za zbyt daleko idącą i zastosowała wykładnię funkcjonalną.",
+  "stance": "sad",
+  "confidence": 0.75
+ },
+ {
+  "id": "kio:15039",
+  "act": "ustawa Pzp 2019",
+  "units": "art. 386",
+  "type": "luka",
+  "defect": "Przepisy przejściowe nie przewidują możliwości zastosowania negocjacji bez ogłoszenia po nieudanym dialogu konkurencyjnym prowadzonym pod rządami starej ustawy.",
+  "quote": "co potwierdza przypuszczenie o niedopatrzeniu legislacyjnym, do którego doszło na etapie nowelizowania art. 386 ustawy Pzp 2019.",
+  "resolution": "Izba dopuściła wykładnię prounijną i systemową oraz analogię iuris, aby umożliwić zastosowanie trybu.",
+  "stance": "sad",
+  "confidence": 0.8
+ }
+]

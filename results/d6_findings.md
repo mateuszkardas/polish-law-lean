@@ -1071,11 +1071,12 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
   nie. Czy dysponent może zaciągać zobowiązania wieloletnie także dla subfunduszu obronnego, wynika z tekstu
   niejednoznacznie.
 
-### D6 #92. Prawo pocztowe art. 126 ust. 1 pkt 8: kara pieniężna za stosowanie opłat za usługi powszechne „przekraczających maksymalne roczne poziomy tych opłat” oraz wyższych niż w cenniku objętym „zgodą” Prezesa UKE; mechanizm (decyzja z art. 55 i zgoda z art. 58) uchylono w 2022 r.
+### D6 #92. Prawo pocztowe art. 126 ust. 1 pkt 8: kara pieniężna dla podmiotu, który „stosuje opłaty za usługi powszechne przekraczające maksymalne roczne poziomy tych opłat” oraz wyższych niż w cenniku objętym „zgodą” Prezesa UKE; mechanizm (decyzja z art. 55 i zgoda z art. 58) uchylono w 2022 r.
 
 - Nowelizacja DU/2022/2042 uchyliła art. 55, 56 i 58 i zastąpiła je sprzeciwem Prezesa UKE (art. 57). W tej samej
   nowelizacji (pkt 24) zmieniono art. 126 ust. 1 pkt 2 i 14, a pkt 8 pozostawiono. Sankcja wisi na mechanizmie,
   którego od 4.11.2022 nie ma. Ta sama nowelizacja co w #81. Wskazanie Savanta; w rankingu Snap 1.3 miejsce 15.
+- Dopisek 13.12 (kontrola cytatów, `results/quote_check.md`): bezpośredniej kary za stosowanie cennika mimo sprzeciwu nie ma, ale jest droga okrężna: cennik w zakresie sprzeciwu „nie wchodzi w życie” (art. 57 ust. 3), a Prezes UKE może decyzją z art. 125 ust. 1 nakazać usunięcie nieprawidłowości i ukarać za niewykonanie (art. 126 ust. 1 pkt 15). Martwa jest kara z pkt 8, nie cała kontrola cen.
 
 ### D6 #93. (drobne) Ustawa o udziale RP w SIS i VIS art. 16 ust. 2 pkt 1: minister ma dostęp „do wykazu zarejestrowanych przypadków, o których mowa w art. 27 ust. 1 pkt 10”, a rejestrowanie przypadków dostępu do danych to art. 27 ust. 1 pkt 9 (pkt 10 to współdziałanie z organami)
 
@@ -1182,7 +1183,7 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
 
 ### D6 #121. (drobne) Ustawa o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej art. 2 pkt 9: „opłata produktowa” to opłata wnoszona „w przypadku nieosiągnięcia wymaganego poziomu odzysku i recyklingu”, a art. 12 ust. 2 pkt 3 nalicza ją także za nieosiągnięcie poziomu zbierania (narzędzia połowowe zawierające tworzywa sztuczne, art. 8d ust. 3); definicji nie rozszerzono
 
-### D6 #122. Ustawa o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę (DU/2022/835) art. 1 pkt 2 i art. 6 ust. 1 pkt 2: wobec osób z listy krajowej stosuje się środki z art. 2 i 9 rozporządzenia 269/2014 „z wyłączeniem art. 8, art. 12 i art. 16”, a kara pieniężna grozi temu, kto wobec osoby z tej listy „nie dopełnia obowiązku niezwłocznego przekazywania informacji, wymaganych na podstawie art. 7 ust. 1 lub art. 8 rozporządzenia 269/2014”
+### D6 #122. Ustawa o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę (DU/2022/835) art. 1 pkt 2 i art. 6 ust. 1 pkt 2: wobec osób z listy krajowej stosuje się środki z art. 2 i 9 rozporządzenia 269/2014 „z wyłączeniem art. 8, art. 12 i art. 16”, a kara pieniężna grozi temu, kto wobec osoby z tej listy „nie dopełniają obowiązku niezwłocznego przekazywania informacji, wymaganych na podstawie […] art. 7 ust. 1 lub art. 8 rozporządzenia 269/2014”
 
 - Art. 8 rozporządzenia 269/2014 to właśnie obowiązek dostarczania informacji (o rachunkach i kwotach zamrożonych) właściwym organom (tekst PL z CELLAR, 32014R0269). Art. 7 ust. 1 (powiadomienie o zasileniu zamrożonego rachunku) też nie należy do środków wymienionych w art. 1 pkt 2.
 - Kara odsyła więc do obowiązku, którego ustawa wobec listy krajowej wprost nie stosuje. Brzmienie jest takie od tekstu ogłoszonego (Dz. U. 2022 poz. 835). Dla rozporządzenia 765/2006 wyłączenia (art. 1fb, 1fc, 7) nie kolidują z obowiązkami z art. 4 ust. 2 i art. 5 objętymi karą.
@@ -1216,9 +1217,10 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
 
 ### D6 #131. (drobne) Ustawa o grach hazardowych art. 36 pkt 4: wniosek o zezwolenie na salon gry bingo pieniężne lub zakłady wzajemne zawiera dane m.in. „osób mających sprawować zarząd nad kasynem gry”; brzmienie skopiowano z art. 35 pkt 4 (wniosek o koncesję na kasyno), w salonie bingo ani przy zakładach wzajemnych kasyna nie ma
 
-### D6 #132. Ustawa o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych (DU/2022/202) art. 20 ust. 1–2: „maksymalny łączny limit wydatków Funduszu Wypłaty Różnicy Ceny” wynosi 10 000 000 000 zł, a limity roczne z ust. 2 to 10 mld zł (2022) + 2 mld zł (2023) + 1 mld zł (2024) = 13 mld zł; od tekstu ogłoszonego (Dz. U. 2022 poz. 202) bez zmian
+### D6 #132. (drobne; osłabione po audycie 13.12) Ustawa o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych (DU/2022/202) art. 20 ust. 1–2: „maksymalny łączny limit wydatków Funduszu Wypłaty Różnicy Ceny” wynosi 10 000 000 000 zł, a limity roczne z ust. 2 to 10 mld zł (2022) + 2 mld zł (2023) + 1 mld zł (2024) = 13 mld zł; od tekstu ogłoszonego (Dz. U. 2022 poz. 202) bez zmian
 
-- Ust. 3 wiąże mechanizm korygujący z limitami rocznymi; łączny limit z ust. 1 jest niższy od sumy rocznych, więc jedna z kwot jest błędna albo limity roczne nie mogą być wykorzystane w pełni. Limity dotyczyły lat 2022–2024.
+- Pierwotnie: „jedna z kwot jest błędna”. Po audycie (Fable, Gemini, GPT, 13.12.2026) wycofane: limity są pułapami, nie przydziałami, i mogą obowiązywać łącznie (np. 7 + 2 + 1 mld zł mieści się we wszystkich). Sprzeczności nie ma.
+- Zostaje drobna uwaga: mechanizm korygujący (ust. 3) i monitorowanie przez Zarządcę Rozliczeń (ust. 4–5) dotyczą tylko limitów rocznych z ust. 2; nikt nie ma narzędzia do pilnowania łącznego limitu z ust. 1. Limity dotyczyły lat 2022–2024.
 
 ### D6 #133. (drobne) Ustawa o zawodach lekarza i lekarza dentysty art. 19ia: dwie kolejne jednostki oznaczono jako „2.” (uprawnienia zespołu kontrolnego oraz „Do kontroli, o której mowa w ust. 1, stosuje się art. 19i ust. 3–9”), po nich są ust. 3 i 4; tak w tekście ogłoszonym nowelizacji DU/2020/2345 (od 1.01.2021)
 
@@ -1270,7 +1272,8 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
 
 ### D6 #146. Ustawa o ochronie zabytków i opiece nad zabytkami art. 118 ust. 1: wykroczenie popełnia, „kto bez pozwolenia umieszcza na zabytku wpisanym do rejestru: urządzenie techniczne, tablicę reklamową lub urządzenie reklamowe […] lub napis”, a od 3.06.2026 takie umieszczenie wymaga tylko zgłoszenia wojewódzkiemu konserwatorowi (art. 36aa ust. 1 pkt 4); pozwolenie jest potrzebne jedynie wtedy, gdy konserwator nałoży ten obowiązek w sprzeciwie (art. 36aa ust. 10)
 
-- Ustawa DU/2025/1673 (od 3.06.2026) uchyliła art. 36 ust. 1 pkt 9–11 i dodała art. 36aa, który objął te działania zgłoszeniem, a art. 118 nie zmieniła (wcześniejszego brzmienia pkt 9–11 nie czytaliśmy). Wykroczenie dotyczy więc wymogu, który w zasadzie nie istnieje; umieszczenie bez zgłoszenia albo mimo sprzeciwu dosłownie pod art. 118 nie podpada.
+- Ustawa DU/2025/1673 (od 3.06.2026) uchyliła art. 36 ust. 1 pkt 9–11 i dodała art. 36aa, który objął te działania zgłoszeniem, a art. 118 nie zmieniła (wcześniejszego brzmienia pkt 9–11 nie czytaliśmy). Wykroczenie dotyczy więc wymogu, który w zasadzie nie istnieje; umieszczenie bez zgłoszenia dosłownie pod art. 118 nie podpada.
+- Dopisek 13.12 (kontrola cytatów, `results/quote_check.md`): (1) gdy konserwator w sprzeciwie nałoży obowiązek pozwolenia (art. 36aa ust. 10), pozwolenie staje się wymagane i art. 118 znów działa; „mimo sprzeciwu” trzeba więc rozdzielić. (2) Nowa kara pieniężna z art. 107da (500–50 000 zł) obejmuje tylko roboty budowlane w otoczeniu zabytku (art. 36aa ust. 1 pkt 1), nie reklamy z pkt 4. (3) „Bezkarne” to za dużo: konserwator może wstrzymać działania prowadzone bez zgłoszenia i nakazać przywrócenie stanu (art. 43 ust. 1a, art. 45 ust. 4). Brakuje wykroczenia, nie reakcji państwa.
 
 ### D6 #147. (drobne) Ustawa o Służbie Więziennej art. 208f ust. 1: świadczenie motywacyjne przysługuje po osiągnięciu „1) 25 lat służby, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie, albo 2) 28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie”; przy dokładnie 28 latach i 6 miesiącach spełnione są oba punkty (ten sam typ co luka przy 50 V w #126)
 

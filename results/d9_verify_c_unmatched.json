@@ -1,0 +1,112 @@
+[
+ {
+  "id": "106744",
+  "act": "ustawa z 16 lipca 1998 r. – Ordynacja wyborcza do rad gmin, rad powiatów i sejmików wojewódzkich",
+  "units": "art. 84d",
+  "type": "luka",
+  "defect": "Brak jednoznacznego wskazania osób odpowiedzialnych majątkowo za zwrot równowartości korzyści uzyskanej z naruszeniem prawa; ustawodawca pominął tryb dochodzenia roszczeń Skarbu Państwa.",
+  "quote": "Konsekwencją tego jest bodaj najpoważniejsze uchybienie, a mianowicie – brak jednoznacznego wskazania osób odpowiedzialnych majątkowo.",
+  "resolution": "Trybunał stwierdził naruszenie zasad prawidłowej legislacji; odnotował też późniejszą nowelizację art. 84d, która dodała ust. 1a i 1b oraz rozszerzyła ust. 3.",
+  "stance": "sad",
+  "confidence": 0.85
+ },
+ {
+  "id": "205478",
+  "act": "ustawa z dnia 30 grudnia 1950 r. o wydawaniu Dziennika Ustaw Rzeczypospolitej Polskiej i Dziennika Urzędowego Rzeczypospolitej Polskiej „Monitor Polski”",
+  "units": "art. 3 ust. 2; art. 4",
+  "type": "luka",
+  "defect": "Ustawa jest przestarzała i niespójna; nie zabezpiecza adresatom dostępu do aktów normatywnych przed dniem ich wejścia w życie.",
+  "quote": "Ustawa z 1950 r., a zwłaszcza jej art. 3 ust. 2 i art. 4 nie zabezpieczają adresatom prawa dostępu do aktów normatywnych w nich ogłoszonych.",
+  "resolution": "Trybunał zasygnalizował Sejmowi potrzebę pilnego zastąpienia ustawy nową ustawą.",
+  "stance": "sad",
+  "confidence": 0.9
+ },
+ {
+  "id": "205390",
+  "act": "ustawa z dnia 26 lutego 1982 r. o planowaniu społeczno - gospodarczym",
+  "units": "art. 36 ust. 1",
+  "type": "inne",
+  "defect": "Upoważnienie ustawowe do reglamentacji jest zbyt ogólne – nie określa kryteriów wprowadzania zasad reglamentacji paliw.",
+  "quote": "upoważnienie zawarte w art. 36 ust. 1 ustawy o planowaniu społeczno - gospodarczym nie spełnia wymogu upoważnienia szczegółowego, tzn. nie określa kryteriów, według których powinny być wprowadzane i określane zasady reglamentacji paliw.",
+  "resolution": "Trybunał uznał, że uchwałę można było oprzeć na tej podstawie, ale zasygnalizował Sejmowi i Radzie Ministrów uchybienia i luki.",
+  "stance": "sad",
+  "confidence": 0.65
+ },
+ {
+  "id": "206038",
+  "act": "ustawa z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojskowych i wojennych oraz ich rodzin",
+  "units": "art. 11 ust. 1",
+  "type": "sprzecznosc",
+  "defect": "Niespójność podstaw wymiaru rent przyznanych przed 1 stycznia 1999 r. i po tej dacie wskutek zastąpienia waloryzacji wynagrodzeniowej waloryzacją cenową.",
+  "quote": "doprowadziło do niespójności regulacji prawnych podstaw wymiaru rent inwalidów wojennych i wojskowych, przyznanych przed i po 1 stycznia 1999 r.",
+  "resolution": "Trybunał zasygnalizował Radzie Ministrów potrzebę podjęcia inicjatywy ustawodawczej.",
+  "stance": "sad",
+  "confidence": 0.6
+ },
+ {
+  "id": "205680",
+  "act": "pragmatyki służbowe służb mundurowych (m.in. ustawa o Urzędzie Ochrony Państwa)",
+  "units": "przepisy o drodze sądowej dla roszczeń ze stosunku służbowego",
+  "type": "luka",
+  "defect": "W pragmatykach służb mundurowych brak wyraźnego przepisu o drodze sądowej dla dochodzenia roszczeń majątkowych funkcjonariuszy, inaczej niż w pragmatykach sędziów i prokuratorów.",
+  "quote": "Ustawodawca nie określił tej drogi w pragmatykach dotyczących służb tzw. mundurowych",
+  "resolution": "Trybunał przyjął wykładnię, że brak pozytywnego przepisu nie może być rozumiany jako wyłączenie powszechnie obowiązujących zasad, w tym konstytucyjnego prawa do wynagrodzenia.",
+  "stance": "sad",
+  "confidence": 0.55
+ },
+ {
+  "id": "30550",
+  "act": "ustawa z dnia 27.10.1977r. o zaopatrzeniu emerytalnym oraz innych świadczeniach dla rolników i ich rodzin (Dz.U.1977, nr 32, poz.140)",
+  "units": "przepisy o domowniku rolnika i składkach",
+  "type": "luka",
+  "defect": "Ustawa nie zawierała definicji „domownika rolnika” ani podstawy prawnej do opłacania za niego składki, a tym samym nie przewidywała zwolnienia z tego obowiązku.",
+  "quote": "Ustawa ta nie zawierała definicji „domownika rolnika”, nie zawierała podstawy prawnej, aby za domownika rolnika opłacać składkę",
+  "resolution": "Sąd uznał zapis karty ewidencyjnej o zwolnieniu z opłacania składki za wątpliwy i wskazał, że obowiązek składki za domownika wprowadziła dopiero ustawa z 1982 r.",
+  "stance": "sad",
+  "confidence": 0.5
+ },
+ {
+  "id": "206818",
+  "act": "ustawa o gminach wyznaniowych żydowskich (u.g.w.ż.)",
+  "units": "art. 2 ust. 1",
+  "type": "sprzecznosc",
+  "defect": "Wymóg polskiego obywatelstwa dla członkostwa w gminie wyznaniowej żydowskiej jest niespójny z ustawami o innych związkach wyznaniowych, które wymagają obywatelstwa najwyżej do piastowania godności i urzędów.",
+  "quote": "wymóg posiadania polskiego obywatelstwa przyjęty w art. 2 ust. 1 u.g.w.ż. powoduje istotną niespójność systemową na tle ustawowego kryterium członkostwa w innych związkach wyznaniowych istniejących na terytorium RP.",
+  "resolution": "Trybunał sygnalizuje Sejmowi konieczność podjęcia inicjatywy ustawodawczej w celu usunięcia przesłanki obywatelstwa z art. 2 u.g.w.ż.",
+  "stance": "sad",
+  "confidence": 0.75
+ },
+ {
+  "id": "107157",
+  "act": "ustawa o ochronie lokatorów",
+  "units": "art. 8a (ostatni ustęp) i art. 9 ust. 1",
+  "type": "luka",
+  "defect": "Sądowa kontrola podwyżek czynszu została wyłączona m.in. dla opłat pobieranych przez spółdzielnie mieszkaniowe, a ustawa o spółdzielniach mieszkaniowych nie przewiduje analogicznej ochrony.",
+  "quote": "Procedury te zostały jednak wyłączone w sprawach określonych w ostatnim ustępie art. 8a, a więc w szczególności w odniesieniu do opłat pobieranych przez spółdzielnie mieszkaniowe. Środki przewidziane w przepisach ustawy o spółdzielniach mieszkaniowych nie przewidują analogicznej ochrony praw lokatorów.",
+  "resolution": "Trybunał zapowiada sygnalizację do Sejmu w sprawie potrzeby ukształtowania mechanizmów równoważenia interesów lokatorów i właścicieli.",
+  "stance": "sad",
+  "confidence": 0.75
+ },
+ {
+  "id": "205482",
+  "act": "ustawa z dnia 4 kwietnia 1991 r. o zmianie ustawy o Głównej Komisji Badania Zbrodni Hitlerowskich w Polsce - Instytucie Pamięci Narodowej (Dz.U. Nr 45, poz. 195)",
+  "units": "art. 1 pkt 5",
+  "type": "inne",
+  "defect": "Przepisy karne wprowadzono w ustawie, której tytuł zapowiada jedynie zmianę nazwy innej ustawy; regulacja jest nieokreślona i działa wstecz, przez co nie przystaje do systemu prawa karnego (art. 1, 2, 5, 6, 109 k.k.).",
+  "quote": "nie jest spójna z systemem prawnym obowiązującym w Rzeczypospolitej Polskiej - w szczególności z artykułami 1, 2, 5, 6, 109 kodeksu karnego.",
+  "resolution": "TK zasygnalizował Sejmowi na podstawie art. 5 ustawy o Trybunale Konstytucyjnym „zachodzące uchybienia legislacyjne”.",
+  "stance": "sad",
+  "confidence": 0.7
+ },
+ {
+  "id": "205477",
+  "act": "ustawa z dnia 15 lipca 1961 r. o rozwoju systemu oświaty i wychowania (Dz.U. Nr 32, poz. 160 ze zm.)",
+  "units": "art. 2",
+  "type": "sprzecznosc",
+  "defect": "Nieaktualny przepis sprzed transformacji nie został dostosowany do nowszych ustaw wyznaniowych i oświatowych, co TK określa jako niespójność z systemem prawnym.",
+  "quote": "postanawia zasygnalizować Sejmowi Rzeczypospolitej Polskiej, iż ustawa z dnia 15 lipca 1961 r. o rozwoju systemu oświaty i wychowania (Dz.U. Nr 32, poz. 160 ze zm.), a zwłaszcza jej art. 2, nie jest spójna z systemem prawnym Rzeczypospolitej Polskiej",
+  "resolution": "TK zasygnalizował Sejmowi potrzebę pilnego uchwalenia nowej ustawy o systemie oświaty.",
+  "stance": "sad",
+  "confidence": 0.6
+ }
+]
