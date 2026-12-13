@@ -15,7 +15,7 @@
    "citing": "DU/1997/602 art:131/ust:2/pkt:2",
    "target": "DU/1997/602 art:130/ust:1",
    "citing_since": 20020101,
-   "target_gone": 20130119,
+   "target_gone": 20180604,
    "gone_by": "DU/2011/151"
   },
   {
@@ -23,7 +23,7 @@
    "citing": "DU/1997/602 art:100aa/ust:1/pkt:2",
    "target": "DU/2011/151 art:105/ust:1/pkt:1",
    "citing_since": 20180604,
-   "target_gone": 20160101,
+   "target_gone": 20180604,
    "gone_by": "DU/2015/2281"
   },
   {
@@ -664,7 +664,7 @@
    "citing": "DU/1997/602 art:131/ust:2/pkt:2",
    "target": "DU/1997/602 art:130/ust:1",
    "citing_since": null,
-   "target_gone": 20130119,
+   "target_gone": 20180604,
    "gone_by": "DU/2011/151"
   },
   {

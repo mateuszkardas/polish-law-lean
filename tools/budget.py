@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "data" / "spend.jsonl"
-CAPS = {"openrouter": 10.0, "typesafe": 15.0, "subq": 15.0}
+CAPS = {"openrouter": 10.0, "typesafe": 15.0, "subq": 60.0}  # subq: owner 13.12.2026: panel still shows 15 $ after ~13.7 $ of estimates (promo); the API itself refuses when the real balance ends
 
 
 class BudgetExceeded(RuntimeError):

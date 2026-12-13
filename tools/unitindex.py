@@ -6,6 +6,9 @@
 lookup(eli, addr) -> state:
   "live"          present and not repealed in the freshest source that has the act
   "repealed"      present and reads "(uchylony)" etc. (or in a Lexifina repealed range missing from the PDF)
+  "repealed_gap"  absent from the text, but sits where a repealed chapter was printed ('Rozdział N (uchylony)');
+                  the unit may never have existed, so this is "repealed or never existed" (fix 12.12.2026 after a
+                  public bug report: a query for a made-up unit was classified as repealed)
   "missing"       act text known, unit absent from every source
   "absent_newer"  present in Lexifina only, absent from the newer PDF (dropped / renumbered / parser miss)
   "no_text"       we have no text for the act
@@ -70,7 +73,7 @@ class UnitIndex:
             if x is not None and addr in x:
                 return "repealed" if x[addr] else "absent_newer"
             if self._in_repealed_gap(eli, addr):
-                return "repealed"
+                return "repealed_gap"
             return "missing"
         if x is not None:
             if addr in x:

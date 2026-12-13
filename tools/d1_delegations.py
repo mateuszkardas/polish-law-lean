@@ -109,7 +109,7 @@ def main():
                         else:
                             st, at = bad[0]
                             row["verdict"] = {"repealed": "basis_unit_repealed", "missing": "basis_unit_missing",
-                                              "absent_newer": "basis_unit_dropped"}.get(st, st)
+                                              "absent_newer": "basis_unit_dropped", "repealed_gap": "basis_unit_gap"}.get(st, st)
                             row["detail"] = at
                 cnt[row["verdict"]] += 1
                 fo.write(json.dumps(row, ensure_ascii=False) + "\n")

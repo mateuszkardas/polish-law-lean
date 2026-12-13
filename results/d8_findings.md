@@ -117,6 +117,13 @@ transakcji), w 2019/1148 jest w załączniku I (substancje niedostępne dla prze
 a próg dla nitrometanu spadł z 30 % do 16 %. Zakres przepisu karnego art. 12 zmienił się więc wyłącznie przez
 klauzulę unijną, bez zmiany ustawy. Nie oceniamy, czy taka konstrukcja spełnia wymogi określoności przepisu
 karnego; opisujemy stan tekstu. (Źródło: teksty PL obu rozporządzeń z CELLAR, art. 22 i załączniki.)
+- Orzecznictwo (sprawdzone 12.12.2026): Sąd Apelacyjny we Wrocławiu, 24.07.2025, II AKa 97/23 (SAOS 533127). Sąd okręgowy
+  wyeliminował art. 12 z kwalifikacji prawnej jednego z czynów, bo przepis odsyła do uchylonego rozporządzenia 98/2013.
+  Apelacja prokuratora (art. 22 ust. 2 rozporządzenia 2019/1148: odesłania do starego traktuje się jak do nowego) nie
+  została w tej części uwzględniona: „Częścią dyspozycji jest tutaj konkretne rozporządzenia UE nr 98/2013, a nie norma
+  blankietowa”, a art. 1 § 1 k.k. „nie może być interpretowany rozszerzająco”; „doszło do niedopatrzenia ustawodawcy,
+  który nie dokonał stosownej zmiany ustawy, w reakcji na zmianę prawa unijnego. Nie można jednak koniecznej zmiany
+  zastępować wykładnią”. Wada miała więc skutek w wyroku: brak przypisania przestępstwa z art. 12.
 
 ### D8 #6. Ustawa o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy art. 2 ust. 1, art. 6 ust. 1 pkt 1 i 3, art. 7, art. 17 ust. 1 pkt 2: niewypłacalność „w rozumieniu art. 2 lit. a lub lit. c rozporządzenia Rady (WE) nr 1346/2000”
 

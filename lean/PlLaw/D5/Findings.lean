@@ -55,7 +55,7 @@ def delegs : List Deleg := [
     since := some 20170901,
     seen := 20261210,
     weak := false,
-    impls := [{ id := "DU/2012/682", «from» := 20120704, lostOn := some 20190902, keptFrom := some 20170901, keptBy := some "DU/2017/624 art:34/ust:1/pkt:4", isapLive := false }],
+    impls := [{ id := "DU/2012/682", «from» := 20120704, lostOn := some 20190902, keptFrom := some 20170901, keptBy := some "DU/2017/624 art:60/ust:1/pkt:4", isapLive := false }],
     fallback := none },
   { id := "D08",
     unit := "DU/1974/117 art:23b/ust:6",
@@ -111,7 +111,7 @@ def delegs : List Deleg := [
     since := none,
     seen := 20261210,
     weak := false,
-    impls := [{ id := "DU/2014/1849", «from» := 20150101, lostOn := some 20190123, keptFrom := some 20170723, keptBy := some "DU/2017/1200 art:18", isapLive := true }],
+    impls := [{ id := "DU/2014/1849", «from» := 20150101, lostOn := some 20190124, keptFrom := some 20170723, keptBy := some "DU/2017/1200 art:18", isapLive := true }],
     fallback := none },
   { id := "D14a",
     unit := "DU/2018/723 art:79/ust:3",
@@ -182,11 +182,18 @@ def delegs : List Deleg := [
     seen := 20261210,
     weak := true,
     impls := [],
+    fallback := none },
+  { id := "D21",
+    unit := "DU/2014/1533 art:3a/ust:6",
+    since := some 20190720,
+    seen := 20261210,
+    weak := false,
+    impls := [],
     fallback := none }
 ]
 
 /-- Obligatory delegations with nothing in force on the snapshot day. -/
-theorem gap_now : gapAt snapshot delegs = ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D17", "D18", "D20a", "D20b"] := by decide +kernel
+theorem gap_now : gapAt snapshot delegs = ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D17", "D18", "D20a", "D20b", "D21"] := by decide +kernel
 
 /-- Not implemented; an old regulation kept by a transitional rule or a statutory fallback holds the place. -/
 theorem stopgap_now : stopgapAt snapshot delegs = ["D12a", "D12b", "D14a", "D14b", "D14c", "D19"] := by decide +kernel
@@ -207,21 +214,21 @@ theorem gap_20160101 : gapAt 20160101 delegs = ["D03", "D08", "D09", "D15", "D16
 theorem gap_20180101 : gapAt 20180101 delegs = ["D03", "D06", "D08", "D09", "D11a", "D11b", "D15", "D16", "D18", "D20a", "D20b"] := by decide +kernel
 
 /-- History: in a gap on 20200101 (only verified dates count). -/
-theorem gap_20200101 : gapAt 20200101 delegs = ["D03", "D06", "D07", "D08", "D09", "D11a", "D11b", "D13", "D15", "D16", "D18", "D20a", "D20b"] := by decide +kernel
+theorem gap_20200101 : gapAt 20200101 delegs = ["D03", "D06", "D07", "D08", "D09", "D11a", "D11b", "D13", "D15", "D16", "D18", "D20a", "D20b", "D21"] := by decide +kernel
 
 /-- History: in a gap on 20220101 (only verified dates count). -/
-theorem gap_20220101 : gapAt 20220101 delegs = ["D03", "D04", "D06", "D07", "D08", "D09", "D11a", "D11b", "D13", "D15", "D16", "D18", "D20a", "D20b"] := by decide +kernel
+theorem gap_20220101 : gapAt 20220101 delegs = ["D03", "D04", "D06", "D07", "D08", "D09", "D11a", "D11b", "D13", "D15", "D16", "D18", "D20a", "D20b", "D21"] := by decide +kernel
 
 /-- History: in a gap on 20240101 (only verified dates count). -/
-theorem gap_20240101 : gapAt 20240101 delegs = ["D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D18", "D20a", "D20b"] := by decide +kernel
+theorem gap_20240101 : gapAt 20240101 delegs = ["D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D18", "D20a", "D20b", "D21"] := by decide +kernel
 
 /-- History: in a gap on 20250101 (only verified dates count). -/
-theorem gap_20250101 : gapAt 20250101 delegs = ["D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D17", "D18", "D20a", "D20b"] := by decide +kernel
+theorem gap_20250101 : gapAt 20250101 delegs = ["D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D17", "D18", "D20a", "D20b", "D21"] := by decide +kernel
 
 /-- History: in a gap on 20260101 (only verified dates count). -/
-theorem gap_20260101 : gapAt 20260101 delegs = ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D17", "D18", "D20a", "D20b"] := by decide +kernel
+theorem gap_20260101 : gapAt 20260101 delegs = ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11a", "D11b", "D13", "D15", "D16", "D17", "D18", "D20a", "D20b", "D21"] := by decide +kernel
 
 /-- First day without a regulation issued for the current wording. -/
-theorem unimplemented_from : delegs.map (fun x => (x.id, x.unimplementedFrom)) = [("D01", 20250530), ("D02", 20211224), ("D03", 20151101), ("D04", 20190401), ("D05", 20221022), ("D06", 20170301), ("D07", 20170901), ("D08", 20160101), ("D09", 20160101), ("D10", 20240101), ("D11a", 20160911), ("D11b", 20160911), ("D12a", 20050924), ("D12b", 20050924), ("D13", 20170723), ("D14a", 20180713), ("D14b", 20180713), ("D14c", 20180713), ("D15", 20010330), ("D16", 20110918), ("D17", 20240701), ("D18", 20101231), ("D19", 20051004), ("D20a", 20161217), ("D20b", 20161217)] := by decide +kernel
+theorem unimplemented_from : delegs.map (fun x => (x.id, x.unimplementedFrom)) = [("D01", 20250530), ("D02", 20211224), ("D03", 20151101), ("D04", 20190401), ("D05", 20221022), ("D06", 20170301), ("D07", 20170901), ("D08", 20160101), ("D09", 20160101), ("D10", 20240101), ("D11a", 20160911), ("D11b", 20160911), ("D12a", 20050924), ("D12b", 20050924), ("D13", 20170723), ("D14a", 20180713), ("D14b", 20180713), ("D14c", 20180713), ("D15", 20010330), ("D16", 20110918), ("D17", 20240701), ("D18", 20101231), ("D19", 20051004), ("D20a", 20161217), ("D20b", 20161217), ("D21", 20190720)] := by decide +kernel
 
 end PlLaw.D5.Findings

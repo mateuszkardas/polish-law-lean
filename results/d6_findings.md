@@ -1027,6 +1027,8 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
 
 ### D6 #81. Prawo pocztowe art. 37 ust. 4b: w stanach nadzwyczajnych i epidemii zawiesza się obowiązek pokwitowania odbioru przesyłki kurierskiej „wynikający z art. 3 pkt 19 lit. e”, a definicja przesyłki kurierskiej ma od 4.11.2022 tylko lit. a–d
 
+- To samo odesłanie jest w zbiorczej pozycji D3 #36 (wykryte niezależnie przez D3).
+
 - Ust. 4b dodała ustawa covidowa (DU/2020/695). Lit. e („uzyskanie pokwitowania odbioru”) usunęła DU/2022/2042,
   która nadała pkt 19 nowe brzmienie. Przepis o zawieszeniu odsyła od tej pory do nieistniejącej litery; obowiązku,
   który zawiesza, w definicji już nie ma.
@@ -1105,6 +1107,189 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
 - Ustawowo wymagane pouczenie łączy dwa obowiązki i podaje przedsiębiorcy zły termin zawiadomienia. Ta sama
   ustawa co w D8 #28.
 
+### D6 #102. Ustawa o zawodzie tłumacza przysięgłego art. 27: sąd przesyła Ministrowi Sprawiedliwości odpis orzeczenia „o karze określonej w art. 21 ust. 2 pkt 4” „w celu skreślenia tłumacza przysięgłego z listy”; od 30.11.2015 pkt 4 to zawieszenie prawa wykonywania zawodu, a pozbawienie (podstawa skreślenia z art. 12 pkt 4) to pkt 5
+
+- W tekście pierwotnym (DU/2004/2702) pkt 4 był pozbawieniem prawa wykonywania zawodu. Ustawa deregulacyjna
+  DU/2015/1505 (art. 14, w życiu od 30.11.2015) wstawiła karę pieniężną jako pkt 3 i przesunęła numerację; poprawiła
+  przy tym art. 23 ust. 1 pkt 2 („pkt 3–5”), a art. 27 zostawiła. Skutek dosłowny: obowiązek przesyłania dotyczy
+  orzeczeń o zawieszeniu (które nie prowadzą do skreślenia), a nie orzeczeń o pozbawieniu prawa (które prowadzą).
+  Wskazanie Savanta; w rankingu Snap 1.3 nisko (0,38).
+
+### D6 #103. (drobne) Ustawa o nasiennictwie art. 44 ust. 4: akredytowane laboratoria oceniają materiał innego prowadzącego obrót „wskazanego w decyzji o udzieleniu akredytacji, o której mowa w art. 78 ust. 1”, a art. 78 ust. 1 dotyczy akredytacji kwalifikatorów i próbobiorców (wojewódzki inspektor); akredytacji laboratorium udziela Główny Inspektor według art. 78 ust. 2
+
+### D6 #104. (drobne) Ustawa o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości art. 46 ust. 6: o wyznaczeniu osoby zastępującej inspektora zawiadamia się Prezesa UODO „w trybie określonym w ust. 10”, a ust. 10 dotyczy zmian danych i odwołania inspektora; tryb zawiadomienia o wyznaczeniu (14 dni, postać elektroniczna, podpis) to ust. 9
+
+### D6 #105. (drobne) Ustawa o bezpieczeństwie osób przebywających na obszarach wodnych art. 27 ust. 4: przy ponownym przekazaniu protokołu kontroli do podpisania „Przepis art. 23 stosuje się odpowiednio”, a art. 23 ustanawia nadzór ministra nad ratownictwem wodnym; o podpisaniu protokołu i zastrzeżeniach mówi art. 27 ust. 2
+
+### D6 #106. (drobne) Ustawa o mikroorganizmach i organizmach genetycznie zmodyfikowanych art. 14a ust. 5: „W przypadku niewyrażenia opinii, o której mowa w ust. 4, w terminie tam wskazanym”; opinię zgłaszającego i 7-dniowy termin reguluje ust. 3, ust. 4 terminu nie zawiera
+
+### D6 #107. (drobne) Ustawa o Radzie Fiskalnej (DU/2025/39) art. 5 ust. 1 pkt 1 lit. b: Minister Finansów stosuje się do ocen „zawartych w dokumentach, o których mowa w art. 4 pkt 5 lit. a oraz c”; art. 4 dzieli się na ustępy, chodzi o art. 4 ust. 1 pkt 5 (lit. a tego samego przepisu podaje to poprawnie)
+
+### D6 #108. (drobne) Ustawa o transporcie kolejowym art. 22 ust. 6a: Prezes UTK przywraca zawieszoną licencję maszynisty, „jeżeli jej posiadacz uzyskał orzeczenie lekarskie, o którym mowa w ust. 5”; ust. 5 dotyczy wydania licencji na 10 lat według wzoru UE, a orzeczenie lekarskie (badania lekarskie i psychologiczne) reguluje ust. 2c
+
+- Ust. 3 i 4 są uchylone, a ust. 5 ma dziś inną treść; historii zmian nie ustalaliśmy.
+
+### D6 #109. (drobne) Ustawa o udziale RP w SIS i VIS art. 44: osoby z dostępem do KSI muszą być przeszkolone „w sposób określony w przepisach wydanych na podstawie art. 25 ust. 3”; art. 25 ust. 3 dotyczy nadawania uprawnień użytkownikom, a rozporządzenie o sposobie szkoleń wydaje się na podstawie art. 25 ust. 11
+
+- Ta sama ustawa co #93.
+
+### D6 #110. (drobne) Ustawa o realizowaniu usług społecznych przez centrum usług społecznych art. 15: centrum międzygminne lub metropolitalne może świadczyć usługi gminie „innej niż będąca stroną porozumienia, o którym mowa w art. 10 pkt 2 i 3”; art. 10 pkt 3 nie przewiduje żadnego porozumienia (to przekazanie usług przez miasto powyżej 100 tys. mieszkańców), porozumienie metropolitalne jest w pkt 4
+
+- Art. 18 i art. 21 ust. 4 tej samej ustawy piszą o tym samym kręgu gmin poprawnie: „porozumienie, o którym mowa w art. 10 pkt 2 i 4”.
+- Usterka jest w tekście pierwotnym (DU/2019/1818), art. 10 miał już wtedy obecną kolejność punktów.
+
+### D6 #111. (drobne) Prawo komunikacji elektronicznej art. 270 ust. 3: w decyzji zmieniającej umowę o dostępie do multipleksu Prezes UKE może zmienić „umowę o dostępie lub decyzję, o której mowa w art. 182 ust. 1 i art. 188”; to decyzje w sporach o dostęp telekomunikacyjny (dział III rozdział 3), którego art. 264 do multipleksu wprost nie stosuje; decyzja multipleksowa to art. 269 ust. 1
+
+- Art. 270 ust. 1 poprawnie wymienia „decyzję, o której mowa w art. 269 ust. 1”; ust. 3 wygląda na przeniesiony z art. 188.
+
+### D6 #112. (drobne) Ustawa o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych art. 48 pkt 8: kara za niespełnienie wymogów kontroli szczelności „o których mowa w rozporządzeniu (WE) nr 1516/2007, w odniesieniu do stacjonarnych systemów ochrony przeciwpożarowej”; 1516/2007 dotyczy urządzeń chłodniczych, klimatyzacyjnych i pomp ciepła, systemy przeciwpożarowe to rozporządzenie 1497/2007 (tak ustawa przypisuje je w art. 2 ust. 4 pkt 2 i art. 45 ust. 3 pkt 1)
+
+- Art. 48 pkt 7 wymienia 1516/2007 „z wyłączeniem stacjonarnych systemów ochrony przeciwpożarowej”, więc pkt 8 powinien mówić o 1497/2007.
+- Oba rozporządzenia wykonawcze opierały się na uchylonym 842/2006; cała ustawa i tak stoi na uchylonych rozporządzeniach (D8 #10).
+
+### D6 #113. (drobne) Ustawa o inwestycjach w zakresie budowy Muzeum Westerplatte art. 10 ust. 5: do zawiadomień o wszczęciu postępowania i doręczeń postanowień stosuje się ust. 1–3 „z wyłączeniem obowiązku zawiadamiania w drodze obwieszczenia w prasie lokalnej”; ust. 1 przewiduje obwieszczenie wyłącznie w prasie o zasięgu ogólnopolskim, więc wyłączenie trafia w obowiązek, którego nie ma, a obwieszczenie ogólnopolskie formalnie zostaje
+
+- Zwrot pochodzi ze specustaw, w których obwieszczenie było w prasie lokalnej; tu go nie dostosowano.
+
+### D6 #114. Ustawa o zasadach zarządzania mieniem państwowym art. 25 ust. 3 pkt 2 lit. b: do wniosku o opinię Rady do spraw spółek z udziałem Skarbu Państwa kandydat do rady nadzorczej dołącza dokument potwierdzający „spełnianie jednego z wymogów, o których mowa w art. 19 ust. 1 pkt 1 lit. a–j”; od 29.02.2020 art. 19 ust. 1 pkt 1 ma też lit. k (egzamin przed komisją ministra właściwego do spraw aktywów państwowych), dziś jedyną ścieżkę egzaminacyjną, i lista dokumentów jej nie obejmuje
+
+- Lit. k dodał DU/2020/284 (art. 19 ust. 1 pkt 1, przy przejęciu nadzoru przez ministra aktywów państwowych); art. 25 ust. 3 w brzmieniu z DU/2019/492 nie został poprawiony. Inne odesłanie do „lit. a–j” w ustawie nie występuje.
+- Skutek praktyczny zależy od Rady (może przyjmować dokument z lit. k mimo brzmienia); formalnie kandydat z egzaminem z lit. k nie ma dokumentu, który mieściłby się w wyliczeniu.
+
+### D6 #115. (drobne) Ustawa o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowych i krajowych (DU/2024/1685) art. 16 ust. 3 pkt 6: skorygowane podatki kwalifikowane pomniejsza się o niezapłacony podatek bieżący „w ciągu 3 lat podatkowych od zakończenia roku podatkowego … zgodnie z art. 96 ust. 3”, a art. 96 ust. 3, do którego przepis odsyła, liczy ten sam termin w „3 latach kalendarzowych”
+
+- Przy roku podatkowym innym niż kalendarzowy oba terminy kończą się w różnych dniach; który obowiązuje, tekst nie rozstrzyga. Brzmienia dyrektywy 2022/2523 nie porównywaliśmy.
+
+### D6 #116. Ustawa o świadczeniach odszkodowawczych przysługujących w razie wypadku lub choroby pozostających w związku ze służbą art. 14 ust. 1 i art. 37 ust. 2–3: podwyższyć albo przyznać odszkodowanie w szczególnie uzasadnionym przypadku może (wśród innych organów) „Szef Kancelarii Sejmu”, ale wniosek w tej sprawie organ przedstawia „Marszałkowi Sejmu” i to Marszałek wydaje decyzję
+
+- Dotyczy funkcjonariuszy Straży Marszałkowskiej; w pozostałych przepisach ustawy (art. 17, 18, 34 ust. 2 pkt 2b) organem jest Szef Kancelarii Sejmu.
+- W brzmieniu z DU/2017/1321 oba przepisy wymieniały tylko PRM i dwóch ministrów; kiedy i jakim aktem dodano organy sejmowe, nie ustaliliśmy (wykaz zmian w ELI tego nie pokazuje).
+
+### D6 #117. (drobne) Ustawa o kierujących pojazdami art. 115 ust. 1a: „Rejestr przedsiębiorców prowadzących ośrodek doskonalenia nauki jazdy jest prowadzony w systemie teleinformatycznym …”; w ustawie jest tylko „ośrodek doskonalenia techniki jazdy” (63 wystąpienia), a ust. 1 tego artykułu mówi o rejestrze przedsiębiorców prowadzących ośrodek doskonalenia techniki jazdy
+
+- Przepis jeszcze nie obowiązuje: wejdzie w życie z dniem wdrożenia rozwiązań technicznych dla ewidencji i rejestrów (przypis 29 tekstu ujednoliconego), więc można go poprawić przed wejściem w życie.
+
+### D6 #118. (drobne) Ustawa o lasach art. 21a ust. 2 i przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym (DU/2016/2260) art. 121 pkt 1: to samo przedsiębiorstwo państwowe nazwano „Biuro Urządzania Lasu i Geodezji Leśnej z siedzibą w Warszawie” (brzmienie nadane art. 7 ustawy wprowadzającej, obowiązujące w ustawie o lasach) i „… z siedzibą w Sękocinie Starym” (art. 121 tej samej ustawy wprowadzającej)
+
+- Wyłączenie ustawy o komercjalizacji w art. 21a ust. 2 identyfikuje przedsiębiorstwo przez siedzibę; faktycznej siedziby w KRS nie sprawdzaliśmy.
+
+### D6 #119. (drobne) Ustawa o Sieci Badawczej Łukasiewicz art. 69 ust. 6: Prezes zamieszcza w BIP „roczną informację o umorzeniach … do końca miesiąca następującego po zakończeniu kwartału”; termin pochodzi z art. 34i ust. 6, gdzie informacja jest kwartalna, i dla informacji rocznej nie wyznacza jednoznacznego dnia
+
+### D6 #120. (drobne) Ustawa o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności (DU/2023/588) art. 19 ust. 3: minister sprawdza wniosek o cofnięcie rejestracji „w terminie 14 dni od dnia otrzymania krajowego sprzeciwu”; w postępowaniu o cofnięcie rejestracji nie ma krajowego sprzeciwu, zdanie przeniesiono z art. 10 ust. 5 (ocena krajowego sprzeciwu) bez zmiany zdarzenia, od którego biegnie termin
+
+- Usterka jest w tekście ogłoszonym (Dz. U. 2023 poz. 588); art. 19 ust. 5 każe stosować ust. 3 odpowiednio także po uzupełnieniu braków.
+- Podobny ślad przenoszenia w tej samej ustawie: art. 10 ust. 6 każe przy brakach krajowego sprzeciwu wzywać do uzupełnienia „grupę”, choć sprzeciw wnosi „podmiot wnoszący krajowy sprzeciw” (art. 10 ust. 1–2), a nie grupa składająca wniosek.
+
+### D6 #121. (drobne) Ustawa o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej art. 2 pkt 9: „opłata produktowa” to opłata wnoszona „w przypadku nieosiągnięcia wymaganego poziomu odzysku i recyklingu”, a art. 12 ust. 2 pkt 3 nalicza ją także za nieosiągnięcie poziomu zbierania (narzędzia połowowe zawierające tworzywa sztuczne, art. 8d ust. 3); definicji nie rozszerzono
+
+### D6 #122. Ustawa o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę (DU/2022/835) art. 1 pkt 2 i art. 6 ust. 1 pkt 2: wobec osób z listy krajowej stosuje się środki z art. 2 i 9 rozporządzenia 269/2014 „z wyłączeniem art. 8, art. 12 i art. 16”, a kara pieniężna grozi temu, kto wobec osoby z tej listy „nie dopełnia obowiązku niezwłocznego przekazywania informacji, wymaganych na podstawie art. 7 ust. 1 lub art. 8 rozporządzenia 269/2014”
+
+- Art. 8 rozporządzenia 269/2014 to właśnie obowiązek dostarczania informacji (o rachunkach i kwotach zamrożonych) właściwym organom (tekst PL z CELLAR, 32014R0269). Art. 7 ust. 1 (powiadomienie o zasileniu zamrożonego rachunku) też nie należy do środków wymienionych w art. 1 pkt 2.
+- Kara odsyła więc do obowiązku, którego ustawa wobec listy krajowej wprost nie stosuje. Brzmienie jest takie od tekstu ogłoszonego (Dz. U. 2022 poz. 835). Dla rozporządzenia 765/2006 wyłączenia (art. 1fb, 1fc, 7) nie kolidują z obowiązkami z art. 4 ust. 2 i art. 5 objętymi karą.
+
+### D6 #123. Ustawa o bezpieczeństwie morskim art. 127 ust. 2 pkt 3: kara pieniężna grozi armatorowi lub kapitanowi, który „nie przekazuje kapitanowi portu informacji dotyczących identyfikacji statku, portu przeznaczenia, przewidywanego czasu przybycia …”, a art. 87 ust. 1 nakłada obowiązek przekazania tych informacji „właściwemu dyrektorowi urzędu morskiego”
+
+- W tekście pierwotnym (DU/2011/1368) art. 87 ust. 1 kazał przekazywać informację kapitanowi portu; późniejsza nowelizacja zmieniła adresata, przepisu karnego nie dostosowano. Aktu zmieniającego nie ustaliliśmy.
+- Przy literalnym czytaniu kara nie obejmuje nieprzekazania informacji dyrektorowi urzędu morskiego, czyli naruszenia obowiązku, który dziś obowiązuje.
+
+### D6 #124. (drobne) Ustawa o zawodzie fizjoterapeuty: skrót „CEM” występuje 58 razy (m.in. art. 49 ust. 5: opłata „na konto CEM” za PESFZ, art. 51 ust. 1, art. 58 ust. 1), a ustawa nigdzie go nie wprowadza ani nie rozwija; pełna nazwa „Centrum Egzaminów Medycznych” nie pada w tekście ani razu
+
+- Skrót odpowiada jednostce z innych ustaw medycznych, więc sens jest odgadywalny; w tej ustawie brak jednak definicji, do której przepisy mogłyby się odwołać. Historii dodania rozdziału o specjalizacjach nie ustalaliśmy.
+
+### D6 #125. (drobne) Ustawa o wsparciu rozwoju kompetencji cyfrowych nauczycieli (DU/2023/1369) art. 23 ust. 4: sprzedawca dołącza oświadczenie, że laptop jest fabrycznie nowy i „wyprodukowany nie wcześniej niż 9 miesięcy od dnia sprzedaży”; dosłownie oznacza to produkcję co najmniej 9 miesięcy po sprzedaży, czego nie da się spełnić; chodzi zapewne o „nie wcześniej niż 9 miesięcy przed dniem sprzedaży”
+
+### D6 #126. (drobne) Ustawa o pomocy państwa skierowanej do armatorów jednostek pływających (DU/2025/1540) art. 8 ust. 2: kwota wsparcia zależy od objętości jednostki V w przedziałach „od 25 V do mniejszej niż 50 V” (pkt 3) i „powyżej 50 V” (pkt 4); dla jednostki o objętości równej dokładnie 50 V ustawa nie wyznacza kwoty
+
+### D6 #127. (drobne) Ustawa o wspieraniu rodziców w aktywności zawodowej i wychowaniu małego dziecka „Aktywny rodzic” (DU/2024/858) art. 30 ust. 1 pkt 1 lit. b: we wniosku o świadczenie „aktywnie w domu” opiekun faktyczny podaje, czy osoba ubiegająca się o świadczenie „aktywni rodzice w pracy” pracuje za granicą; lit. a tego samego przepisu i pozostałe 8 wystąpień w art. 30 mówią poprawnie o świadczeniu „aktywnie w domu”
+
+### D6 #128. (drobne) Ustawa o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelnie (DU/2023/1906) art. 10 ust. 3: obwieszczenie i zawiadomienie o decyzji zawierają pouczenie o terminie „do wniesienia odwołania od decyzji o ustaleniu lokalizacji inwestycji”; ust. 1 dotyczy doręczenia „decyzji o zezwoleniu na realizację inwestycji” (68 wystąpień w ustawie), a „decyzji o ustaleniu lokalizacji inwestycji” ustawa nie zna (pozostałe dwa wystąpienia dotyczą decyzji z ustawy o planowaniu i gospodarki nieruchomościami)
+
+- Dopisane 12.12 (trzydziesta pierwsza partia): ten sam art. 10 w ust. 1 nadaje obwieszczeniu „skutek doręczenia na dzień następujący po dniu obwieszczenia we właściwym urzędzie wojewódzkim”, a w ust. 2 uznaje to samo zawiadomienie „za dokonane po upływie 14 dni” od obwieszczenia (od tej daty ust. 3 liczy termin odwołania); dwa różne momenty doręczenia jednej czynności.
+
+### D6 #129. (drobne) Ustawa o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym art. 26 ust. 7, art. 28 ust. 2 i art. 30 ust. 2: Prezes Trybunału działa „po zasięgnięciu opinii Dyrektora Służby Prawnej Trybunału”; ustawa ustanawia tylko „Dyrektora Biura Służby Prawnej Trybunału” (art. 24 ust. 2 pkt 1, art. 25), a „Służby Prawnej” jako jednostki nie zna
+
+- Czytaliśmy tekst ujednolicony z 2019 r.; późniejszych zmian tych przepisów nie sprawdzaliśmy.
+
+### D6 #130. (drobne) Ustawa o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych (DU/2023/1113) art. 15 ust. 4: inspektor nadzoru budowlanego przeprowadza obowiązkową kontrolę w 14 dni od wniosku o pozwolenie na użytkowanie, ale o jej terminie zawiadamia inwestora „w terminie 7 dni od dnia otrzymania wniosku o wydanie decyzji o ustaleniu lokalizacji inwestycji”, czyli od innego, dużo wcześniejszego wniosku
+
+- Ten sam typ usterki co #120 i #128: zdanie przeniesione z innego przepisu bez zmiany zdarzenia, od którego biegnie termin.
+
+### D6 #131. (drobne) Ustawa o grach hazardowych art. 36 pkt 4: wniosek o zezwolenie na salon gry bingo pieniężne lub zakłady wzajemne zawiera dane m.in. „osób mających sprawować zarząd nad kasynem gry”; brzmienie skopiowano z art. 35 pkt 4 (wniosek o koncesję na kasyno), w salonie bingo ani przy zakładach wzajemnych kasyna nie ma
+
+### D6 #132. Ustawa o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych (DU/2022/202) art. 20 ust. 1–2: „maksymalny łączny limit wydatków Funduszu Wypłaty Różnicy Ceny” wynosi 10 000 000 000 zł, a limity roczne z ust. 2 to 10 mld zł (2022) + 2 mld zł (2023) + 1 mld zł (2024) = 13 mld zł; od tekstu ogłoszonego (Dz. U. 2022 poz. 202) bez zmian
+
+- Ust. 3 wiąże mechanizm korygujący z limitami rocznymi; łączny limit z ust. 1 jest niższy od sumy rocznych, więc jedna z kwot jest błędna albo limity roczne nie mogą być wykorzystane w pełni. Limity dotyczyły lat 2022–2024.
+
+### D6 #133. (drobne) Ustawa o zawodach lekarza i lekarza dentysty art. 19ia: dwie kolejne jednostki oznaczono jako „2.” (uprawnienia zespołu kontrolnego oraz „Do kontroli, o której mowa w ust. 1, stosuje się art. 19i ust. 3–9”), po nich są ust. 3 i 4; tak w tekście ogłoszonym nowelizacji DU/2020/2345 (od 1.01.2021)
+
+### D6 #134. (drobne) Ustawa o udzielaniu pomocy publicznej w celu ratowania lub restrukturyzacji przedsiębiorców art. 5 ust. 1: „Pomoc może być udzielana, jeżeli: 1) przedsiębiorca … nie otrzymał tej pomocy; 2) od dnia otrzymania pomocy upłynęło co najmniej 10 lat; 3) od dnia otrzymania pomocy nie upłynęło co najmniej 10 lat”; wyliczenie bez spójnika „albo”, a pkt 2 i 3 wzajemnie się wykluczają (przy czytaniu łącznym warunek jest niespełnialny, przy alternatywnym zawsze spełniony)
+
+- Sens wynika z ust. 3, który ogranicza przypadki z pkt 3 (zasada „jednorazowości” z wytycznych UE); brzmienie takie od tekstu ogłoszonego (Dz. U. 2020 poz. 1298).
+
+### D6 #135. (drobne) Ustawa o finansowym wspieraniu produkcji audiowizualnej (DU/2019/50) art. 20 ust. 5 i 5a: w przypadku z ust. 3 (wezwanie do zmodyfikowanego kosztorysu) 28-dniowy termin z ust. 1 biegnie według ust. 5 „od dnia złożenia przez wnioskodawcę zmodyfikowanego kosztorysu”, a według dodanego ust. 5a „od dnia złożenia przez wnioskodawcę prawidłowo sporządzonych dokumentów”; dwa przepisy o tym samym przypadku z różnym zdarzeniem początkowym
+
+- Ust. 5a dodała ustawa DU/2020/568 (od 31.03.2020), która jednocześnie zmieniła ust. 3, ale ust. 5 zostawiła. Nowelizacja DU/2026/1522 (od 1.01.2027) zmienia ust. 1, 3, 4 i 6–8, a ust. 5 i 5a pozostawia. W praktyce oba zdarzenia mogą się pokrywać, stąd „drobne”.
+
+### D6 #136. (drobne) Ustawa o pracowniczych programach emerytalnych art. 40 ust. 2 pkt 7: likwidacja programu może nastąpić w przypadku „nieprzystąpienia do programu osoby uprawnionej przez okres co najmniej 12 miesięcy od dnia jego utworzenia”; „osoba uprawniona” to według art. 2 pkt 12 osoba, która otrzyma środki po śmierci uczestnika, a pracownika, który może przystąpić do programu, ustawa nazywa „potencjalnym uczestnikiem” (art. 2 pkt 11a)
+
+- Pkt 7 dodała ustawa DU/2022/904 (od 1.07.2022) w tym brzmieniu. Sens (nikt z uprawnionych do przystąpienia nie przystąpił) da się odtworzyć, ale zdefiniowany termin wskazuje inną grupę osób.
+
+### D6 #137. (drobne) Ustawa o medycynie laboratoryjnej (DU/2022/2280) art. 105 ust. 5, art. 128 ust. 3 pkt 1 i 3, art. 134 pkt 2, art. 141: w postępowaniu w przedmiocie odpowiedzialności zawodowej diagnostów ustawa mówi o „sądzie dyscyplinarnym”, „postępowaniu dyscyplinarnym” i „odpowiedzialności dyscyplinarnej”, choć ustanawia tylko „sąd diagnostów laboratoryjnych” i „odpowiedzialność zawodową” (art. 100); w art. 101 „postępowanie dyscyplinarne” oznacza przy tym inne postępowanie, prowadzone w jednostce, w której diagnosta pracuje
+
+### D6 #138. (drobne) Ustawa o nadzorze makroostrożnościowym nad systemem finansowym (DU/2015/1513) art. 51 ust. 2 i 4a: przy wskaźniku bufora ryzyka systemowego do 3 % powiadomienie ESRB przekazuje się „nie później niż miesiąc przed dniem określenia tego wskaźnika” (ust. 2), a dodany ust. 4a każe każde powiadomienie z ust. 1 pkt 1 wysłać „nie później niż 3 miesiące” przed tym dniem; ust. 2 stał się martwy
+
+- Ust. 4a dodała ustawa DU/2025/146 (od 5.02.2025), która w tym samym art. 51 uchyliła ust. 3, zmieniła ust. 4 i 5, dodała ust. 6a odsyłający do progu z ust. 2, ale samego ust. 2 nie dostosowała. Sprzeczności w skutkach nie ma (dotrzymanie 3 miesięcy spełnia też ust. 2), jest niespójność.
+
+### D6 #139. (drobne) Prawo o ustroju sądów powszechnych art. 100 § 2 i art. 200 § 2: uposażenie sędziego w stanie spoczynku liczy się od wynagrodzenia zasadniczego i „dodatku za wysługę lat”, a ustawa ustanawia tylko „dodatek za długoletnią pracę” (art. 91 § 7, 10 użyć); dwie nazwy jednego składnika, w tym w przepisie o wysokości uposażenia
+
+- Historii brzmienia nie ustaliliśmy (tekst ogłoszony z 2001 r. w pamięci podręcznej to skan bez warstwy tekstowej).
+- Orzecznictwo (sprawdzone 12.12.2026): Sąd Rejonowy dla Wrocławia-Śródmieścia (23.01.2026, IV P 899/25) cytuje art. 91 § 7
+  („dodatek za długoletnią pracę”) i art. 100 § 2 („dodatku za wysługę lat”) obok siebie, bez komentarza; w tym samym
+  art. 100 SN (II PK 70/12, za uchwałą I PZP 3/10) wytknął inną niekonsekwencję: „na ostatnio zajmowanym stanowisku”
+  (§ 2) wobec „na stanowisku sędziego” (§ 5 i 8).
+
+### D6 #140. (drobne) Ustawa o nasiennictwie art. 32 ust. 2 pkt 2 i ust. 3 pkt 2 wobec ust. 6: dyrektor COBORU odmawia wpisu odmiany regionalnej albo amatorskiej, jeżeli „zachowujący odmianę nie uiścił opłaty za badania OWT; do opłaty za badania OWT stosuje się art. 24 ust. 1”, a ust. 6 stanowi, że dla tych odmian „nie pobiera się opłat za czynności, o których mowa w art. 24 ust. 1 i 2” (art. 24 ust. 1 obejmuje opłatę za badania OWT)
+
+- Ust. 6 dodała ustawa DU/2016/2246 (od 1.01.2017), która w tym samym art. 32 zmieniła ust. 4 i 5, a przesłanek odmowy z ust. 2 pkt 2 i ust. 3 pkt 2 nie uchyliła; od tego czasu są martwe.
+
+### D6 #141. (drobne) Ustawa o tachografach art. 31: technik warsztatu co najmniej raz na 2 lata składa Prezesowi GUM „oświadczenia, o których mowa w art. 28 ust. 3 pkt 1 i 2”; art. 28 ust. 3 pkt 1 to oświadczenia z art. 11 ust. 2 pkt 3 lit. a i b, a pkt 2 to zaświadczenie o ukończeniu podstawowego szkolenia, które nie jest oświadczeniem i którego ponawianie co 2 lata nie ma sensu (szkolenia okresowe co 4 lata reguluje art. 32)
+
+- Tak od tekstu ogłoszonego (Dz. U. 2018 poz. 1480). Najpewniej miało być „art. 11 ust. 2 pkt 3 lit. a i b” albo „art. 28 ust. 3 pkt 1”.
+
+### D6 #142. Ustawa o publicznym transporcie zbiorowym art. 81 i art. 81a ust. 1: dwa obowiązujące przepisy o tej samej treści, „Przewoźnik lub operator publicznego transportu zbiorowego wykonujący przewozy w transporcie kolejowym stosuje kasy rejestrujące, o których mowa w art. 57 ust. 1”, z różnymi datami: „od dnia 1 stycznia 2026 r.” (art. 81) i „od dnia 1 kwietnia 2027 r.” (art. 81a)
+
+- Art. 81a dodała jednoartykułowa ustawa z 27.02.2026 (DU/2026/475, ogłoszona 7.04.2026, „z mocą od dnia 1 stycznia 2026 r.”), która art. 81 (brzmienie z DU/2023/1720) nie uchyliła ani nie zmieniła. Zamiar przesunięcia terminu jest czytelny, ale w tekście są dwie sprzeczne daty.
+
+### D6 #143. (drobne) Ustawa o bonie ciepłowniczym (DU/2025/1302) art. 19 ust. 1: limit wydatków „w latach 2026–2036 wynosi 889 400 000 zł, w tym:” i wyliczenie kończy się na „10) w 2035 r. – 0 zł”; roku 2036 brak (suma pozycji 2026–2035 zgadza się z kwotą łączną); tak od tekstu ogłoszonego
+
+### D6 #144. (drobne) Ustawa o wyposażeniu morskim art. 21 ust. 2: kara dla producenta, „który nie dopełnia obowiązków w zakresie dołączania do tego wyposażenia morskiego: 1) informacji umożliwiających jego identyfikację, 2) informacji umożliwiających identyfikację wyposażenia morskiego”; oba punkty mówią to samo (obowiązki producenta odróżniają dołączanie informacji od umieszczania ich na wyposażeniu), historii brzmienia nie sprawdzaliśmy
+
+### D6 #145. Ustawa o prawach konsumenta art. 15 ust. 3 wobec art. 21 ust. 2 i art. 36 pkt 1 lit. b: przy umowie zawartej poza lokalem przedsiębiorstwa żądanie rozpoczęcia świadczenia przed upływem terminu odstąpienia obejmuje tylko usługi, wodę i energię cieplną, a przy umowie na odległość (art. 21 ust. 2) także gaz i energię elektryczną; art. 36 pkt 1 lit. b przy gazie i energii elektrycznej odsyła do żądania „zgodnie z art. 15 ust. 3 i art. 21 ust. 2”
+
+- Oba ustępy otrzymały obecne brzmienie w tej samej ustawie DU/2022/2581 (od 1.01.2023). Dyrektywa 2011/83/UE (art. 7 ust. 3 i art. 8 ust. 8) przewiduje takie żądanie dla obu rodzajów umów i obejmuje gaz i energię elektryczną; dla umów poza lokalem o dostawę gazu lub prądu polski tekst go nie przewiduje.
+
+### D6 #146. Ustawa o ochronie zabytków i opiece nad zabytkami art. 118 ust. 1: wykroczenie popełnia, „kto bez pozwolenia umieszcza na zabytku wpisanym do rejestru: urządzenie techniczne, tablicę reklamową lub urządzenie reklamowe […] lub napis”, a od 3.06.2026 takie umieszczenie wymaga tylko zgłoszenia wojewódzkiemu konserwatorowi (art. 36aa ust. 1 pkt 4); pozwolenie jest potrzebne jedynie wtedy, gdy konserwator nałoży ten obowiązek w sprzeciwie (art. 36aa ust. 10)
+
+- Ustawa DU/2025/1673 (od 3.06.2026) uchyliła art. 36 ust. 1 pkt 9–11 i dodała art. 36aa, który objął te działania zgłoszeniem, a art. 118 nie zmieniła (wcześniejszego brzmienia pkt 9–11 nie czytaliśmy). Wykroczenie dotyczy więc wymogu, który w zasadzie nie istnieje; umieszczenie bez zgłoszenia albo mimo sprzeciwu dosłownie pod art. 118 nie podpada.
+
+### D6 #147. (drobne) Ustawa o Służbie Więziennej art. 208f ust. 1: świadczenie motywacyjne przysługuje po osiągnięciu „1) 25 lat służby, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie, albo 2) 28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie”; przy dokładnie 28 latach i 6 miesiącach spełnione są oba punkty (ten sam typ co luka przy 50 V w #126)
+
+- Dopisane 12.12 (trzydziesta czwarta partia): to samo brzmienie z tym samym nakładaniem się progów mają ustawa o Służbie Ochrony Państwa art. 172b ust. 1, ustawa o służbie funkcjonariuszy SKW i SWW art. 83b ust. 1 oraz ustawa o CBA art. 99b ust. 1. Przegląd całego korpusu (grep, 12.12) dodał: Straż Graniczna art. 117d, Państwowa Straż Pożarna art. 97e, ABW i AW art. 125a, KAS art. 226b; w ustawie z 26.01.2023 o świadczeniu za długoletnią służbę (DU/2023/347) to samo brzmienie dodano też do ustawy o Straży Marszałkowskiej. Razem co najmniej 10 ustaw o służbach; tekstu ustawy o Policji w korpusie nie mamy; wzorzec powielony w ustawach o służbach mundurowych.
+
+### D6 #148. (drobne) Ustawa o gospodarce nieruchomościami art. 68 ust. 1 pkt 11 wobec art. 67 ust. 4: bonifikatę udziela się „od ceny ustalonej zgodnie z art. 67 ust. 3”, m.in. przy sprzedaży „podmiotom, o których mowa w art. 61 ust. 1” (przedstawicielstwa dyplomatyczne i urzędy konsularne), a art. 67 ust. 4 stanowi, że „przepisów ust. 2–3a nie stosuje się przy zbyciu nieruchomości na rzecz podmiotów, o których mowa w art. 61 ust. 1”; dla tych podmiotów nie ma ceny, od której bonifikata miałaby być liczona (historii obu brzmień nie ustaliliśmy)
+
+### D6 #149. (drobne) Ustawa o wspieraniu rozwoju usług i sieci telekomunikacyjnych art. 29k ust. 1: dane do SIDUSIS aktualizuje się do 10. dnia kolejnego miesiąca m.in. przy dostępie „w niewięcej niż 50 000 punktach adresowych”, albo w każdy piątek przy dostępie „w niemniej niż 50 000 punktach adresowych”; podmiot z dokładnie 50 000 punktów spełnia oba warianty
+
+- Brzmienie z ustawy DU/2022/2164 (od 22.10.2022).
+
+### D6 #150. (drobne) Ustawa o likwidacji delegatur terenowych ministra właściwego do spraw Skarbu Państwa (DU/2012/459) art. 7 i 9: dyrektorzy delegatur przekazują wojewodzie dokumentację „do dnia 30 kwietnia 2012 r.”, a art. 9 stanowi, że art. 7 „wchodzi w życie po upływie 14 dni od dnia ogłoszenia”; ustawę ogłoszono 27.04.2012, więc obowiązek wygasł, zanim przepis go ustanawiający wszedł w życie
+
+### D6 #151. (drobne) Ustawa o charakterystyce energetycznej budynków (DU/2014/1200) art. 46 i 52: właściciele i zarządcy przekazują kopie świadectw „w terminie 3 miesięcy od dnia ogłoszenia niniejszej ustawy” (ogłoszona 8.09.2014), a art. 46 nie jest wśród wyjątków z art. 52 i wszedł w życie po 6 miesiącach od ogłoszenia; termin upłynął przed wejściem przepisu w życie
+
+### D6 #152. (drobne) Ustawa o kuratorach sądowych art. 106 ust. 4: „Rada Ministrów określi mnożniki wynagrodzenia zasadniczego kuratorów na podstawie art. 14 ust. 7”, a art. 14 ust. 7 upoważnia do tego Ministra Sprawiedliwości w drodze rozporządzenia; przepis przejściowy wskazuje inny organ niż przepis, na który się powołuje (historii brzmienia art. 14 ust. 7 nie sprawdzaliśmy)
+
+### D6 #153. (drobne) Ustawa o świadczeniu wspierającym (DU/2023/1429) art. 70 ust. 1: limit wydatków „w latach 2023–2033” wynosi 2140,79 mln zł, a oba wyliczenia (część 44 i część 85) kończą się na 2032 r.; suma pozycji 2023–2032 (27,60 + 2113,19 mln zł) równa się kwocie łącznej, roku 2033 brak (ten sam typ co #143)
+
 ### Słabsze i odrzucone (fala 5, niższa pewność)
 
 - Odesłania do ustępów uchylonych, bez skutku albo dla spraw dawnych: ustawa o refundacji art. 53 ust. 7
@@ -1142,6 +1327,236 @@ Kolejność według pewności modelu. Klucze przeczytanych wskazań: `results/d6
   mowa w art. 1 pkt 2 lub 3”, choć w pkt 3 zmarły emerytury nie miał; sens hipotetycznej emerytury wynika z „ustalona
   w sposób określony w ust. 1 i 2”). Odrzucone: doręczenia elektroniczne art. 9 ust. 2 (pkt 1–7 obejmuje uchylony
   pkt 7, a pkt 8–9 to podmioty, do których wyłączenie i tak nie pasuje).
+- Szósta partia (wg Snap, miejsca ok. 12–26), bez potwierdzeń; słabsze: zawód farmaceuty art. 32 ust. 2 (karta opieki
+  przy farmacji klinicznej „dla usług z art. 4 ust. 3 pkt 4”, czyli porad; możliwe, ale niejasne), nawozy art. 3 ust. 1
+  pkt 2 (zanieczyszczenia wapna przypisane rozporządzeniu z art. 12 pkt 5, a określa je art. 10 pkt 5; zdanie da się
+  czytać poprawnie), koła gospodyń wiejskich, wzorcowy statut § 16 ust. 3 (majątek po likwidacji dla członków; art. 27
+  ust. 5 dopuszcza ustalenie w statucie, spór merytoryczny, nie wada techniczna).
+- Siódma partia (11.12 ok. 22:50), słabsze: Sieć Badawcza Łukasiewicz art. 25 ust. 1 pkt 5 (sprawozdanie finansowe
+  z terminem „z art. 24 ust. 3 pkt 2 lit. c”, a to sprawozdanie z działalności; lit. d ma ten sam termin 31 marca,
+  więc bez skutku).
+  Odrzucone: samorząd pielęgniarek i położnych art. 48 ust. 6 wobec ust. 8 (ust. 8 czytany z ust. 7, zażalenie na
+  postanowienie Naczelnego Rzecznika).
+- Ósma partia (11.12 ok. 23:45), słabsze: Sieć Badawcza Łukasiewicz art. 34e ust. 3 (Prezes rozszerza „katalog, o którym
+  mowa w ust. 1, o dodatkowe kryteria oceny”, a kryteria są w ust. 2; ust. 1 to otwarta lista czynników, sens jasny).
+  Rezerwy strategiczne art. 28e ust. 3 pkt 2 („umowę, o której mowa w art. 28b ust. 2”; ust. 2 tylko wspomina umowę
+  z ust. 1 pkt 1, sens jasny).
+- Dziewiąta partia (12.12 ok. 0:40), słabsze: PPK art. 142 (przepis przejściowy przypisuje art. 64 ust. 2 wymóg
+  „dodatniej stopy zwrotu w ciągu kolejnych 12 miesięcy”, którego art. 64 ust. 2 nie zawierał nawet w tekście
+  pierwotnym; po latach działania PPK bez praktycznego znaczenia), ustawa wprowadzająca Prawo oświatowe art. 132
+  (przekształcanie gimnazjów do 2019 r., wykonane). Odrzucone: gry hazardowe art. 6a ust. 1 pkt 2 lit. d (system
+  audiowizyjny „o którym mowa w art. 15b ust. 1” wskazuje rodzaj systemu, nie adresata obowiązku).
+  Odrzucone też: BFG art. 222 ust. 8 („zobowiązania, o których mowa w ust. 4” to zobowiązania podmiotu, który nie może
+  wykonać obowiązku z ust. 1; odpowiada art. 55 ust. 2 BRRD), działalność ubezpieczeniowa art. 270 ust. 1 pkt 1 lit. b
+  („wymóg stosowania modelu wewnętrznego zgodnie z art. 257” to właśnie treść art. 257).
+- Dziesiąta partia (12.12 ok. 1:15), słabsze: diagnostyka laboratoryjna art. 160 ust. 1 i 3 („rejestr, o którym
+  mowa w art. 11 pkt 14”, brak „ust. 1”; przepis przejściowy wykonany), Prawo geologiczne i górnicze art. 224
+  (rozporządzenia zachowane do aktów z uchylonych art. 14 ust. 4 i art. 35 ust. 4; klasa D7), rejestr zastrzeżeń
+  PESEL art. 23c ust. 2 (weryfikacja numeru „w rejestrze zastrzeżeń” zamiast w rejestrze PESEL; można czytać jako
+  kontrolę podwójnego zastrzeżenia), specustawa ukraińska art. 55a (odsyła do uchylonego art. 1 ust. 1; termin
+  31.08.2026 minął), wprowadzająca Prawo oświatowe art. 133 ust. 2 (gimnazja, wykonane), NPR 2004 art. 49 ust. 4
+  (wygasłe). Odrzucone: ubezpieczenia obowiązkowe art. 95 („przepisy rozdziału” w obrębie rozdziału), przepisy o
+  wejściu w życie odsyłające do uchylonych jednostek (DU/2016/1948 art. 260, DU/2023/1972 art. 108), ustawa
+  zmieniająca DU/2016/2260 art. 19 (dwa wskazania), COVID art. 15zzzzzx (osoba właściwa występuje w ust. 5),
+  ceny energii DU/2024/859 art. 38a ust. 8 pkt 2 (ust. 1 opisuje dane przedsiębiorcy).
+- Jedenasta partia (12.12 ok. 1:45), słabsze: zdrowie zwierząt (DU/2025/1795) art. 32 ust. 2 (wypowiedzenie
+  dzierżawy obwodu łowieckiego także za nakaz z art. 28 ust. 4 pkt 25, „utrzymywanie zwierząt”, który nie dotyczy
+  dzierżawcy; odpowiednika w art. 27 ust. 2 nie wymieniono; intencji nie ustaliliśmy), WPR-płatności (DU/2015/1130)
+  art. 26 ust. 2 (art. 7 ust. 2 był delegacją w tekście pierwotnym, później zmieniony; przepis przejściowy),
+  kogeneracja (DU/2019/42) art. 105 ust. 3 (uchylony art. 85 ust. 4; gwarancje sprzed 2019 r.), Prawo upadłościowe
+  art. 167 ust. 4 (zwrot „stosuje się odpowiednio” przy nadwyżce wynagrodzenia nad zaliczkami; da się czytać jako
+  wypłatę różnicy), piecza zastępcza art. 191 ust. 14 (kwoty z art. 92 ust. 10). Odrzucone: przepis o wejściu w
+  życie DU/2022/1079 art. 146, przepisy wprowadzające PKE art. 6 pkt 5 (urządzenia pokładowe EETS to urządzenia
+  radiowe, dział VI PKE jest właściwy), odwrócony kredyt hipoteczny art. 28 ust. 2 (dla kuratorów zostaje depozyt
+  sądowy), specustawa ukraińska art. 42h, art. 47 ust. 2 pkt 1 DU/2016/1579 (przedział obejmujący uchylony punkt),
+  zgłoszenie DU/2014/498 art. 12 ust. 3, Inspekcja Handlowa art. 42 (przejęcie laboratoriów w 2001 r.) i art. 35
+  (wzór protokołu „rozprawy”, pozostałość dawnej procedury), przepisy wprowadzające KPW art. 11 („odpowiednio”).
+- Dwunasta partia (12.12 ok. 2:20, koniec odesłań), słabsze: refundacja art. 68 ust. 3 (pierwszy wykaz na
+  1.01.2012 przypisuje kategorie „w przypadku, o którym mowa w ust. 1 pkt 1–4”, a ust. 1 nie ma punktów; tekstu
+  pierwotnego nie sprawdzaliśmy), system informacji w ochronie zdrowia art. 53 ust. 2 i 4 (uchylone art. 19 ust. 3,
+  4 i 9; przepis przejściowy z 2011 r.), służba zagraniczna art. 85 (nieistniejące art. 51 ust. 3a–3b) i art. 85a
+  pkt 2 (uchylony art. 53; okres do 2024 r.), zawód psychologa (DU/2026/187) art. 94 ust. 2–3 („zakaz wykonywania
+  opieki, o której mowa w art. 17 ust. 1”, a art. 17 mówi o współpracy z opiekunem; sens czytelny), DU/2023/2768
+  art. 1 i art. 5 pkt 1 (ten sam dzień, wykonane). Odrzucone: CMKP art. 6b ust. 7 (wymóg z art. 20 ust. 1 pkt 7
+  PSWN, wiek, dotyczy chwili powołania), specustawa ukraińska art. 50c ust. 10–11 (wsparcie otrzymane w 2025 r. na
+  podstawie uchylonego art. 50 ust. 6a, przypis to wyjaśnia), przedziały obejmujące uchylone jednostki
+  (DU/2023/412 art. 147a ust. 11, DU/2016/64 art. 104 ust. 6, DU/2014/827 art. 39 ust. 2), DU/2015/1223 art. 135
+  (przejściowy), przepis o wejściu w życie DU/2015/978 art. 456.
+- Trzynasta partia (12.12 ok. 3:00, pierwsze kolizje/liczby/pojęcia wg rankingu Snap), słabsze: programy
+  modernizacji służb (DU/2021/2448) załącznik nr 5 („Szkoła Wyższa Wymiaru Sprawiedliwości”; DU/2023/1053 zmienił
+  nazwę na Akademię i poprawił art. 8 i 9, załącznika nie; program do 2025 r.) oraz kwoty 2025 r. w art. 10 ust. 1
+  pkt 4 i art. 31 ust. 2 pkt 4 (różnica może wynikać ze skutków trwałych ujętych w limicie), Sieć Badawcza
+  Łukasiewicz art. 16 ust. 2 pkt 3 („dyrektorzy” zdefiniowani jako członkowie Kolegium Doradców). Odrzucone:
+  PIP art. 14b ust. 8 (odwołanie do sądu pracy jako lex specialis), zarząd sukcesyjny art. 41 i 43 (różne
+  zdarzenia), Kasa Krajowa SKOK art. 55 ust. 1b i 57 (część nadwyżki na fundusz zasobowy, reszta stabilizacyjny),
+  zgłoszenia DU/2014/498 (7 i 14 dni, różne czynności), DU/2023/180 art. 34 i 35 (zbieg przepisów karnych),
+  zabytki art. 32 i 33 (różne sytuacje), stomatologia szkolna art. 2 ust. 3 i 9 (granice wieku jak w koszyku NFZ),
+  administrowanie obrotem art. 34 i 36 (wykorzystanie do 5 % to inny przypadek niż 95 %), CMKP art. 6b ust. 6.
+- Czternasta partia (12.12 ok. 3:20), odrzucone: podpis osobisty w dowodzie (DU/2010/1131) art. 12a ust. 3 i 12f
+  ust. 2 (certyfikat zamieszczany od 13 lat, ważny od 18, celowo). Słabsze: kompetencje cyfrowe nauczycieli
+  (DU/2023/1369) art. 5 ust. 2 i art. 30 ust. 1 (ewidencja laptopów przekazanych rodzicom i przepis o laptopach dla
+  uczniów w ustawie o bonie dla nauczycieli; wygląda na pozostałość programu dla uczniów, historii nie ustalaliśmy).
+- Piętnasta partia (12.12 ok. 4:00), słabsze: Prawo geologiczne i górnicze art. 175 ust. 2 pkt 1 lit. a (kara za
+  niedopełnienie „ciążącego na przedsiębiorcy obowiązku” ewidencji czasu przebywania pod ziemią w kopalniach węgla,
+  a art. 117 pkt 3 wymaga tylko ewidencji osób; obowiązek może wynikać z rozporządzenia, nie sprawdzaliśmy),
+  bezpieczeństwo morskie art. 36 ust. 2 i 4 (limity 30 % oraz 5/10 % nieprzeprowadzonych inspekcji statków o
+  priorytecie I; prawdopodobnie z różnych przepisów dyrektywy 2009/16, nie porównywaliśmy). Odrzucone: zamiana
+  nieruchomości z Lasami Państwowymi (DU/2021/1623) art. 2 ust. 1 i 5 ust. 1 pkt 2 (brak dopłat przy zamianie, a
+  różnica wartości zapisana w umowie służy roszczeniu po 10 latach), inwestycje naftowe art. 35 ust. 4 i 21 ust. 4
+  (lex specialis dla decyzji środowiskowej), dokumenty publiczne art. 17 ust. 1 i 6 (wyraźny wyjątek dla ABW).
+- Szesnasta partia (12.12 ok. 4:30), słabsze: doręczenia elektroniczne art. 23 ust. 4 i 24 ust. 1–2 (rezygnacja
+  „powoduje wykreślenie” adresu, a podmiot niepubliczny „może zachować” adres, który ust. 2 nazywa już wykreślonym;
+  sens: można go odzyskać w ciągu 6 miesięcy), GMO art. 36 ust. 5 („zezwolenie” zamiast „zgoda” we wzorze wniosku),
+  postępowanie kompensacyjne stoczni art. 27 ust. 5 („przewodniczący rady wierzycieli” to przewodniczący posiedzenia;
+  postępowania zakończone). Odrzucone: zakłady lecznicze dla zwierząt art. 19 (izba działa przez okręgową radę),
+  CEIDG art. 5 ust. 4 (zbiorcze określenie „przedstawiciel ustawowy”), nasiennictwo art. 42a i 44 (Główny Inspektor
+  dokonuje oceny przez laboratoria).
+- Siedemnasta partia (12.12 ok. 5:05), odrzucone: Prawo komunikacji elektronicznej art. 140 ust. 1 pkt 6 i art. 146
+  ust. 2 pkt 3 (cofnięcie po 6 miesiącach „od dnia wydania pozwolenia lub dnia rozpoczęcia ich wykorzystywania
+  wskazanego w pozwoleniu”, więc termin z pozwolenia jest uwzględniony).
+- Osiemnasta partia (12.12 ok. 5:35), słabsze: praca na statkach rybackich art. 2 pkt 5 (zdefiniowane „połowy
+  komercyjne” nie występują poza definicją; tekst używa „rybołówstwa komercyjnego”), CPK art. 99 ust. 1 i art. 100
+  (wykaz opracowuje nadleśniczy, przekazuje Dyrektor Generalny LP; może być zamierzone). Odrzucone: IPN art. 1 pkt 1
+  lit. a i art. 2a (ramy czasowe zbioru dokumentów to nie definicja zbrodni).
+- Dziewiętnasta partia (12.12 ok. 6:05), odrzucone: ochrona cudzoziemców art. 89r (Rada 12 osób, ust. 3 reguluje
+  tylko 8 z rekomendacji ministrów; pozostałych PRM powołuje wprost na podstawie ust. 1).
+- Dwudziesta partia (12.12 ok. 6:35, pojęcia), słabsze: fundusze inwestycyjne art. 276d ust. 10 (to samo prawo do
+  wykupu raz „bez opłat manipulacyjnych”, raz „bez opłat inwestycyjnych”; drugie pojęcie nie występuje w
+  definicjach), rozwiązanie KDT art. 24 ust. 5–6 (ogłaszana „kwota kosztów osieroconych” nazwana w ust. 6 „kwotą
+  zaliczki”). Odrzucone: działalność ubezpieczeniowa art. 115 („towarzystwo inne niż towarzystwo ubezpieczeń
+  wzajemnych uznane za małe” to TUW niebędące małym TUW; składnia niezręczna, sens jasny).
+- Dwudziesta pierwsza partia (12.12 ok. 7:05), słabsze: przetwarzanie informacji kryminalnych art. 27 ust. 3 pkt 2
+  („skład osobowy komisji” usuwającej informację, komisji ustawa nie tworzy). Odrzucone: przepisy przejściowe z
+  2001 r. (ostateczność rozrachunku art. 27, „KPWiG” obok „KNF”) i z 2019 r. (dokumenty publiczne art. 76, „Spółka”).
+- Dwudziesta druga partia (12.12 ok. 7:35), słabsze: służba zagraniczna art. 88 ust. 4 (przepis przejściowy nadaje
+  „stopień dyplomatyczny ambasadora”, a art. 28 ust. 1 zna tylko stopień ambasadora tytularnego), ochrona osób i mienia
+  art. 2 pkt 3 (definicja obszaru chronionego wymienia ministrów, kierowników urzędów centralnych i wojewodów, a art. 5
+  ust. 3 także Prezesa NBP, KRRiT i KNF). Odrzucone: gry hazardowe art. 71 ust. 1 (podatnikiem jest uczestnik turnieju
+  pokera w kasynie, w pozostałych przypadkach podatek płaci urządzający).
+- Dwudziesta trzecia partia (12.12 ok. 8:10), odrzucone: Sąd Najwyższy art. 21 § 1 i § 1a (§ 1a to wyraźny
+  przepis szczególny o kadencji członków Kolegium z Izby Odpowiedzialności Zawodowej), zdrowie zwierząt art. 56
+  ust. 1 pkt 2 i ust. 3 (właściwość dla grup zakładów akwakultury przekraczających województwo rozstrzygnięta w ust. 1).
+- Dwudziesta piąta partia (12.12 ok. 9:15), słabsze: żegluga śródlądowa art. 28 ust. 1 i art. 34j ust. 3–4 (dokument
+  bezpieczeństwa ma potwierdzać wymagania z art. 27 pkt 1–4, a przegląd techniczny, na którego podstawie się go wydaje,
+  obejmuje tylko pkt 1–3; może to być świadomy podział kontroli). Odrzucone: broń i amunicja (DU/2019/1214) art. 115
+  (okres przechowywania i okres dostępu to różne rzeczy), podatek akcyzowy art. 12a–12b (karta leżakowania),
+  fundusz alimentacyjny (DU/2007/1378) art. 30 (dwa różne tryby umorzenia), komercjalizacja (DU/2005/551) art. 18
+  ust. 2 i 6 (wykup przez samą spółkę i przez inne osoby to różne przypadki), odszkodowania funkcjonariuszy art. 37 ust. 1 i 3 (termin na decyzję
+  i termin na odwołanie z powodu bezczynności), nazwy miejscowości art. 8 ust. 3–5 (dwa tryby: z inicjatywy
+  ministra i na wniosek gminy), koła gospodyń wiejskich art. 12 (wyłączenie w ust. 2 jest szczególne), skarga na
+  przewlekłość art. 4 ust. 1b i 2 (ust. 1b to wyraźny przypadek szczególny), spółdzielnie mieszkaniowe art. 4 ust. 7
+  i 7[1] (krótszy termin dla kosztów niezależnych to przepis szczególny), lotniska (DU/2009/340) art. 3 i 11 (kara
+  dopiero po 95 dniach to łagodniejszy próg sankcji, nie sprzeczność).
+- Dwudziesta szósta partia (12.12 ok. 9:50), słabsze: Prawo upadłościowe art. 370a ust. 2 i 3 (minimum 36 miesięcy
+  przy umyślnym doprowadzeniu do niewypłacalności i maksimum rok przy spłacie 70 %; ustawa nie mówi, który przepis
+  przeważa), rodzicielskie świadczenie uzupełniające (DU/2019/303) art. 8 ust. 3 i 7 (ust. 3 wyłącza odsetki przy pkt 3,
+  ust. 7 każe zwracać „z odsetkami” ogólnie; do pogodzenia jako przepis szczególny). Odrzucone: osoby starsze
+  (DU/2026/986) art. 2 pkt 7 i art. 24 („senior” zdefiniowany osobno), rybołówstwo art. 24 ust. 1 i 2 (ust. 2 to
+  przypadek szczególny), DU/2026/1003 art. 11 ust. 4 pkt 3 i art. 12 ust. 3 (zwrot opłaty obok fikcji wydania opinii
+  to nie sprzeczność), DU/2025/146 art. 21 ust. 3 i 4 (zmiana podmiotu obsługującego to przypadek szczególny),
+  restytucja dóbr kultury art. 28 (ust. 2–3 to wyjątki), Prokuratoria Generalna art. 66 ust. 5 i 6 (dwa środki
+  obok siebie), DU/2023/1722 art. 4 ust. 3 i 4 (różne czynności), TK art. 79 ust. 3 i 4 (ust. 4 dotyczy orzeczenia
+  o niekonstytucyjności).
+- Dwudziesta siódma partia (12.12 ok. 10:25), słabsze (bez pełnej lektury): morska energetyka wiatrowa (DU/2021/234)
+  art. 5 ust. 11–12 (okres między 90 dniami a 24 miesiącami bez skutku dla kaucji), szkolenie specjalizacyjne
+  (DU/2017/599) art. 14 ust. 2 i art. 16 ust. 1 pkt 1 (wydłużenie terminu przez ministra a skreślenie po 3 miesiącach
+  od daty w EKS), opłata przejściowa art. 11a i 11b (stawki od 2017 r. formalnie nieuchylone obok stawek od 2019 r.),
+  FSDN (DU/2025/368) art. 6 ust. 1 pkt 1 i ust. 2 (przewodniczącym może być przedstawiciel ministra, a ust. 2 mówi
+  o przewodniczącym, „którym jest minister”). Odrzucone: kierujący pojazdami art. 9 ust. 1 pkt 2 i 4 (niższy wiek dla
+  węższego przypadku), Narodowy Plan Rozwoju (DU/2004/1206) art. 14 (dwa etapy), ustrój sądów wojskowych art. 39a
+  § 2a (sprawy z art. 30 to wyraźny wyjątek), DU/2018/1716 art. 20 (przepis przejściowy), DU/2015/1994 art. 41
+  ust. 5 i 9 (dwa tryby), Prawo budowlane w tekście z nawiasami (artefakt wersji przyszłej), specustawa drogowa
+  art. 33c ust. 5 (przepis szczególny dla inwestycji drogowo-obronnych).
+- Dwudziesta ósma partia (12.12 ok. 10:55), bez nowych pozycji. Słabsze: fundusze inwestycyjne art. 29 ust. 7a
+  (rygor „za składanie fałszywych zeznań” przy klauzuli o „fałszywym oświadczeniu”; to formuła ustawy deregulacyjnej
+  DU/2011/622 powtórzona w wielu ustawach, art. 15a ust. 5 tej samej ustawy ma już nowszą), patroni (DU/2022/857)
+  art. 5 ust. 4 i 5 (7 dni na przywrócenie nazw bez wskazania, od kiedy, wojewoda działa po 14 dniach od
+  doręczenia), świadczenie ratownicze art. 17 ust. 5 i art. 18 ust. 2 (przyznanie od miesiąca wniosku, wypłata od
+  miesiąca przyznania; los wyrównania nieopisany), ARiMR/rynek mleka (DU/2004/897) art. 48a ust. 3a, 3b i 3e
+  (ust. 3e wymaga spełnienia obu terminów). Odrzucone: zatory płatnicze art. 8 ust. 2, 4 i 4a (ust. 4a to
+  przepis szczególny dla podmiotów leczniczych), USP art. 110a i 111, OZE-aukcje (DU/2019/42) art. 18–19, Agencja
+  (DU/2014/1533) art. 24 (przepis przejściowy), PESoz art. 37 ust. 5 i art. 40 (ust. 10 to wyraźny wyjątek), Prawo
+  celne art. 69 ust. 1 pkt 2 lit. c i pkt 4 (konstrukcja ponownego rozpatrzenia sprawy przez ten sam organ),
+  szkolnictwo wyższe art. 279 i 289 (ust. 1a rozciąga art. 289 na 2024 r.), DU/2018/2192 art. 13 (NFZ i jego Prezes).
+- Dwudziesta dziewiąta partia (12.12 ok. 11:25), słabsze (bez pełnej lektury): fundusze inwestycyjne art. 13 ust. 1
+  i art. 145 ust. 7 (waluta wyceny przy 50 % lokat w walucie a limit 20 % jednej waluty dla funduszu zamkniętego),
+  ceny energii (DU/2022/2127) art. 15 i 20 (dwa upusty za 2024 r.). Odrzucone: obrót z zagranicą towarami o znaczeniu
+  strategicznym art. 6 ust. 1 i 6 (zezwolenie generalne to przypadek szczególny), linie kolejowe art. 9q ust. 6
+  i art. 9y ust. 3e (premia za wcześniejsze wydanie nieruchomości), żegluga śródlądowa art. 37a ust. 3 i 4 (ust. 4 to
+  wyjątek), inwestycje obronne (DU/2025/1080) art. 26–27 (rygor natychmiastowej wykonalności), zdrowie zwierząt
+  (DU/2025/1795) art. 60 i 65 (grupy przekraczające powiat należą do wojewódzkiego lekarza), PKE art. 444 ust. 1
+  pkt 81 i art. 446 ust. 5 (ust. 5 to szczególny wymiar kary), DU/2019/823 art. 8 ust. 2 pkt 3 i 4 (wybór środka),
+  akta stanu cywilnego art. 104 ust. 2 i 7 (dostosowanie pisowni na wniosek to wyjątek), cyfryzacja telewizji
+  (DU/2011/903) art. 7 ust. 2 (przepis przejściowy wygasły w 2014 r.).
+- Trzydziesta partia (12.12 ok. 12:00), słabsze: ratownicy medyczni (DU/2022/2705) art. 183 ust. 4 i art. 187 ust. 2
+  (doręczenie orzeczenia „sądu ratowników medycznych”, czyli także Wyższego Sądu Dyscyplinarnego, w 30 dni, a orzeczenia
+  WSD w 2 miesiące; do pogodzenia jako przepis szczególny), PAN (DU/2010/619) art. 28 ust. 5 i art. 32 („zastępca
+  przewodniczącego” i „wiceprzewodniczący” rady kuratorów). Odrzucone: związek metropolitalny (DU/2026/912) art. 63
+  i 87 (przepis przejściowy na lata 2027–2029), OFE (DU/2015/1348) art. 20 i 20a (podstawa opłaty i dane do
+  weryfikacji), DU/2021/1641 art. 23 i 59 (dwie kolejności nazwy działów), repatriacja art. 17b ust. 6 i 8a (dopłata
+  z ust. 8a ponad limit to świadome podwyższenie), petycje art. 11, opłaty portowe (DU/2011/1368) art. 5 pkt 10a
+  i załącznik (taryfa wprost określa swoją długość), Prawo wodne art. 255 pkt 1a i 472aa ust. 4 (podział 10/90 to
+  wyjątek w samym art. 472aa), ochrona ludności (DU/2024/1907) art. 95a ust. 3 i 4 (fikcja po dłuższym terminie).
+- Trzydziesta pierwsza partia (12.12 ok. 12:30), bez nowych numerów; dopisek do #128 (strzelnice art. 10 ust. 1 i 2).
+  Słabsze: broń i amunicja art. 10 ust. 4 pkt 2 lit. c i e i ust. 5 pkt 1 (pozwolenie do ochrony osób i mienia obejmuje
+  pistolety maszynowe i „karabinki samoczynne”, a ust. 5 pkt 1 zakazuje pozwolenia na „samoczynną broń palną, zdolną do
+  rażenia celów na odległość”, z zastrzeżeniem art. 29 ust. 2, który dotyczy świadectw broni dla podmiotów; oba
+  brzmienia z jednej nowelizacji DU/2011/195; wymaga lektury praktyki), wynagrodzenia w spółkach (DU/2016/1202) art. 4
+  ust. 2 pkt 3 i 4 (duża spółka spełnia przesłanki obu przedziałów; zamiar oczywisty), ubezpieczenia obowiązkowe
+  (DU/2003/1152) art. 2 pkt 12b i 14a (dwa pojęcia z identyczną definicją), medycyna laboratoryjna art. 55 („egzamin
+  ustny” raz częścią teoretyczną, raz obok praktycznego), Archidiecezja i Metropolia (DU/2010/43) art. 4. Odrzucone:
+  odpady art. 194 ust. 1 pkt 5 i art. 195 (różne obowiązki: art. 50 i art. 233 ust. 2), Prawo budowlane-odbudowa
+  (DU/2001/906) art. 7, COVID (DU/2020/374) art. 15zzu1 (wygasły), Prawo bankowe w tekście z nawiasami (artefakt
+  wersji przyszłej), SN art. 29 § 3 i 5 (§ 5 to wyraźny wyjątek), bezpieczeństwo morskie art. 20 ust. 1c i 1d.
+- Trzydziesta druga partia (12.12 ok. 13:05), słabsze (bez pełnej lektury): Karta Polaka art. 2 ust. 2 i art. 19 pkt 4
+  („lub” przy braku zezwolenia na pobyt stały), DU/2026/1287 art. 9 ust. 4 pkt 2 i ust. 6 pkt 2 (odsetki od nadpłaty po
+  2 miesiącach od wniosku, zwrot nie wcześniej niż 3 miesiące od zeznania), DU/2001/812 art. 12 ust. 3 (kierunek obrotu
+  z Wykazu 3 opisany niejasno), umowa międzynarodowa (DU/2021/230) art. 19 ust. 1 („trzy miesiące” w wersji polskiej,
+  „ninety days” w angielskiej). Odrzucone: kredyty preferencyjne (DU/2006/1354) art. 4 ust. 3 („również” wskazuje
+  wyjątek), świadczenie wspierające art. 64 i 71 (przepis przejściowy), formuła „fałszywych zeznań” przy klauzuli
+  o oświadczeniu w DU/2009/419 art. 8f i DU/2003/1268 art. 10 ust. 7a (formuła z DU/2011/622, jak w 28. partii).
+- Trzydziesta trzecia partia (12.12 ok. 13:45), słabsze: poręczenia kredytów mieszkaniowych (DU/2000/1310) art. 5 ust. 3
+  (wynagrodzenie „do 3 %” wyegzekwowanej kwoty, ale „nie niższe od rzeczywistych kosztów”; sprzeczne, gdy koszty
+  przekraczają 3 %), DU/2003/1611 art. 5 („jednostka koordynująca” to dwaj ministrowie, czynności w liczbie pojedynczej),
+  farmaceuci (DU/2021/97) art. 13, 16 i 17 (właściwość NRA różnie opisana), PKE art. 422 ust. 1 pkt 3 i 4 (obok
+  rozporządzenia 2019/1782 wymienione uchylone przez nie 278/2009; mogło zostać celowo). Odrzucone: ochrona przyrody/
+  zakazy (DU/2021/1718) art. 33 i 34 (kara administracyjna obok karnej to znany wzorzec, nie kolizja tekstu), SN
+  art. 75 § 1a i § 6, PKE art. 436 ust. 4 i art. 439 ust. 1 (wyłączenie dotyczy zadań wykonywanych „we własnym
+  zakresie”), PKE art. 23 ust. 9 i 10 (ust. 10 „można”), przekształcenie użytkowania wieczystego (DU/2018/1716)
+  art. 7 i 11 (art. 11 ust. 1a wprost to rozstrzyga).
+- Trzydziesta czwarta partia (12.12 ok. 14:10): #149 i dopisek do #147 (SOP, SKW/SWW). Słabsze: szkolnictwo wyższe
+  art. 305 ust. 3 i 4 (wypłaty przez 7 lat, plan na 6 lat), art. 329 ust. 1a (zakres „stypendium doktoranckiego”),
+  transport kolejowy art. 25cba ust. 4 i 5 („wyrób” zamiast „podsystem”), gospodarka nieruchomościami art. 4 pkt 6,
+  6a i 8 (wycena, określanie wartości, szacowanie), zapasy produktów rolnych (DU/2004/964) art. 2 ust. 2 (nakładające
+  się daty w przepisie przejściowym z 2004 r.). Odrzucone: COVID art. 15zk (wygasły), zdrowie zwierząt art. 80–81
+  (różne przesyłki), PKE art. 1 ust. 1 (podwójne „1)” to przypis wklejony przez parser), doręczenia elektroniczne
+  art. 55 ust. 7 (standardowa formuła: przy winie umyślnej i rażącym niedbalstwie nie działa ograniczenie
+  odpowiedzialności).
+- Trzydziesta piąta partia (12.12 ok. 14:35), bez nowych numerów; dopisek do #147 (ustawa o CBA art. 99b). Słabsze:
+  rynek mocy (DU/2018/9) art. 24 ust. 2 pkt 2 (moc osiągalna utożsamiona z obowiązkiem mocowym), Akademia
+  Techniczno-Humanistyczna (DU/2001/1088) art. 1 i 8 (uczelnię tworzy się z dniem 1.10.2001, ustawa weszła w życie
+  4.10.2001), inwazyjne gatunki obce (DU/2021/1718) art. 28 ust. 6 (powiadomienie RDOŚ o roślinie „albo materiale
+  biologicznym pochodzącym od zwierzęcia”, równolegle z powiatowym lekarzem i WIORiN), SOP art. 21 pkt 4 (kontrola
+  w obiektach z art. 3 pkt 1 lit. e i f „w zakresie niezbędnym do realizacji zadań” z lit. a–e; w tekście ogłoszonym
+  było analogicznie lit. e i a–d, więc to może być zamierzone). Odrzucone: odpady art. 158 ust. 1 i 2 (R1 to przypadek
+  szczególny), świadczenie rekompensacyjne (DU/2019/29) art. 13, ratownicy art. 17 ust. 2 (dotyczy tylko prawa
+  wykonywania zawodu na podstawie zgody ministra z art. 7–8), PPSA art. 137 § 2 (sprawozdawca głosuje pierwszy,
+  potem kolejność stażu), gospodarka nieruchomościami art. 198i ust. 2 („odpowiednio”), dodatkowe świadczenie
+  (DU/2021/432) art. 3 ust. 3 (ta sama formuła co w DU/2020/321; obejmuje ustalenie w obie strony).
+- Trzydziesta szósta, ostatnia partia fali 5 (12.12 ok. 14:55): #150–#153. Słabsze (bez pełnej lektury): Agencja Mienia
+  Wojskowego art. 127 (fundusz „staje się Funduszem Modernizacji Bezpieczeństwa Publicznego”, a ustawa w 9 miejscach
+  używa nazwy z dopiskiem „i Ochrony Ludności”; przepis przejściowy), DU/2017/2371 art. 38d ust. 1 (kwota rezerwy
+  10 985 732 tys. zł; sumy składników z innych przepisów nie sprawdzaliśmy), DU/2016/393 art. 5 ust. 1 i art. 7
+  (31 sierpnia i 30 września 2016 r.), DU/2022/2463 art. 33 i art. 18 ust. 2 (wyłączenie opinii Rady tylko w art. 13),
+  restrukturyzacja górnictwa (DU/2007/1379) art. 4 ust. 2 i art. 4a (spłata do 2015 r. i odroczenie do 2017 r.;
+  przepisy wykonane), sądy polubowne (DU/2001/25) art. 37 i 43 (dwie nazwy sądów).
+
+**Fala 5 przeczytana w całości (12.12.2026 ok. 15:00).** 636 wskazań SubQ Savant (1133 ustawy, 101 paczek) przeczytane
+ręcznie, od 11.12 wieczorem kolejność wg triage SubQ Snap 1.3. Z fali 5 pochodzą pozycje D6 #35–#153 (119 pozycji, w tym
+większość drobnych) oraz kilka dopisków do istniejących pozycji. Najczęstsze typy: odesłanie do przepisu o innej treści,
+zdanie przeniesione z innego przepisu bez zmiany zdarzenia lub nazwy (#120, #128, #130, #131), nowelizacja zmieniająca
+jeden przepis bez dostosowania drugiego (#140, #142, #146), nakładające się progi (#126, #147, #149), wyliczenia rocznych
+limitów krótsze niż wskazany okres (#143, #153).
 
 ## Podsumowanie D6 (36 ustaw, 2026-12-11)
 

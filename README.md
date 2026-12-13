@@ -4,9 +4,10 @@ An agent pipeline that read all of Poland's statutes in force and checked them, 
 under them, for drafting defects you can prove from the text and the official data alone: references to
 repealed or non-existent provisions, regulations that outlived their legal basis, regulations the law
 requires but nobody issued, references to EU acts that are no longer in force, and wrong metadata in the
-official database. Selected findings are stated in Lean 4 and checked against the official data.
+official database. Selected findings are restated in Lean 4 as theorems over dates extracted from the official
+data (see [Lean](#lean) for what that does and does not check).
 
-Snapshot: **11 December 2026**. The law changes every week; some of these defects will be fixed by the time
+Snapshot: **13 December 2026**. The law changes every week; some of these defects will be fixed by the time
 you read this (two already have corrections enacted, in force from 2027).
 
 ## What it found
@@ -17,11 +18,11 @@ Detailed write-ups are in Polish, in [`results/`](results/).
 
 | class | what | confirmed |
 |---|---|---|
-| D3 | a statute refers to a provision that was repealed or never existed | 52 |
-| D6 | an internal defect visible only in the whole text: a reference to a unit with different content, two rules for one situation, a term defined one way and used another | 101 (61 minor) |
+| D3 | a statute refers to a provision that was repealed or never existed | 51 |
+| D6 | an internal defect visible only in the whole text: a reference to a unit with different content, two rules for one situation, a term defined one way and used another | 153 (104 minor) |
 | D8 | a statute relies on an EU act that is no longer in force | 30 |
 | D1 | a regulation lost its statutory basis, but the official database still lists it as in force | 22 |
-| D5 | the statute says a regulation "shall be issued"; none exists | 20 |
+| D5 | the statute says a regulation "shall be issued"; none exists | 21 |
 | M1, D4 | wrong metadata in ISAP/ELI (legal basis, entry-into-force dates, status) | 50 + 41 |
 
 Three examples:
@@ -44,7 +45,7 @@ counts only after the provision has been read and checked.
 
 | who | role | cost |
 |---|---|---|
-| **SubQ Savant** (4M-token context) | read every statute in force **in full**, several per request, and listed internal defects with exact quotes (D6) | $9.16 total |
+| **SubQ Savant** (4M-token context) | read every statute in force **in full**, several per request, and listed internal defects with exact quotes (D6) | $9.16 for all statutes |
 | **SubQ Snap 1.3** (decision model) | second judge: ranked Savant's indications with the **whole statute** as state | free during the launch promo |
 | **TypeSafe Jev** (decision model) | first-pass triage of regulations and delegations (D1, D5) | ~$0.10 |
 | **Qwen** (local, llama-server) | filtered parser artefacts in reference flags (D2, D8) | $0 |
@@ -62,7 +63,11 @@ model the provision under review, without the definition section or the transiti
 
 - Wave 5: 1,133 statutes, 84 million characters, **1 h 44 min, $6.50**. With earlier waves, 1,169 of 1,177
   statutes in force (8 have no text in the official API).
-- 636 indications. Read 366 so far; confirmed ~14 % (a defect in the law, not a model error).
+- 636 indications, all read; 119 confirmed as D6 (~19 %; the rest did not hold up on reading:
+  model errors, intentional exceptions, defects already listed elsewhere).
+- Savant also audited all 82 repeal dates behind D3 against the final provisions of the amending acts (bundles of
+  1.6–2.9M characters, $0.47). Two findings had a wrong date, taken from an act's main entry-into-force date
+  instead of the exception for that very point; both are corrected ([`results/d3_date_audit.md`](results/d3_date_audit.md)).
 - Reading the whole corpus is cheap and fast; verification is the bottleneck.
 
 Decision models gain from long context as well. Classifying whether a delegation is still live, Snap with the
@@ -73,6 +78,11 @@ Small labelled set, details and raw outputs in [`docs/snap_vs_jev.md`](docs/snap
 
 Lean does not interpret the law. It checks facts on the data: that on a given date the target of a reference
 is repealed, that a delegation has no regulation, that a regulation's basis no longer exists, and since when.
+
+This is not a formalisation of the law: no rules or exceptions of the statutes are encoded. The theorems check
+that the conclusions follow from dates we extracted from the sources; they do not check that the dates were
+extracted correctly. A reader found exactly such a wrong date, which Lean could not catch (see the audit above).
+Encoding the rules themselves and checking them against the text is the next step.
 
 ```bash
 cd lean && lake build    # Lean 4.36, no dependencies, ~3 s
@@ -98,8 +108,8 @@ fetches it. API keys come from the environment or `.env`.
 ## Limits
 
 - Not legal advice, and not an official text of the law. Links lead to the official sources.
-- The corpus is statutes and regulations from Dziennik Ustaw. 270 lower-confidence Savant indications are
-  still unread.
+- The corpus is statutes and regulations from Dziennik Ustaw. Regulations were checked through their legal
+  basis and metadata, not read in full.
 - We do not claim these defects were unknown.
 
 ## Credits

@@ -30,7 +30,7 @@ w źródle**. Pozostałe flagi czekają w `data/flags/d2.jsonl` (gitignored, odt
   jednostki, która nie istnieje.
 - **Lexifina:** nie zgłosiła (brak w `vulnerabilities/data/flags.csv`).
 
-### 2. Prawo o ruchu drogowym, art. 131 ust. 2 pkt 2: upoważnienie oparte na uchylonym art. 130 (od 2013 r.)
+### 2. Prawo o ruchu drogowym, art. 131 ust. 2 pkt 2: upoważnienie oparte na uchylonym art. 130 (od 4.06.2018; poprawione 12.12.2026)
 
 - **Przepis:** art. 131 ust. 2 PoRD (DU/1997/602): „Minister Obrony Narodowej […] określi, w drodze
   rozporządzenia: 1) organizację, warunki i sposób wykonywania czynności, o których mowa w art. 129 ust. 4;
@@ -40,16 +40,25 @@ w źródle**. Pozostałe flagi czekają w `data/flags/d2.jsonl` (gitignored, odt
   - Nowelizacja Dz.U. 2001 nr 125 poz. 1444 (DU/2001/1444, w życiu od 1.01.2002) nadała art. 130 ust. 1
     brzmienie o ewidencji kierowców naruszających przepisy (punkty karne) i w tej samej zmianie dodała w art. 131
     ust. 2 pkt 2.
-  - Ustawa z 5 stycznia 2011 r. o kierujących pojazdami (DU/2011/151, przepisy zmieniające w życiu od
-    19.01.2013), w części zmieniającej PoRD: „13) uchyla się art. 130;”. Punkty karne przeniesiono do ustawy
-    o kierujących pojazdami.
+  - Ustawa z 5 stycznia 2011 r. o kierujących pojazdami (DU/2011/151), art. 125 pkt 13 (część zmieniająca PoRD):
+    „uchyla się art. 130”. Ustawa weszła w życie 19.01.2013, ale art. 139 pkt 3 wymienia „art. 125 … pkt 13” wśród
+    przepisów, które „wchodzą w życie z dniem 4 czerwca 2018 r.” (termin przesuwany kolejnymi nowelizacjami).
+  - Przepis przejściowy art. 136 tej ustawy (w brzmieniu nadanym m.in. ustawą DU/2018/957) każe dla naruszeń
+    popełnionych przed dniem z komunikatu ministra (art. 13 ust. 2 ustawy DU/2018/957) stosować stan prawny z dnia
+    naruszenia, a kopie wpisów z „ewidencji kierowców naruszających przepisy ruchu drogowego, o której mowa
+    w art. 130” przenosi do centralnej ewidencji kierowców. Ewidencja z art. 130 działała więc jeszcze po uchyleniu.
   - Art. 131 ust. 2 pkt 2 został bez zmian.
-- **Skutek:** upoważnienie obowiązkowe („określi”) dotyczy spraw z przepisu, którego nie ma od prawie 14 lat.
+- **Skutek:** upoważnienie obowiązkowe („określi”) dotyczy spraw z przepisu uchylonego 4.06.2018, którego
+  ewidencję po tej dacie utrzymywały tylko przepisy przejściowe.
+- **Korekta 12.12.2026:** wcześniej podawaliśmy datę 19.01.2013 („od prawie 14 lat”), wziętą z ogólnej daty wejścia
+  w życie ustawy o kierujących pojazdami bez sprawdzenia wyjątków w art. 139. Błąd zgłosił publicznie czytelnik na X
+  (@UltherEgo). Ta sama klasa błędu może dotyczyć innych dat: przegląd wszystkich dat „gone” w
+  `results/d3_date_audit.md`.
   Jedyne obowiązujące rozporządzenie MON wydane na podstawie art. 131 ust. 2 (Dz.U. 2021 poz. 517) powołuje się
   tylko na **pkt 1**, więc pkt 2 to martwa delegacja.
 - **Lexifina:** nie ma PoRD w korpusie, nie mogła tego znaleźć.
 
-### 3. Prawo o ruchu drogowym, art. 100aa ust. 1 pkt 2 → „art. 105 ust. 1 pkt 1” ustawy o kierujących pojazdami, ustępu bez punktów od 2016 r.
+### 3. Prawo o ruchu drogowym, art. 100aa ust. 1 pkt 2 → „art. 105 ust. 1 pkt 1” ustawy o kierujących pojazdami, ustępu bez punktów od 4.06.2018 (data poprawiona 12.12.2026)
 
 - **Przepis:** art. 100aa ust. 1 pkt 2 PoRD (centralna ewidencja kierowców gromadzi dane o): „osobach
   nieposiadających uprawnień, które kierując pojazdem popełniły naruszenie określone w przepisach wydanych na
@@ -57,11 +66,16 @@ w źródle**. Pozostałe flagi czekają w `data/flags/d2.jsonl` (gitignored, odt
 - **Historia:**
   - Pierwotny art. 105 ust. 1 ustawy o kierujących pojazdami (DU/2011/151) miał dwa punkty: „1) sposób
     punktowania i liczbę punktów […]; 2) warunki i tryb przekazywania staroście informacji […]”.
-  - Ustawa DU/2015/2281 (w życiu od 1.01.2016): „ust. 1 otrzymuje brzmienie: ‘1. Minister […] określi,
+  - Ustawa DU/2015/2281, art. 29 pkt 6 lit. a: „ust. 1 otrzymuje brzmienie: ‘1. Minister […] określi,
     w drodze rozporządzenia, sposób punktowania i liczbę punktów […]’”. Punkt 2 przeniesiono do nowego ust. 2a.
-  - Obecne brzmienie art. 100aa PoRD nadała ustawa DU/2015/1273 (w życiu od 4.06.2018), czyli **po** tej zmianie,
+    Ta ustawa weszła w życie 1.01.2016, ale art. 29 pkt 6 był wyjątkiem: według art. 45 pkt 2 miał wejść w życie
+    1.01.2017, a art. 7 ustawy DU/2016/2001 przesunął go na 4.06.2018 („2) art. 29 pkt 6, który wchodzi w życie
+    z dniem 4 czerwca 2018 r.”).
+  - Obecne brzmienie art. 100aa PoRD nadała ustawa DU/2015/1273 (w życiu od 4.06.2018), czyli z tym samym dniem,
     a mimo to z odesłaniem do „pkt 1”.
-- **Ocena:** odesłanie do nieistniejącej jednostki od 2016 r. (a w obecnym brzmieniu od 2018 r.). Intencja jest
+  - **Korekta 12.12.2026:** wcześniej podawaliśmy datę zmiany 1.01.2016 (główny termin noweli, bez sprawdzenia
+    wyjątków). Wychwycił to audyt dat po zgłoszeniu czytelnika (zob. #2); wniosek bez zmian.
+- **Ocena:** odesłanie do nieistniejącej jednostki od pierwszego dnia obowiązywania obecnego brzmienia (4.06.2018). Intencja jest
   jasna (chodzi o art. 105 ust. 1). Błąd koordynacji dwóch nowelizacji uchwalonych w tym samym roku.
 
 ### 4. „Osoba, o której mowa w art. 1 ust. 1” specustawy ukraińskiej: definicja uchylona 5.03.2026, odesłania zostały
@@ -657,7 +671,7 @@ ustawodawca nie usunął ani nie dostosował przepisów, które do niego odsyła
   ust. 1 i 1a”. Rejestr dla terenów zamkniętych jest w art. 82b ust. 1 **pkt** 1a (tak od DU/2015/443). Brak „pkt”.
 - **Prawo pocztowe** art. 37 ust. 4b (tarcza COVID, DU/2020/695): zawieszenie obowiązku pokwitowania odbioru
   przesyłki kurierskiej „wynikającego z art. 3 pkt 19 lit. e”. Lit. e usunęła DU/2022/2042 (od 4.11.2022), razem
-  z samym obowiązkiem, więc wyjątek nie ma już przedmiotu.
+  z samym obowiązkiem, więc wyjątek nie ma już przedmiotu. (To samo co D6 #81.)
 - **Prawo komunikacji elektronicznej** (DU/2024/1221) art. 347 ust. 3: „W przypadku, o którym mowa w ust. 346
   ust. 3” zamiast „art. 346 ust. 3”. Literówka od 10.11.2024.
 - **Wsparcie przedsięwzięć mieszkaniowych** art. 22a ust. 9 (DU/2022/2456, od 1.12.2022): wyłączenie „art. 8
@@ -675,7 +689,7 @@ Ustawa z 1999 r. – Prawo działalności gospodarczej (DU/1999/1178, PDG) utrac
 artykuły później, np. art. 53–56 z 31.12.2004, art. 7–7i w 2009–2011). Przepisy wprowadzające ustawę o swobodzie
 działalności gospodarczej (DU/2004/1808) dały w art. 86 regułę ogólną: „Ilekroć w obowiązujących przepisach jest
 mowa o przepisach ustawy […] – Prawo działalności gospodarczej, należy przez to rozumieć właściwe przepisy ustawy
-o swobodzie działalności gospodarczej”. SDG (DU/2004/1807) uchylił art. 192 przepisów wprowadzających Prawo
+o swobodzie działalności gospodarczej”. SDG (DU/2004/1807) uchylono art. 192 przepisów wprowadzających Prawo
 przedsiębiorców (DU/2018/650) z dniem 30.04.2018. Ta ustawa nie ma podobnej reguły (sprawdzone w DU/2018/646,
 DU/2018/649 i DU/2018/650: każde odesłanie do SDG zmieniała osobno, w kilkudziesięciu artykułach), a ISAP
 oznacza DU/2004/1808 jako „uznany za uchylony” przez DU/2018/650. Od 30.04.2018 łańcuch PDG → SDG kończy się więc
@@ -848,11 +862,13 @@ Odrzucone w tym przeglądzie (odesłania do PDG i SDG w ustawach bazowych, `data
 - Rada oddziału wojewódzkiego NFZ monitoruje wykonywanie przez świadczeniodawców obowiązków z art. 20 i 21.
   Art. 21 uchyliła ustawa DU/2020/1493 (art. 1 pkt 8, w życiu od 1.09.2020). Część „art. 20” działa.
 
-### 49. Prawo o ruchu drogowym, art. 131 ust. 2 pkt 2: rozporządzenie o współdziałaniu Żandarmerii Wojskowej z Policją „w sprawach, o których mowa w art. 130 ust. 1”, a art. 130 uchylono 19.01.2013
+### 49. (duplikat #2) Prawo o ruchu drogowym, art. 131 ust. 2 pkt 2: rozporządzenie o współdziałaniu Żandarmerii Wojskowej z Policją „w sprawach, o których mowa w art. 130 ust. 1”, a art. 130 uchylono 4.06.2018 (poprawione 12.12.2026)
 
 - **Przepis:** minister obrony narodowej określi w rozporządzeniu „2) warunki i tryb współdziałania Żandarmerii
   Wojskowej z Policją w sprawach, o których mowa w art. 130 ust. 1”.
-- **Cel:** art. 130 uchyliła ustawa DU/2011/151 (art. 1 pkt 13, w życiu od 19.01.2013, reforma uprawnień do
+- **Uwaga 12.12.2026:** ta sama wada co #2 (druga ścieżka wykrycia); liczona raz. Data i numer punktu poprawione:
+  art. 130 uchylił art. 125 pkt 13 ustawy DU/2011/151, w życiu od 4.06.2018 (art. 139 pkt 3), nie 19.01.2013.
+- **Cel:** art. 130 uchyliła ustawa DU/2011/151 (art. 125 pkt 13, w życiu od 4.06.2018, reforma uprawnień do
   kierowania). Upoważnienie ustawowe nadal odsyła do uchylonego przepisu, więc zakres spraw, dla których minister ma
   określić współdziałanie, jest pusty. Brzmienia art. 131 ust. 2 przed 2013 r. nie sprawdzaliśmy (citing_since
   nieustalone).

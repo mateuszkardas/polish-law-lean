@@ -230,7 +230,7 @@ def main():
                     if target == "SELF" and a in explicit:
                         graph.write(json.dumps({"act": eli, "unit": addr, "target": ab, "state": st}) + "\n")
                     cnt[f"{'D3' if target == 'SELF' else 'D2'}:{st}"] += 1
-                    if st in ("repealed", "missing", "absent_newer"):
+                    if st in ("repealed", "repealed_gap", "missing", "absent_newer"):
                         out.write(json.dumps({"act": eli, "unit": addr, "src": src, "cite": seg[:len(seg) - len(rest)].strip(),
                                               "context": text[max(0, m.start() - 160):m.start() + 200], "target_act": tgt,
                                               "target": ab, "state": st, "at": at, "kind": "D3" if target == "SELF" else "D2",

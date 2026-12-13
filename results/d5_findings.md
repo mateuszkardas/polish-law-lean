@@ -345,7 +345,7 @@ Zastrzeżenie: brak rozporządzenia może oznaczać projekt w toku w RCL; projek
   należy do prawnika. Nie sprawdzaliśmy, czy treść rozporządzenia z 1955 r. pasuje do art. 3 ust. 1a–1b i art. 16c
   (np. kształt i barwy tablic, herb gminy na pieczęci).
 
-### 13. Ustawa o świadczeniach opieki zdrowotnej, art. 31j: rozporządzenie o raportach AOTMiT utraciło moc 23.01.2019, a ISAP pokazuje je jako obowiązujące (znalezione przez D7)
+### 13. Ustawa o świadczeniach opieki zdrowotnej, art. 31j: rozporządzenie o raportach AOTMiT obowiązywało do 23.01.2019 (pierwszy dzień bez mocy: 24.01.2019), a ISAP pokazuje je jako obowiązujące (znalezione przez D7)
 
 - **Przepis (obowiązujący, niezmieniony od 2014 r.):** minister zdrowia „określi, w drodze rozporządzenia, sposób
   i procedury przygotowania raportu w sprawie oceny świadczenia opieki zdrowotnej, uwzględniając wiedzę z zakresu
@@ -356,7 +356,9 @@ Zastrzeżenie: brak rozporządzenia może oznaczać projekt w toku w RCL; projek
     Prezesa Agencji: dodała m.in. „zmianę technologii medycznej” i raport pełny albo skrócony.
   - Jej art. 18: „Dotychczasowe przepisy wykonawcze wydane na podstawie art. 31j (…) zachowują moc do dnia wejścia
     w życie przepisów wykonawczych wydanych na podstawie art. 31j (…), nie dłużej jednak niż przez 18 miesięcy od dnia
-    wejścia w życie niniejszej ustawy”, czyli do 23.01.2019.
+    wejścia w życie niniejszej ustawy”, czyli do 23.01.2019 włącznie (art. 112 k.c.; tak samo liczy ELI w #4:
+    18 miesięcy od 1.04.2019 → utrata mocy 2.10.2020). W danych Lean `lost_on` = 24.01.2019 (poprawione 12.12.2026,
+    audyt dat D5; wcześniej 23.01.2019).
   - Ustawę z 2017 r. zmieniano dwa razy (DU/2019/399, DU/2022/2770), ale tylko jej art. 12 (limity wydatków).
     Termin z art. 18 nie był przedłużany.
 - **Stan:**
@@ -364,7 +366,7 @@ Zastrzeżenie: brak rozporządzenia może oznaczać projekt w toku w RCL; projek
     Tytuły („oceny świadczenia opieki zdrowotnej”, „raportu w sprawie oceny”) zwracają tylko DU/2014/1849 i jego
     poprzednika z 2009 r.
   - ISAP/ELI nadal oznacza DU/2014/1849 jako „obowiązujący” (IN_FORCE, metadane aktualizowane w 2024 r.).
-- **Ocena:** według brzmienia art. 18 rozporządzenie utraciło moc 23.01.2019. Od prawie 8 lat brak więc aktu
+- **Ocena:** według brzmienia art. 18 rozporządzenie obowiązywało do 23.01.2019 i utraciło moc z końcem tego dnia. Od prawie 8 lat brak więc aktu
   z obligatoryjnego upoważnienia, a oficjalna baza pokazuje jako obowiązujący akt, który nim nie jest. Ten sam
   wzorzec co #2, #4, #5 i #7, tyle że tu ISAP nie odnotował utraty mocy. Zastrzeżenie: nie badaliśmy, czy
   ustawodawca chciał tylko dać ministrowi czas na dostosowanie (art. 31j się nie zmienił). Skutek prawny art. 18
@@ -441,7 +443,7 @@ Zastrzeżenie: brak rozporządzenia może oznaczać projekt w toku w RCL; projek
 ### 17. (słabsze) Prawo wodne, art. 251e ust. 2: od 1.07.2024 brak rozporządzenia o broni i środkach przymusu inspektorów Inspekcji Wodnej
 
 - **Przepis** (rozdział 2a „Inspekcja Wodna” dodany ustawą o rewitalizacji rzeki Odry, DU/2023/1963, art. 13
-  pkt 13, w życiu od 1.07.2024 według art. 22 pkt 2): ust. 1: inspektorzy regionalnej inspekcji wodnej „mogą być
+  pkt 13, w życiu od 1.07.2024 według art. 27 pkt 2): ust. 1: inspektorzy regionalnej inspekcji wodnej „mogą być
   wyposażeni w broń palną”; ust. 2: minister właściwy do spraw gospodarki wodnej w porozumieniu z ministrem spraw
   wewnętrznych „określi, w drodze rozporządzenia, szczegółowe zasady i warunki posiadania, przechowywania
   i ewidencjonowania broni palnej oraz amunicji do niej, oraz środków przymusu bezpośredniego […]”.
@@ -501,7 +503,31 @@ Zastrzeżenie: brak rozporządzenia może oznaczać projekt w toku w RCL; projek
   „w razie braku” przepisów o normalizacji: Polskie Normy są dobrowolne, więc ten warunek jest w praktyce stale
   spełniony, a odesłanie prowadzi donikąd.
 
+### 21. Ustawa o Polskiej Agencji Kosmicznej, art. 3a ust. 6: od 20.07.2019 brak rozporządzenia o warunkach i trybie udzielania wsparcia przez Agencję (znalezione 11.12.2026 przy porównaniu Snap–Jev)
+
+- **Przepis** (art. 3a dodany ustawą DU/2019/1248, art. 1 pkt 3, w życiu od 20.07.2019; t.j. DU/2020/1957):
+  „6. Minister właściwy do spraw gospodarki określi, w drodze rozporządzenia, szczegółowe przeznaczenie oraz
+  szczegółowe warunki i tryb udzielania wsparcia przez Agencję (…)”. Ust. 1–5: Agencja „może udzielać wsparcia”
+  (prace B+R, innowacyjność, szkolenia, doradztwo, targi) jako pomoc publiczna w ramach wyłączeń grupowych, de minimis
+  albo pomoc niestanowiąca pomocy publicznej.
+- **Brak rozporządzenia:** ELI wymienia przy ustawie tylko rozporządzenia o statucie (DU/2015/861, DU/2021/2248,
+  DU/2025/1890); wyszukiwanie po tytułach („Agencji Kosmicznej”, „Agencję Kosmiczną”) nie daje żadnego innego
+  rozporządzenia. Upoważnienie obligatoryjne („określi”).
+- **Jak znalezione:** pozycja była na liście D5 (triage Jev: „standing”, p=0,99), ale nie trafiła do ręcznego czytania;
+  wyszła przy przeglądzie pozycji bez etykiety po porównaniu Snap–Jev (docs/research/snap_vs_jev.md).
+- **Ocena:** luka od dnia wejścia w życie, ponad 7 lat. Pomoc publiczna w ramach wyłączeń grupowych zwykle wymaga
+  krajowej podstawy (programu albo rozporządzenia), więc bez rozporządzenia wsparcie z art. 3a jest w praktyce
+  ograniczone; czy Agencja go udziela i na jakiej podstawie, nie ustalaliśmy.
+
 ## Obserwacje (sprawdzone, ale nie defekty albo jeszcze nie)
+
+- **Pozycje D5 bez etykiety, przejrzane 11.12.2026 wieczorem (po porównaniu Snap–Jev):** poza #21 bez nowych luk.
+  Agencja Mienia Wojskowego art. 40 (jest DU/2016/1745 o gospodarce finansowej AMW), SOP art. 2 ust. 3 (jest
+  DU/2018/286). Prowizoria bez terminu (klasa „indefinite” z D7, zwykła praktyka): rybołówstwo morskie art. 3
+  (granice wód do celów rybołówstwa nadal według rozporządzenia MRiRW z 2004 r., DU/2004/1824, zachowanego przez
+  art. 140 bez terminu od 2015 r.), PGG art. 113 ust. 15 (dopuszczanie wyrobów w zakładach górniczych nadal według
+  rozporządzenia RM z 2004 r., DU/2004/1003, zachowanego przez art. 224 od 2012 r.). Snap z pełnym tekstem ustawy
+  potwierdził wszystkie 6 pozycji, które Jev uznał za jednorazowe, więc Jev niczego tam nie zgubił.
 
 - **Przegląd 63 „nigdy” (2026-12-10), pozycje nieopisane wcześniej.** Poza #15–#17:
   - **Za świeże albo jeszcze nie w życiu:** ochrona żeglugi art. 25d ust. 2 (katalog zagrożeń dla CBM, od

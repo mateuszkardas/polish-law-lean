@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from plcite import parse_cite  # noqa: E402
 
-GONE = {"repealed", "missing"}
+GONE = {"repealed", "repealed_gap", "missing"}
 
 
 def load_graph():
